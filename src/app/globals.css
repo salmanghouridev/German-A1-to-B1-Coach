@@ -2,6 +2,53 @@
 
 /* Custom Global Style Sheet - TELC B1 German Coach - White, Black & Teal Theme */
 :root {
+  /* Premium Minimalist Dark Theme as Default */
+  --bg-primary: #0a0e17;         /* Sleek charcoal dark background */
+  --bg-secondary: #0f172a;       /* Slate dark blue-grey secondary background */
+  --bg-tertiary: #1e293b;        /* Muted slate dark tertiary background */
+  --surface-card: rgba(15, 23, 42, 0.85); /* Frosted surface */
+  --surface-card-hover: #1e293b;
+  
+  --border-color: rgba(255, 255, 255, 0.08);
+  --border-color-active: rgba(45, 212, 191, 0.4);
+  
+  --text-primary: #f8fafc;       /* Muted crisp white */
+  --text-secondary: #cbd5e1;     /* Slate off-white */
+  --text-muted: #64748b;         /* Muted grey */
+  
+  /* Modern Soothing Teal Accent Colors in Dark Mode */
+  --accent-gold: #2dd4bf;        /* Light glowing teal */
+  --accent-gold-rgb: 45, 212, 191;
+  --accent-red: #0d9488;         /* Primary teal */
+  --accent-red-rgb: 13, 148, 136;
+  --accent-black: #f8fafc;
+  
+  /* Status Indicators */
+  --success: #34d399;
+  --error: #f87171;
+  --info: #22d3ee;
+  
+  /* Attractive Plus Jakarta Sans & JetBrains Mono Fonts */
+  --font-family: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-mono), monospace;
+  
+  --transition-fast: 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-medium: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Soft shadows and glows tuned for dark layouts */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
+  --glow-gold: 0 0 18px rgba(45, 212, 191, 0.15);
+  --glow-red: 0 0 18px rgba(13, 148, 136, 0.15);
+  
+  --header-bg: rgba(10, 14, 23, 0.85);
+  
+  /* Table row background helpers in Dark Mode */
+  --learned-row-bg: rgba(16, 185, 129, 0.08);
+  --bg-hover-row: rgba(45, 212, 191, 0.08);
+}
+
+html[data-theme="light"] {
   /* Premium Minimalist White, Black & Teal Color Palette */
   --bg-primary: #ffffff;
   --bg-secondary: #f8fafc;
@@ -28,18 +75,17 @@
   --error: #ef4444;
   --info: #06b6d4;
   
-  /* Attractive Plus Jakarta Sans & JetBrains Mono Fonts */
-  --font-family: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-mono: var(--font-mono), monospace;
-  
-  --transition-fast: 0.18s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-medium: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  
   /* Soft High-Contrast Shadows & Glows */
   --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.03), 0 1px 2px rgba(15, 23, 42, 0.02);
   --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 8px 10px -6px rgba(15, 23, 42, 0.05);
   --glow-gold: 0 0 15px rgba(13, 148, 136, 0.12);
   --glow-red: 0 0 15px rgba(15, 118, 110, 0.12);
+  
+  --header-bg: rgba(255, 255, 255, 0.8);
+  
+  /* Table row background helpers in Light Mode */
+  --learned-row-bg: #f0fdf4;
+  --bg-hover-row: #f0fdfa;
 }
 
 * {
@@ -177,14 +223,12 @@ html, body {
 .frosted-blur {
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  background: rgba(255, 255, 255, 0.7);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.dark-frosted-blur {
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   background: rgba(15, 23, 42, 0.75);
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
+
+html[data-theme="light"] .frosted-blur {
+  background: rgba(255, 255, 255, 0.7);
+}
+
 

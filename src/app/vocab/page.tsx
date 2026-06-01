@@ -303,7 +303,7 @@ export default function VocabularyPage() {
 
   // ─── RENDER ───────────────────────────────────────────────
   return (
-    <div style={{ minHeight: "100vh", background: "#f8fafc", fontFamily: "var(--font-family)", display: "flex", flexDirection: "column", position: "relative", overflow: focusMode ? "hidden" : undefined }}>
+    <div style={{ minHeight: "100vh", background: "var(--bg-primary)", fontFamily: "var(--font-family)", display: "flex", flexDirection: "column", position: "relative", overflow: focusMode ? "hidden" : undefined }}>
 
       {!focusMode && <Header />}
 
@@ -311,15 +311,15 @@ export default function VocabularyPage() {
         <main style={{ flex: 1, width: "100%", maxWidth: 1200, margin: "0 auto", padding: "32px 24px", display: "flex", flexDirection: "column", gap: 24 }}>
 
           {/* ── HERO HEADER ── */}
-          <section style={{ background: "linear-gradient(135deg, #f0fdfa 0%, #f8fafc 50%, #f1f5f9 100%)", border: "1px solid rgba(13,148,136,0.12)", borderRadius: 20, padding: "32px 36px", position: "relative", overflow: "hidden" }}>
+          <section style={{ background: "linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%)", border: "1px solid var(--border-color)", borderRadius: 20, padding: "32px 36px", position: "relative", overflow: "hidden" }}>
             <div style={{ position: "absolute", top: -60, right: -60, width: 200, height: 200, background: "radial-gradient(circle, rgba(13,148,136,0.08) 0%, transparent 70%)", pointerEvents: "none" }} />
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 20, position: "relative", zIndex: 1 }}>
               <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-                <div style={{ width: 48, height: 48, borderRadius: 14, background: "linear-gradient(135deg, #0d9488 0%, #0f766e 100%)", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontWeight: 800, fontSize: "1.1rem", boxShadow: "0 4px 14px rgba(13,148,136,0.25)" }}>
+                <div style={{ width: 48, height: 48, borderRadius: 14, background: "linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-red) 100%)", display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", fontWeight: 800, fontSize: "1.1rem", boxShadow: "0 4px 14px rgba(13,148,136,0.25)" }}>
                   B1
                 </div>
                 <div>
-                  <h1 style={{ fontSize: "1.5rem", fontWeight: 800, letterSpacing: "-0.03em", color: "#0f172a", margin: 0, lineHeight: 1.2 }}>
+                  <h1 style={{ fontSize: "1.5rem", fontWeight: 800, letterSpacing: "-0.03em", color: "var(--text-primary)", margin: 0, lineHeight: 1.2 }}>
                     Vokabel-Trainer
                   </h1>
                   <p style={{ fontSize: "0.82rem", color: "#64748b", margin: "4px 0 0", fontWeight: 500 }}>
@@ -333,7 +333,7 @@ export default function VocabularyPage() {
                   <BookOpen size={15} color="#2dd4bf" /> Focus Mode starten
                 </button>
                 <Link href="/">
-                  <button style={{ padding: "10px 20px", background: "#fff", color: "#334155", border: "1px solid #e2e8f0", borderRadius: 12, fontSize: "0.8rem", fontWeight: 600, cursor: "pointer", transition: "all 0.2s" }}>
+                  <button style={{ padding: "10px 20px", background: "var(--surface-card)", color: "var(--text-primary)", border: "1px solid var(--border-color)", borderRadius: 12, fontSize: "0.8rem", fontWeight: 600, cursor: "pointer", transition: "all 0.2s" }}>
                     ← Dashboard
                   </button>
                 </Link>
@@ -349,30 +349,30 @@ export default function VocabularyPage() {
               { icon: <CheckCircle size={18} color="#10b981" />, label: "Gelernt", value: `${learnedCount}`, sub: `${learnedPercentage}% abgeschlossen`, accent: "#10b981" },
               { icon: <Star size={18} color="#f59e0b" />, label: "Favoriten", value: `${favoriteCount}`, sub: "markierte Wörter", accent: "#f59e0b" },
             ].map((s, i) => (
-              <div key={i} style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 16, padding: "20px 22px", display: "flex", flexDirection: "column", gap: 8, boxShadow: "0 1px 3px rgba(15,23,42,0.03)", transition: "all 0.2s", cursor: "default" }}>
+              <div key={i} style={{ background: "var(--surface-card)", border: "1px solid var(--border-color)", borderRadius: 16, padding: "20px 22px", display: "flex", flexDirection: "column", gap: 8, boxShadow: "0 1px 3px rgba(15,23,42,0.03)", transition: "all 0.2s", cursor: "default" }}>
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                  <span style={{ fontSize: "0.7rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "#94a3b8" }}>{s.label}</span>
+                  <span style={{ fontSize: "0.7rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.06em", color: "var(--text-muted)" }}>{s.label}</span>
                   {s.icon}
                 </div>
-                <span style={{ fontSize: "1.6rem", fontWeight: 800, color: "#0f172a", letterSpacing: "-0.02em" }}>{s.value}</span>
+                <span style={{ fontSize: "1.6rem", fontWeight: 800, color: "var(--text-primary)", letterSpacing: "-0.02em" }}>{s.value}</span>
                 <span style={{ fontSize: "0.72rem", color: "#94a3b8", fontWeight: 500 }}>{s.sub}</span>
               </div>
             ))}
           </section>
 
           {/* ── PROGRESS BAR ── */}
-          <div style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 14, padding: "16px 22px", boxShadow: "0 1px 3px rgba(15,23,42,0.03)" }}>
+          <div style={{ background: "var(--surface-card)", border: "1px solid var(--border-color)", borderRadius: 14, padding: "16px 22px", boxShadow: "0 1px 3px rgba(15,23,42,0.03)" }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 }}>
-              <span style={{ fontSize: "0.75rem", fontWeight: 700, color: "#475569" }}>Lernfortschritt</span>
-              <span style={{ fontSize: "0.75rem", fontWeight: 800, color: "#0d9488" }}>{learnedPercentage}%</span>
+              <span style={{ fontSize: "0.75rem", fontWeight: 700, color: "var(--text-secondary)" }}>Lernfortschritt</span>
+              <span style={{ fontSize: "0.75rem", fontWeight: 800, color: "var(--accent-gold)" }}>{learnedPercentage}%</span>
             </div>
-            <div style={{ width: "100%", height: 8, background: "#f1f5f9", borderRadius: 8, overflow: "hidden" }}>
+            <div style={{ width: "100%", height: 8, background: "var(--bg-tertiary)", borderRadius: 8, overflow: "hidden" }}>
               <div style={{ height: "100%", width: `${learnedPercentage}%`, background: "linear-gradient(90deg, #0d9488, #14b8a6, #10b981)", borderRadius: 8, transition: "width 0.6s ease" }} />
             </div>
           </div>
 
           {/* ── SEARCH & FILTER TOOLBAR ── */}
-          <section style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 16, padding: "20px 24px", boxShadow: "0 1px 3px rgba(15,23,42,0.03)", display: "flex", flexDirection: "column", gap: 16 }}>
+          <section style={{ background: "var(--surface-card)", border: "1px solid var(--border-color)", borderRadius: 16, padding: "20px 24px", boxShadow: "0 1px 3px rgba(15,23,42,0.03)", display: "flex", flexDirection: "column", gap: 16 }}>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap", alignItems: "stretch" }}>
               {/* Search */}
               <div style={{ position: "relative", flex: "1 1 300px", minWidth: 200 }}>
@@ -380,7 +380,7 @@ export default function VocabularyPage() {
                 <input
                   type="text" placeholder="Suche nach Wort, Englisch oder Urdu..."
                   value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)}
-                  style={{ width: "100%", padding: "10px 14px 10px 40px", background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: 12, fontSize: "0.82rem", fontWeight: 500, outline: "none", transition: "all 0.2s", color: "#0f172a" }}
+                  style={{ width: "100%", padding: "10px 14px 10px 40px", background: "var(--bg-secondary)", border: "1px solid var(--border-color)", borderRadius: 12, fontSize: "0.82rem", fontWeight: 500, outline: "none", transition: "all 0.2s", color: "var(--text-primary)" }}
                 />
               </div>
               {/* Quick filters inline */}
@@ -389,38 +389,38 @@ export default function VocabularyPage() {
                 { val: posFilter, set: setPosFilter, opts: [["ALL", "Alle Wortarten"], ["NOUN", "Nomen"], ["VERB", "Verben"], ["ADJECTIVE", "Adjektive"], ["PHRASE", "Redewendungen"], ["OTHER", "Andere"]] },
               ].map((filter, fi) => (
                 <select key={fi} value={filter.val} onChange={(e) => filter.set(e.target.value)}
-                  style={{ padding: "10px 14px", background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: 12, fontSize: "0.78rem", fontWeight: 600, color: "#475569", cursor: "pointer", outline: "none", minWidth: 140 }}>
+                  style={{ padding: "10px 14px", background: "var(--bg-secondary)", border: "1px solid var(--border-color)", borderRadius: 12, fontSize: "0.78rem", fontWeight: 600, color: "var(--text-secondary)", cursor: "pointer", outline: "none", minWidth: 140 }}>
                   {filter.opts.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
                 </select>
               ))}
               {/* Settings toggle */}
               <button onClick={() => setShowSettings(!showSettings)}
-                style={{ padding: "10px 18px", background: showSettings ? "#f0fdfa" : "#f8fafc", border: `1px solid ${showSettings ? "#99f6e4" : "#e2e8f0"}`, borderRadius: 12, fontSize: "0.78rem", fontWeight: 700, color: showSettings ? "#0f766e" : "#475569", cursor: "pointer", display: "flex", alignItems: "center", gap: 6, transition: "all 0.2s", whiteSpace: "nowrap" }}>
+                style={{ padding: "10px 18px", background: showSettings ? "rgba(13, 148, 136, 0.1)" : "var(--bg-secondary)", border: `1px solid ${showSettings ? "var(--accent-gold)" : "var(--border-color)"}`, borderRadius: 12, fontSize: "0.78rem", fontWeight: 700, color: showSettings ? "var(--accent-gold)" : "var(--text-secondary)", cursor: "pointer", display: "flex", alignItems: "center", gap: 6, transition: "all 0.2s", whiteSpace: "nowrap" }}>
                 <SlidersHorizontal size={14} /> Erweitert <ChevronDown size={13} style={{ transform: showSettings ? "rotate(180deg)" : "none", transition: "0.2s" }} />
               </button>
             </div>
 
             {/* Expanded settings */}
             {showSettings && (
-              <div style={{ borderTop: "1px solid #f1f5f9", paddingTop: 16, display: "flex", flexDirection: "column", gap: 16, animation: "fadeIn 0.2s ease-out" }}>
+              <div style={{ borderTop: "1px solid var(--border-color)", paddingTop: 16, display: "flex", flexDirection: "column", gap: 16, animation: "fadeIn 0.2s ease-out" }}>
                 {/* Extra filters row */}
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(180px, 1fr))", gap: 10 }}>
                   <select value={topicFilter} onChange={(e) => setTopicFilter(e.target.value)}
-                    style={{ padding: "8px 12px", background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: 10, fontSize: "0.76rem", fontWeight: 600, color: "#475569", cursor: "pointer", outline: "none" }}>
+                    style={{ padding: "8px 12px", background: "var(--bg-secondary)", border: "1px solid var(--border-color)", borderRadius: 10, fontSize: "0.76rem", fontWeight: 600, color: "var(--text-secondary)", cursor: "pointer", outline: "none" }}>
                     <option value="ALL">🏷️ Alle Themen</option>
                     {["Wohnen", "Arbeit", "Gesundheit", "Reisen", "Familie", "Freizeit", "Einkaufen", "Umwelt", "Schule-Bildung", "Alltagsprobleme"].map(t => <option key={t} value={t}>{t}</option>)}
                   </select>
                   <select value={difficultyFilter} onChange={(e) => setDifficultyFilter(e.target.value)}
-                    style={{ padding: "8px 12px", background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: 10, fontSize: "0.76rem", fontWeight: 600, color: "#475569", cursor: "pointer", outline: "none" }}>
+                    style={{ padding: "8px 12px", background: "var(--bg-secondary)", border: "1px solid var(--border-color)", borderRadius: 10, fontSize: "0.76rem", fontWeight: 600, color: "var(--text-secondary)", cursor: "pointer", outline: "none" }}>
                     <option value="ALL">🔥 Alle Stufen</option>
                     <option value="EASY">Einfach</option><option value="MEDIUM">Mittel</option><option value="HARD">Schwer</option>
                   </select>
                   <div style={{ display: "flex", gap: 6, alignItems: "center" }}>
                     <select value={sortField} onChange={(e) => setSortField(e.target.value as any)}
-                      style={{ flex: 1, padding: "8px 12px", background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: 10, fontSize: "0.76rem", fontWeight: 600, color: "#475569", cursor: "pointer", outline: "none" }}>
+                      style={{ flex: 1, padding: "8px 12px", background: "var(--bg-secondary)", border: "1px solid var(--border-color)", borderRadius: 10, fontSize: "0.76rem", fontWeight: 600, color: "var(--text-secondary)", cursor: "pointer", outline: "none" }}>
                       <option value="german">A–Z Sortierung</option><option value="difficulty">Nach Schwierigkeit</option><option value="learned">Nach Lernstatus</option>
                     </select>
-                    <button onClick={() => setSortAsc(!sortAsc)} style={{ padding: "8px 10px", background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: 10, cursor: "pointer", fontSize: "0.78rem", fontWeight: 800, color: "#475569" }}>
+                    <button onClick={() => setSortAsc(!sortAsc)} style={{ padding: "8px 10px", background: "var(--bg-secondary)", border: "1px solid var(--border-color)", borderRadius: 10, cursor: "pointer", fontSize: "0.78rem", fontWeight: 800, color: "var(--text-secondary)" }}>
                       {sortAsc ? "▲" : "▼"}
                     </button>
                   </div>
@@ -433,7 +433,7 @@ export default function VocabularyPage() {
                     <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
                       {([["basic", "📄 Basis"], ["sentences", "💬 Sätze"], ["grammar", "🏷️ Grammatik"], ["exam", "📝 Nur Deutsch"]] as const).map(([k, l]) => (
                         <button key={k} onClick={() => applyColumnPreset(k)}
-                          style={{ padding: "6px 14px", background: "#fff", border: "1px solid #e2e8f0", borderRadius: 8, fontSize: "0.72rem", fontWeight: 600, color: "#475569", cursor: "pointer", transition: "all 0.15s" }}>
+                          style={{ padding: "6px 14px", background: "var(--bg-secondary)", border: "1px solid var(--border-color)", borderRadius: 8, fontSize: "0.72rem", fontWeight: 600, color: "var(--text-secondary)", cursor: "pointer", transition: "all 0.15s" }}>
                           {l}
                         </button>
                       ))}
@@ -444,7 +444,7 @@ export default function VocabularyPage() {
                     <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
                       {([["normal", "Normal"], ["meanings", "Bedeutungen"], ["articles", "Artikel"], ["sentences", "Sätze"], ["selftest", "🎯 Komplett"]] as const).map(([k, l]) => (
                         <button key={k} onClick={() => applyStudyPreset(k)}
-                          style={{ padding: "6px 14px", background: studyMode === k ? (k === "selftest" ? "#be123c" : "#0f172a") : "#fff", border: `1px solid ${studyMode === k ? "transparent" : "#e2e8f0"}`, borderRadius: 8, fontSize: "0.72rem", fontWeight: 700, color: studyMode === k ? "#fff" : "#475569", cursor: "pointer", transition: "all 0.15s" }}>
+                          style={{ padding: "6px 14px", background: studyMode === k ? (k === "selftest" ? "#be123c" : "var(--accent-black)") : "var(--bg-secondary)", border: `1px solid ${studyMode === k ? "transparent" : "var(--border-color)"}`, borderRadius: 8, fontSize: "0.72rem", fontWeight: 700, color: studyMode === k ? "#fff" : "var(--text-secondary)", cursor: "pointer", transition: "all 0.15s" }}>
                           {l}
                         </button>
                       ))}
@@ -458,7 +458,7 @@ export default function VocabularyPage() {
                   <div style={{ display: "flex", gap: 4, flexWrap: "wrap" }}>
                     {Object.keys(columnVisibility).map((col) => (
                       <button key={col} onClick={() => toggleColumnVisibility(col)}
-                        style={{ padding: "4px 10px", background: columnVisibility[col] ? "#0f172a" : "#f8fafc", border: `1px solid ${columnVisibility[col] ? "#0f172a" : "#e2e8f0"}`, borderRadius: 6, fontSize: "0.62rem", fontWeight: 800, color: columnVisibility[col] ? "#fff" : "#94a3b8", cursor: "pointer", textTransform: "uppercase", letterSpacing: "0.03em", transition: "all 0.15s" }}>
+                        style={{ padding: "4px 10px", background: columnVisibility[col] ? "var(--accent-black)" : "var(--bg-secondary)", border: `1px solid ${columnVisibility[col] ? "var(--accent-black)" : "var(--border-color)"}`, borderRadius: 6, fontSize: "0.62rem", fontWeight: 800, color: columnVisibility[col] ? "#fff" : "var(--text-muted)", cursor: "pointer", textTransform: "uppercase", letterSpacing: "0.03em", transition: "all 0.15s" }}>
                         {col.replace("sentenceDe", "Satz DE").replace("sentenceEn", "Satz EN").replace("caseInfo", "Fall")}
                       </button>
                     ))}
@@ -467,10 +467,10 @@ export default function VocabularyPage() {
 
                 {/* Blur helpers */}
                 <div style={{ display: "flex", gap: 8 }}>
-                  <button onClick={() => setRevealAll(!revealAll)} style={{ padding: "6px 14px", background: revealAll ? "#fff1f2" : "#fff", border: `1px solid ${revealAll ? "#fecdd3" : "#e2e8f0"}`, borderRadius: 8, fontSize: "0.72rem", fontWeight: 700, color: revealAll ? "#be123c" : "#475569", cursor: "pointer" }}>
+                  <button onClick={() => setRevealAll(!revealAll)} style={{ padding: "6px 14px", background: revealAll ? "rgba(239, 68, 68, 0.1)" : "var(--bg-secondary)", border: `1px solid ${revealAll ? "rgba(239, 68, 68, 0.3)" : "var(--border-color)"}`, borderRadius: 8, fontSize: "0.72rem", fontWeight: 700, color: revealAll ? "#f87171" : "var(--text-secondary)", cursor: "pointer" }}>
                     {revealAll ? "🙈 Verbergen" : "👁️ Alle aufdecken"}
                   </button>
-                  <button onClick={() => { setRevealedCells({}); setRevealAll(false); }} style={{ padding: "6px 14px", background: "#fff", border: "1px solid #e2e8f0", borderRadius: 8, fontSize: "0.72rem", fontWeight: 600, color: "#475569", cursor: "pointer", display: "flex", alignItems: "center", gap: 4 }}>
+                  <button onClick={() => { setRevealedCells({}); setRevealAll(false); }} style={{ padding: "6px 14px", background: "var(--bg-secondary)", border: "1px solid var(--border-color)", borderRadius: 8, fontSize: "0.72rem", fontWeight: 600, color: "var(--text-secondary)", cursor: "pointer", display: "flex", alignItems: "center", gap: 4 }}>
                     <RotateCcw size={11} /> Zurücksetzen
                   </button>
                 </div>
@@ -479,11 +479,11 @@ export default function VocabularyPage() {
           </section>
 
           {/* ── THE TABLE ── */}
-          <section style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 16, overflow: "hidden", boxShadow: "0 1px 3px rgba(15,23,42,0.04), 0 4px 12px rgba(15,23,42,0.02)" }}>
+          <section style={{ background: "var(--surface-card)", border: "1px solid var(--border-color)", borderRadius: 16, overflow: "hidden", boxShadow: "0 1px 3px rgba(15,23,42,0.04), 0 4px 12px rgba(15,23,42,0.02)" }}>
             <div style={{ overflowX: "auto" }}>
               <table style={{ width: "100%", borderCollapse: "collapse", textAlign: "left" }}>
                 <thead>
-                  <tr style={{ background: "#0f172a", color: "#e2e8f0", fontSize: "0.68rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em" }}>
+                  <tr style={{ background: "var(--accent-black)", color: "var(--text-primary)", fontSize: "0.68rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.08em" }}>
                     {columnVisibility.favorite && <th style={{ padding: "14px 12px", textAlign: "center", width: 44 }}>★</th>}
                     {columnVisibility.learned && <th style={{ padding: "14px 12px", textAlign: "center", width: 44 }}>✓</th>}
                     {columnVisibility.german && <th style={{ padding: "14px 16px", minWidth: 160 }}>Deutsch</th>}
@@ -506,9 +506,9 @@ export default function VocabularyPage() {
                     paginatedList.map((item, idx) => {
                       const isEven = idx % 2 === 0;
                       return (
-                        <tr key={item.id} style={{ background: item.learned ? "#f0fdf4" : isEven ? "#fff" : "#fafbfc", borderBottom: "1px solid #f1f5f9", transition: "background 0.15s" }}
-                          onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "#f0fdfa"; }}
-                          onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = item.learned ? "#f0fdf4" : isEven ? "#fff" : "#fafbfc"; }}>
+                        <tr key={item.id} style={{ background: item.learned ? "var(--learned-row-bg, #f0fdf4)" : isEven ? "var(--bg-primary)" : "var(--bg-secondary)", borderBottom: "1px solid var(--border-color)", transition: "background 0.15s" }}
+                          onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.background = "var(--bg-hover-row, #f0fdfa)"; }}
+                          onMouseLeave={(e) => { (e.currentTarget as HTMLElement).style.background = item.learned ? "var(--learned-row-bg, #f0fdf4)" : isEven ? "var(--bg-primary)" : "var(--bg-secondary)"; }}>
 
                           {columnVisibility.favorite && (
                             <td style={{ padding: "10px 12px", textAlign: "center" }}>
@@ -528,7 +528,7 @@ export default function VocabularyPage() {
                           {columnVisibility.german && (
                             <td style={{ padding: "10px 16px" }}>
                               <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
-                                <span style={{ fontWeight: 700, color: "#0f172a", fontSize: "0.88rem", letterSpacing: "-0.01em" }}>{item.german}</span>
+                                <span style={{ fontWeight: 700, color: "var(--text-primary)", fontSize: "0.88rem", letterSpacing: "-0.01em" }}>{item.german}</span>
                                 <button onClick={() => speakWord(item.german)}
                                   style={{ background: "none", border: "none", cursor: "pointer", color: "#94a3b8", padding: 2, borderRadius: 4, transition: "color 0.15s", lineHeight: 0 }}
                                   onMouseEnter={(e) => { (e.currentTarget as HTMLElement).style.color = "#0d9488"; }}
@@ -574,18 +574,18 @@ export default function VocabularyPage() {
                           {columnVisibility.caseInfo && (
                             <td style={{ padding: "10px 12px" }}>
                               {isFieldHidden(item.id, "caseInfo") ? <RevealButton onClick={() => handleCellReveal(item.id, "caseInfo")} label="Zeigen" />
-                                : item.caseInfo ? <span style={{ fontSize: "0.65rem", fontWeight: 800, background: "#f0fdfa", color: "#0f766e", border: "1px solid #99f6e4", padding: "3px 8px", borderRadius: 5, textTransform: "uppercase", letterSpacing: "0.04em" }}>{item.caseInfo}</span> : <span style={{ color: "#cbd5e1" }}>—</span>}
+                                : item.caseInfo ? <span style={{ fontSize: "0.65rem", fontWeight: 800, background: "var(--bg-secondary)", color: "var(--text-primary)", border: "1px solid var(--border-color)", padding: "3px 8px", borderRadius: 5, textTransform: "uppercase", letterSpacing: "0.04em" }}>{item.caseInfo}</span> : <span style={{ color: "#cbd5e1" }}>—</span>}
                             </td>
                           )}
 
                           {columnVisibility.english && (
-                            <td style={{ padding: "10px 16px", fontWeight: 600, color: "#334155", fontSize: "0.82rem" }}>
+                            <td style={{ padding: "10px 16px", fontWeight: 600, color: "var(--text-secondary)", fontSize: "0.82rem" }}>
                               {isFieldHidden(item.id, "english") ? <RevealButton onClick={() => handleCellReveal(item.id, "english")} label="👁️ English" /> : item.english}
                             </td>
                           )}
 
                           {columnVisibility.urdu && (
-                            <td style={{ padding: "10px 16px", fontWeight: 700, color: "#1e293b", textAlign: "right", fontSize: "0.9rem", direction: "rtl" }} dir="rtl">
+                            <td style={{ padding: "10px 16px", fontWeight: 700, color: "var(--text-primary)", textAlign: "right", fontSize: "0.9rem", direction: "rtl" }} dir="rtl">
                               {isFieldHidden(item.id, "urdu") ? <RevealButton onClick={() => handleCellReveal(item.id, "urdu")} label="👁️ اردو" /> : item.urdu}
                             </td>
                           )}
@@ -630,11 +630,11 @@ export default function VocabularyPage() {
             </div>
 
             {/* ── PAGINATION FOOTER ── */}
-            <div style={{ background: "#f8fafc", borderTop: "1px solid #e2e8f0", padding: "14px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 12 }}>
+            <div style={{ background: "var(--bg-secondary)", borderTop: "1px solid var(--border-color)", padding: "14px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 12 }}>
               <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                <span style={{ fontSize: "0.75rem", fontWeight: 600, color: "#64748b" }}>Pro Seite:</span>
+                <span style={{ fontSize: "0.75rem", fontWeight: 600, color: "var(--text-secondary)" }}>Pro Seite:</span>
                 <select value={pageSize} onChange={(e) => { const n = Number(e.target.value); setPageSize(n); savePreference("vocab_page_size", n); }}
-                  style={{ padding: "6px 10px", background: "#fff", border: "1px solid #e2e8f0", borderRadius: 8, fontSize: "0.75rem", fontWeight: 600, color: "#475569", cursor: "pointer" }}>
+                  style={{ padding: "6px 10px", background: "var(--bg-secondary)", border: "1px solid var(--border-color)", borderRadius: 8, fontSize: "0.75rem", fontWeight: 600, color: "var(--text-secondary)", cursor: "pointer" }}>
                   <option value={20}>20</option><option value={50}>50</option><option value={100}>100</option>
                 </select>
               </div>
@@ -645,19 +645,19 @@ export default function VocabularyPage() {
                   { label: "‹ Zurück", action: () => setCurrentPage((p) => Math.max(1, p - 1)), disabled: currentPage === 1 },
                 ].map((b, i) => (
                   <button key={i} onClick={b.action} disabled={b.disabled}
-                    style={{ padding: "6px 12px", background: "#fff", border: "1px solid #e2e8f0", borderRadius: 8, fontSize: "0.75rem", fontWeight: 600, color: b.disabled ? "#cbd5e1" : "#475569", cursor: b.disabled ? "default" : "pointer", opacity: b.disabled ? 0.5 : 1 }}>
+                    style={{ padding: "6px 12px", background: "var(--bg-secondary)", border: "1px solid var(--border-color)", borderRadius: 8, fontSize: "0.75rem", fontWeight: 600, color: b.disabled ? "var(--text-muted)" : "var(--text-secondary)", cursor: b.disabled ? "default" : "pointer", opacity: b.disabled ? 0.5 : 1 }}>
                     {b.label}
                   </button>
                 ))}
-                <span style={{ padding: "0 12px", fontSize: "0.75rem", fontWeight: 700, color: "#475569" }}>
-                  Seite <strong style={{ color: "#0f172a" }}>{currentPage}</strong> von <strong style={{ color: "#0f172a" }}>{totalPages}</strong>
+                <span style={{ padding: "0 12px", fontSize: "0.75rem", fontWeight: 700, color: "var(--text-secondary)" }}>
+                  Seite <strong style={{ color: "var(--text-primary)" }}>{currentPage}</strong> von <strong style={{ color: "var(--text-primary)" }}>{totalPages}</strong>
                 </span>
                 {[
                   { label: "Weiter ›", action: () => setCurrentPage((p) => Math.min(totalPages, p + 1)), disabled: currentPage === totalPages },
                   { label: "⏭", action: () => setCurrentPage(totalPages), disabled: currentPage === totalPages },
                 ].map((b, i) => (
                   <button key={i} onClick={b.action} disabled={b.disabled}
-                    style={{ padding: "6px 12px", background: b.disabled ? "#fff" : (i === 0 ? "linear-gradient(135deg, #0d9488, #0f766e)" : "#fff"), border: `1px solid ${b.disabled ? "#e2e8f0" : (i === 0 ? "#0d9488" : "#e2e8f0")}`, borderRadius: 8, fontSize: "0.75rem", fontWeight: 700, color: b.disabled ? "#cbd5e1" : (i === 0 ? "#fff" : "#475569"), cursor: b.disabled ? "default" : "pointer", opacity: b.disabled ? 0.5 : 1 }}>
+                    style={{ padding: "6px 12px", background: b.disabled ? "var(--bg-secondary)" : (i === 0 ? "linear-gradient(135deg, var(--accent-gold), var(--accent-red))" : "var(--bg-secondary)"), border: `1px solid ${b.disabled ? "var(--border-color)" : (i === 0 ? "var(--accent-gold)" : "var(--border-color)")}`, borderRadius: 8, fontSize: "0.75rem", fontWeight: 700, color: b.disabled ? "var(--text-muted)" : (i === 0 ? "#fff" : "var(--text-secondary)"), cursor: b.disabled ? "default" : "pointer", opacity: b.disabled ? 0.5 : 1 }}>
                     {b.label}
                   </button>
                 ))}
