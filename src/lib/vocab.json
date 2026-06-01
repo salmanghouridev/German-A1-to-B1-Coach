@@ -1,0 +1,4904 @@
+{
+  "ab": [
+    "from (e.g. time)",
+    "سے (وقت کے لئے)",
+    "Preposition",
+    "Ab morgen lerne ich jeden Tag Deutsch. (From tomorrow I will learn German every day.)"
+  ],
+  "ab und zu": [
+    "now and again",
+    "کبھی کبھار",
+    "Adverb / Phrase",
+    "Ich gehe ab und zu im Park spazieren. (I go walking in the park now and again.)"
+  ],
+  "der Abend, -e": [
+    "evening",
+    "شام",
+    "Noun",
+    "Am Abend trinke ich gerne eine Tasse warmen Tee. (In the evening I like to drink a cup of warm tea.)"
+  ],
+  "als / wenn": [
+    "when / if",
+    "جب / اگر",
+    "Conjunction",
+    "Wenn ich Zeit habe, lerne ich Deutsch. (When I have time, I learn German.)"
+  ],
+  "bald": [
+    "soon",
+    "جلد ہی",
+    "Adverb",
+    "Bis bald! Ich hoffe, wir sehen uns sehr bald wieder. (See you soon! I hope we see each other again very soon.)"
+  ],
+  "bevor": [
+    "before",
+    "سے پہلے",
+    "Conjunction",
+    "Zieh deine Schuhe aus, bevor du ins Zimmer gehst. (Take off your shoes before you go into the room.)"
+  ],
+  "damals": [
+    "then / at that time",
+    "اس وقت / تب",
+    "Adverb",
+    "Damals wohnten wir noch in einem kleinen Dorf. (At that time we still lived in a small village.)"
+  ],
+  "dann": [
+    "then",
+    "تب / پھر",
+    "Adverb",
+    "Zuerst lernen wir Grammatik, dann machen wir Pause. (First we learn grammar, then we take a break.)"
+  ],
+  "endlich / zuletzt": [
+    "finally / at last",
+    "بالاخر / آخر کار",
+    "Adverb",
+    "Schließlich haben wir das Ziel erreicht. (Finally we have reached the goal.)"
+  ],
+  "erst": [
+    "not until / only",
+    "پہلے نہیں / صرف",
+    "Adverb",
+    "Der Kurs beginnt erst um neun Uhr. (Der Kurs beginnt erst um neun Uhr.)"
+  ],
+  "früh": [
+    "early",
+    "جلدی",
+    "Adjective",
+    "Ich muss morgen sehr früh aufstehen. (Ich muss morgen sehr früh aufstehen.)"
+  ],
+  "gestern": [
+    "yesterday",
+    "گزشتہ کل",
+    "Adverb",
+    "Gestern war ich den ganzen Tag im Büro. (Gestern war ich den ganzen Tag im Büro.)"
+  ],
+  "gewöhnlich": [
+    "usually",
+    "عام طور پر",
+    "Adverb",
+    "Gewöhnlich trinke ich morgens schwarzen Kaffee. (Gewöhnlich trinke ich morgens schwarzen Kaffee.)"
+  ],
+  "heute": [
+    "today",
+    "آج",
+    "Adverb",
+    "Heute ist das Wetter angenehm warm. (Heute ist das Wetter angenehm warm.)"
+  ],
+  "immer": [
+    "always",
+    "ہمیشہ",
+    "Adverb",
+    "Er ist immer pünktlich im Deutschkurs. (Er ist immer pünktlich im Deutschkurs.)"
+  ],
+  "manchmal": [
+    "sometimes",
+    "کبھی کبھی",
+    "Adverb",
+    "Manchmal trinke ich grünen Tee am Nachmittag. (Manchmal trinke ich grünen Tee am Nachmittag.)"
+  ],
+  "der Mittag, -e": [
+    "midday",
+    "دوپہر",
+    "Noun",
+    "Am Mittag essen wir zusammen. (Am Mittag essen wir zusammen.)"
+  ],
+  "die Mitte, -n": [
+    "middle",
+    "درمیان",
+    "Noun",
+    "Er steht in der Mitte des Zimmers. (Er steht in der Mitte des Zimmers.)"
+  ],
+  "die Mitternacht": [
+    "midnight",
+    "آدھی رات",
+    "Noun",
+    "Es ist fast Mitternacht, wir müssen schlafen. (Es ist fast Mitternacht, wir müssen schlafen.)"
+  ],
+  "der Monat, -e": [
+    "month",
+    "مہینہ",
+    "Noun",
+    "Ein Monat hat vier Wochen. (Ein Monat hat vier Wochen.)"
+  ],
+  "morgen": [
+    "tomorrow",
+    "آنے والا کل",
+    "Adverb",
+    "Morgen fahre ich nach Berlin. (Morgen fahre ich nach Berlin.)"
+  ],
+  "der Morgen, -": [
+    "morning",
+    "صبح",
+    "Noun",
+    "Guten Morgen, wie geht es dir? (Guten Morgen, wie geht es dir?)"
+  ],
+  "nachdem": [
+    "after",
+    "کے بعد",
+    "Conjunction",
+    "Nachdem ich gegessen hatte, ging ich schlafen. (Nachdem ich gegessen hatte, ging ich schlafen.)"
+  ],
+  "nachher": [
+    "afterwards",
+    "بعد میں",
+    "Adverb",
+    "Wir lernen jetzt, nachher spielen wir. (Wir lernen jetzt, nachher spielen wir.)"
+  ],
+  "der Nachmittag, -e": [
+    "afternoon",
+    "سہ پہر",
+    "Noun",
+    "Am Nachmittag trinke ich Kaffee. (Am Nachmittag trinke ich Kaffee.)"
+  ],
+  "nächst": [
+    "next",
+    "اگلا",
+    "Adjective",
+    "Nächste Woche haben wir Urlaub. (Nächste Woche haben wir Urlaub.)"
+  ],
+  "neulich": [
+    "recently",
+    "حال ہی میں",
+    "Adverb",
+    "Ich habe neulich meinen Freund getroffen. (Ich habe neulich meinen Freund getroffen.)"
+  ],
+  "nicht mehr": [
+    "no longer",
+    "اب نہیں",
+    "Adverb",
+    "Ich rauche nicht mehr. (Ich rauche nicht mehr.)"
+  ],
+  "nie": [
+    "never",
+    "کبھی نہیں",
+    "Adverb",
+    "Ich werde das nie vergessen. (Ich werde das nie vergessen.)"
+  ],
+  "noch": [
+    "still",
+    "ابھی تک",
+    "Adverb",
+    "Er lernt noch für die Prüfung. (Er lernt noch für die Prüfung.)"
+  ],
+  "noch nicht": [
+    "not yet",
+    "ابھی تک نہیں",
+    "Adverb",
+    "Das Essen ist noch nicht fertig. (Das Essen ist noch nicht fertig.)"
+  ],
+  "plötzlich": [
+    "suddenly",
+    "اچانک",
+    "Adverb",
+    "Plötzlich fing es stark an zu regnen. (Plötzlich fing es stark an zu regnen.)"
+  ],
+  "schon": [
+    "already",
+    "پہلے ہی",
+    "Adverb",
+    "Ich bin schon seit zwei Stunden hier. (Ich bin schon seit zwei Stunden hier.)"
+  ],
+  "sobald": [
+    "as soon as",
+    "جیسے ہی",
+    "Conjunction",
+    "Ich rufe dich an, sobald ich ankomme. (Ich rufe dich an, sobald ich ankomme.)"
+  ],
+  "sofort": [
+    "immediately",
+    "فوراً",
+    "Adverb",
+    "Bitte antworten Sie sofort. (Bitte antworten Sie sofort.)"
+  ],
+  "täglich": [
+    "daily",
+    "روزانہ",
+    "Adverb",
+    "Lerne täglich zehn neue Wörter. (Lerne täglich zehn neue Wörter.)"
+  ],
+  "übermorgen": [
+    "day after tomorrow",
+    "پرسوں",
+    "Adverb",
+    "Übermorgen fliegen wir nach München. (Übermorgen fliegen wir nach München.)"
+  ],
+  "vorgestern": [
+    "day before yesterday",
+    "گزشتہ پرسوں",
+    "Adverb",
+    "Vorgestern war ich beim Arzt. (Vorgestern war ich beim Arzt.)"
+  ],
+  "vorher": [
+    "beforehand",
+    "پہلے سے",
+    "Adverb",
+    "Du musst dich vorher anmelden. (Du musst dich vorher anmelden.)"
+  ],
+  "der Vormittag, -e": [
+    "morning (before noon)",
+    "دوپہر سے پہلے",
+    "Noun",
+    "Am Vormittag bin ich in der Schule. (Am Vormittag bin ich in der Schule.)"
+  ],
+  "zuerst": [
+    "at first",
+    "سب سے پہلے",
+    "Adverb",
+    "Zuerst machen wir die Hausaufgaben. (Zuerst machen wir die Hausaufgaben.)"
+  ],
+  "aber": [
+    "but / however",
+    "لیکن / مگر",
+    "Conjunction",
+    "Es ist kalt draußen, aber die Sonne scheint hell. (Es ist kalt draußen, aber die Sonne scheint hell.)"
+  ],
+  "alle": [
+    "all / everyone",
+    "سب / تمام",
+    "Pronoun",
+    "Alle meine Freunde kommen zu meiner Geburtstagsparty. (Alle meine Freunde kommen zu meiner Geburtstagsparty.)"
+  ],
+  "allein": [
+    "alone",
+    "اکیلا",
+    "Adjective",
+    "Er wohnt ganz allein in einer großen Wohnung. (Er wohnt ganz allein in einer großen Wohnung.)"
+  ],
+  "also / so": [
+    "therefore / so",
+    "پس / اس لئے",
+    "Conjunction / Adverb",
+    "Ich bin krank, also bleibe ich heute im Bett. (Ich bin krank, also bleibe ich heute im Bett.)"
+  ],
+  "andere": [
+    "other",
+    "دوسرا / مختلف",
+    "Adjective",
+    "Wir brauchen eine andere Lösung für dieses Problem. (Wir brauchen eine andere Lösung für dieses Problem.)"
+  ],
+  "anderthalb": [
+    "one and a half",
+    "ڈیڑھ",
+    "Numeral",
+    "Die Fahrt dauert anderthalb Stunden mit der U-Bahn. (Die Fahrt dauert anderthalb Stunden mit der U-Bahn.)"
+  ],
+  "anfangen": [
+    "to begin / start",
+    "شروع کرنا",
+    "Verb",
+    "Der Deutschkurs fängt am nächsten Montag an. (Der Deutschkurs fängt am nächsten Montag an.)"
+  ],
+  "die Antwort, -en": [
+    "answer",
+    "جواب",
+    "Noun",
+    "Ich kenne die richtige Antwort auf deine Frage nicht. (Ich kenne die richtige Antwort auf deine Frage nicht.)"
+  ],
+  "antworten": [
+    "to answer",
+    "جواب دینا",
+    "Verb",
+    "Bitte antworten Sie schnell auf diese E-Mail. (Bitte antworten Sie schnell auf diese E-Mail.)"
+  ],
+  "die Art, -en": [
+    "sort / kind",
+    "قسم / طریقہ",
+    "Noun",
+    "Es gibt verschiedene Arten von Tieren. (Es gibt verschiedene Arten von Tieren.)"
+  ],
+  "auch": [
+    "also / too",
+    "بھی",
+    "Adverb",
+    "Ich lerne Deutsch und ich lerne auch Englisch. (Ich lerne Deutsch und ich lerne auch Englisch.)"
+  ],
+  "Auf Wiedersehen": [
+    "good-bye",
+    "الوداع / پھر ملیں گے",
+    "Phrase",
+    "Auf Wiedersehen! Bis zum nächsten Mal. (Auf Wiedersehen! Bis zum nächsten Mal.)"
+  ],
+  "der Augenblick, -e": [
+    "moment",
+    "لمحہ",
+    "Noun",
+    "Warten Sie bitte einen kleinen Augenblick. (Warten Sie bitte einen kleinen Augenblick.)"
+  ],
+  "ausgezeichnet": [
+    "excellent / outstanding",
+    "بہترین / شاندار",
+    "Adjective",
+    "Das Essen in diesem Restaurant schmeckt ausgezeichnet. (Das Essen in diesem Restaurant schmeckt ausgezeichnet.)"
+  ],
+  "außer": [
+    "except for / besides",
+    "کے علاوہ / کے سوا",
+    "Preposition",
+    "Alle waren pünktlich im Kurs außer mir. (Alle waren pünktlich im Kurs außer mir.)"
+  ],
+  "befriedigend": [
+    "satisfactory",
+    "تسلی بخش / اطمینان بخش",
+    "Adjective",
+    "Das Prüfungsergebnis war befriedigend. (Das Prüfungsergebnis war befriedigend.)"
+  ],
+  "beginnen": [
+    "to begin / start",
+    "شروع کرنا",
+    "Verb",
+    "Die Vorlesung beginnt pünktlich um zehn Uhr. (Die Vorlesung beginnt pünktlich um zehn Uhr.)"
+  ],
+  "begrüßen": [
+    "to greet",
+    "خوش آمدید کہنا / سلام کرنا",
+    "Verb",
+    "Der Gastgeber begrüßt alle Gäste herzlich. (Der Gastgeber begrüßt alle Gäste herzlich.)"
+  ],
+  "behalten": [
+    "to keep",
+    "پاس رکھنا / برقرار رکھنا",
+    "Verb",
+    "Du darfst dieses schöne Buch behalten. (Du darfst dieses schöne Buch behalten.)"
+  ],
+  "behandeln": [
+    "to treat",
+    "علاج کرنا / برتاؤ کرنا",
+    "Verb",
+    "Der Arzt behandelt den kranken Patienten. (Der Arzt behandelt den kranken Patienten.)"
+  ],
+  "die Behandlung, -en": [
+    "treatment",
+    "علاج",
+    "Noun",
+    "Die medizinische Behandlung dauert zwei Wochen. (Die medizinische Behandlung dauert zwei Wochen.)"
+  ],
+  "beide": [
+    "both",
+    "دونوں",
+    "Pronoun / Adjective",
+    "Beide Brüder studieren an der Universität. (Beide Brüder studieren an der Universität.)"
+  ],
+  "das Beispiel, -e": [
+    "example",
+    "مثال",
+    "Noun",
+    "Können Sie mir bitte ein Beispiel geben? (Können Sie mir bitte ein Beispiel geben?)"
+  ],
+  "bekommen": [
+    "to receive",
+    "حاصل کرنا / ملنا",
+    "Verb",
+    "Ich habe gestern ein schönes Geschenk bekommen. (Ich habe gestern ein schönes Geschenk bekommen.)"
+  ],
+  "beliebt": [
+    "popular",
+    "مقبول / پسندیدہ",
+    "Adjective",
+    "Fußball ist ein sehr beliebter Sport in Deutschland. (Fußball ist ein sehr beliebter Sport in Deutschland.)"
+  ],
+  "bemerken": [
+    "to notice",
+    "محسوس کرنا / غور کرنا",
+    "Verb",
+    "Er bemerkte sofort den Fehler im Text. (Er bemerkte sofort den Fehler im Text.)"
+  ],
+  "benutzen": [
+    "to use",
+    "استعمال کرنا",
+    "Verb",
+    "Kann ich bitte deinen Kugelschreiber benutzen? (Kann ich bitte deinen Kugelschreiber benutzen?)"
+  ],
+  "bequem": [
+    "comfortable",
+    "آرام دہ",
+    "Adjective",
+    "Das neue Sofa im Wohnzimmer ist sehr bequem. (Das neue sofa im Wohnzimmer ist sehr bequem.)"
+  ],
+  "besitzen": [
+    "to own",
+    "ملکیت ہونا / پاس ہونا",
+    "Verb",
+    "Wir besitzen ein kleines Haus mit einem Garten. (Wir besitzen ein kleines Haus mit einem Garten.)"
+  ],
+  "besonders": [
+    "particularly / especially",
+    "خاص طور پر",
+    "Adverb",
+    "Das Essen schmeckt heute besonders lecker. (Das Essen schmeckt heute besonders lecker.)"
+  ],
+  "besser": [
+    "better",
+    "بہتر",
+    "Adjective / Adverb",
+    "Ich fühle mich heute schon viel besser. (Ich fühle mich heute schon viel besser.)"
+  ],
+  "besprechen": [
+    "to discuss",
+    "تبادلہ خیال کرنا / بات چیت کرنا",
+    "Verb",
+    "Wir müssen die Details morgen besprechen. (Wir müssen die Details morgen besprechen.)"
+  ],
+  "bestimmt": [
+    "definitely",
+    "یقیناً",
+    "Adverb",
+    "Ich werde bestimmt zu deiner Party kommen. (Ich werde bestimmt zu deiner Party kommen.)"
+  ],
+  "bestrafen": [
+    "to punish",
+    "سزا دینا",
+    "Verb",
+    "Der Lehrer bestraft die ungezogenen Schüler nicht. (Der Lehrer bestraft die ungezogenen Schüler nicht.)"
+  ],
+  "besuchen": [
+    "to visit",
+    "ملنے جانا / سیر کرنا",
+    "Verb",
+    "Am Wochenende besuche ich meine Großeltern. (Am Wochenende besuche ich meine Großeltern.)"
+  ],
+  "bieten / anbieten": [
+    "to offer",
+    "پیشکش کرنا / پیش کرنا",
+    "Verb",
+    "Kann ich Ihnen eine Tasse Kaffee anbieten? (Kann ich Ihnen eine Tasse Kaffee anbieten?)"
+  ],
+  "billig": [
+    "cheap",
+    "سستا",
+    "Adjective",
+    "Obst ist auf dem Markt meistens sehr billig. (Obst ist auf dem Markt meistens sehr billig.)"
+  ],
+  "ein bisschen": [
+    "a little",
+    "Thioda sa",
+    "Adverb",
+    "Ich spreche schon ein bisschen Deutsch. (Ich spreche schon ein bisschen Deutsch.)"
+  ],
+  "bitte": [
+    "please / you're welcome",
+    "مہربانی فرما کر / کوئی بات نہیں",
+    "Phrase",
+    "Nehmen Sie bitte Platz! (Nehmen Sie bitte Platz!)"
+  ],
+  "brauchen": [
+    "to need",
+    "ضرورت ہونا",
+    "Verb",
+    "Ich brauche dringend ein neues Wörterbuch. (Ich brauche dringend ein neues Wörterbuch.)"
+  ],
+  "brechen": [
+    "to break",
+    "توڑنا",
+    "Verb",
+    "Du darfst dir beim Sport nicht das Bein brechen. (Du darfst dir beim Sport nicht das Bein brechen.)"
+  ],
+  "breit": [
+    "wide",
+    "چوڑا / وسیع",
+    "Adjective",
+    "Die neue Straße ist sehr breit und sauber. (Die neue Straße ist sehr breit und sauber.)"
+  ],
+  "bringen": [
+    "to bring",
+    "لانا",
+    "Verb",
+    "Bringen Sie mir bitte ein Glas Wasser. (Bringen Sie mir bitte ein Glas Wasser.)"
+  ],
+  "d.h.": [
+    "i.e. / that is",
+    "یعنی",
+    "Phrase",
+    "Er kommt am Wochenende, d.h. am Samstag. (Er kommt am Wochenende, d.h. am Samstag.)"
+  ],
+  "danke / danken": [
+    "thank you / to thank",
+    "شکریہ / شکریہ ادا کرنا",
+    "Verb / Phrase",
+    "Ich danke Ihnen für Ihre freundliche Hilfe. (Ich danke Ihnen für Ihre freundliche Hilfe.)"
+  ],
+  "dass": [
+    "that",
+    "کہ",
+    "Conjunction",
+    "Ich hoffe, dass du morgen kommen kannst. (Ich hoffe, dass du morgen kommen kannst.)"
+  ],
+  "das Datum, -en": [
+    "date",
+    "تاریخ",
+    "Noun",
+    "Welches Datum haben wir heute? (Welches Datum haben wir heute?)"
+  ],
+  "dauern": [
+    "to last / take time",
+    "وقت لگنا / جاری رہنا",
+    "Verb",
+    "Die B1-Prüfung dauert insgesamt drei Stunden. (Die B1-Prüfung dauert insgesamt drei Stunden.)"
+  ],
+  "denken": [
+    "to think",
+    "سوچنا",
+    "Verb",
+    "Ich denke oft an meine Heimatstadt Lahore. (Ich denke oft an meine Heimatstadt Lahore.)"
+  ],
+  "dies": [
+    "this",
+    "یہ",
+    "Pronoun",
+    "Dieses Buch ist sehr gut für Deutschlerner. (Dieses Buch ist sehr gut für Deutschlerner.)"
+  ],
+  "das Ding, -e": [
+    "thing",
+    "چیز",
+    "Noun",
+    "Es gibt viele nützliche Dinge in der Küche. (Es gibt viele nützliche Dinge in der Küche.)"
+  ],
+  "doch": [
+    "yes (contradicting) / but",
+    "البتہ / کیوں نہیں",
+    "Conjunction / Adverb",
+    "Hast du kein Geld? Doch, ich habe Geld! (Hast du kein Geld? Doch, ich habe Geld!)"
+  ],
+  "drücken": [
+    "to press / push",
+    "دبانا",
+    "Verb",
+    "Bitte drücken Sie den roten Knopf zum Starten. (Bitte drücken Sie den roten Knopf zum Starten.)"
+  ],
+  "dürfen": [
+    "to be allowed to / may",
+    "اجازت ہونا / کر سکنا",
+    "Verb",
+    "Darf ich hier mein Auto parken? (Darf ich hier mein Auto parken?)"
+  ],
+  "das Dutzend, -e": [
+    "a dozen",
+    "درجن",
+    "Noun",
+    "Ich kaufe ein Dutzend frische Eier beim Markt. (Ich kaufe ein Dutzend frische Eier beim Markt.)"
+  ],
+  "eben": [
+    "just / simple",
+    "ابھی / بالکل",
+    "Adverb",
+    "Ich habe eben meine Hausaufgabe beendet. (Ich habe eben meine Hausaufgabe beendet.)"
+  ],
+  "ebenso": [
+    "just as / likewise",
+    "بالکل اسی طرح",
+    "Adverb",
+    "Er lernt fleißig, ebenso wie sein Bruder. (Er lernt fleißig, ebenso wie sein Bruder.)"
+  ],
+  "egal": [
+    "no matter / all the same",
+    "کوئی فرق نہیں پڑتا",
+    "Phrase",
+    "Das ist mir völlig egal! (Das ist mir völlig egal!)"
+  ],
+  "ehemalig": [
+    "former",
+    "سابقہ",
+    "Adjective",
+    "Unser ehemaliger Lehrer wohnt jetzt in Berlin. (Unser ehemaliger Lehrer wohnt jetzt in Berlin.)"
+  ],
+  "eigen": [
+    "own",
+    "اپنا",
+    "Adjective",
+    "Ich möchte eine eigene Wohnung mieten. (Ich möchte eine eigene Wohnung mieten.)"
+  ],
+  "sich beeilen": [
+    "to hurry",
+    "جلدی کرنا",
+    "Verb",
+    "Wir müssen uns beeilen, der Zug fährt gleich ab. (Wir müssen uns beeilen, der Zug fährt gleich ab.)"
+  ],
+  "einander": [
+    "each other",
+    "ایک دوسرے",
+    "Pronoun",
+    "Wir müssen einander beim Lernen helfen. (Wir müssen einander beim Lernen helfen.)"
+  ],
+  "einige": [
+    "some / a few",
+    "کچھ / چند",
+    "Pronoun / Adjective",
+    "Einige Schüler verstehen die Grammatik nicht. (Einige Schüler verstehen die Grammatik nicht.)"
+  ],
+  "einmal": [
+    "once",
+    "ایک بار",
+    "Adverb",
+    "Ich war erst einmal in Deutschland. (Ich war erst einmal in Deutschland.)"
+  ],
+  "einverstanden": [
+    "agreed",
+    "متفق",
+    "Adjective / Phrase",
+    "Ich bin mit deinem Vorschlag einverstanden. (Ich bin mit deinem Vorschlag einverstanden.)"
+  ],
+  "das Ende, -n": [
+    "end",
+    "خاتمہ / آخر",
+    "Noun",
+    "Das Ende des Films war sehr traurig. (Das Ende des Films war sehr traurig.)"
+  ],
+  "eng": [
+    "narrow / tight",
+    "تنگ / چست",
+    "Adjective",
+    "Die Hose ist mir leider zu eng. (Die Hose ist mir leider zu eng.)"
+  ],
+  "entfernt": [
+    "distant / away",
+    "دور / فاصلے پر",
+    "Adjective",
+    "Der Bahnhof ist fünf Kilometer entfernt. (Der Bahnhof ist fünf Kilometer entfernt.)"
+  ],
+  "sich entschuldigen": [
+    "to apologize",
+    "معافی مانگنا / معذرت کرنا",
+    "Verb",
+    "Er entschuldigt sich für seine Verspätung. (Er entschuldigt sich für seine Verspätung.)"
+  ],
+  "die Entschuldigung, -en": [
+    "excuse / apology",
+    "معذرت / معافی",
+    "Noun",
+    "Entschuldigung! Wo ist die nächste Apotheke? (Entschuldigung! Wo ist die nächste Apotheke?)"
+  ],
+  "entweder ... oder": [
+    "either ... or",
+    "یا تو ... یا",
+    "Conjunction",
+    "Wir gehen entweder ins Kino oder ins Theater. (Wir gehen entweder ins Kino oder ins Theater.)"
+  ],
+  "sich erinnern": [
+    "to remember",
+    "یاد کرنا",
+    "Verb",
+    "Ich erinnere mich gerne an meinen Urlaub. (Ich erinnere mich gerne an meinen Urlaub.)"
+  ],
+  "erkennen": [
+    "to recognize",
+    "پہچاننا",
+    "Verb",
+    "Ich konnte ihn auf dem Foto kaum erkennen. (Ich konnte ihn auf dem Foto kaum erkennen.)"
+  ],
+  "erzählen": [
+    "to tell / recount",
+    "بیان کرنا / سنانا",
+    "Verb",
+    "Mein Opa erzählt uns oft lustige Geschichten. (Mein Opa erzählt uns oft lustige Geschichten.)"
+  ],
+  "es gibt": [
+    "there is / are",
+    "موجود ہے / یہاں ہے",
+    "Phrase",
+    "In dieser Stadt gibt es viele Sehenswürdigkeiten. (In dieser Stadt gibt es viele Sehenswürdigkeiten.)"
+  ],
+  "es macht nichts": [
+    "it doesn't matter",
+    "کوئی بات نہیں / کوئی حرج نہیں",
+    "Phrase",
+    "Es macht nichts, wenn du zu spät kommst. (Es macht nichts, wenn du zu spät kommst.)"
+  ],
+  "ungefähr": [
+    "roughly / approximately",
+    "تقریباً / اندازاً",
+    "Adverb",
+    "Die Fahrt dauert ungefähr eine Stunde. (Die Fahrt dauert ungefähr eine Stunde.)"
+  ],
+  "etwas": [
+    "something / some",
+    "کچھ",
+    "Pronoun",
+    "Möchten Sie etwas trinken? (Möchten Sie etwas trinken?)"
+  ],
+  "die Absicht, -en": [
+    "intention",
+    "ارادہ",
+    "Noun",
+    "Es war nicht meine Absicht, dich zu verletzen. (Es war nicht meine Absicht, dich zu verletzen.)"
+  ],
+  "die Achtung": [
+    "attention / respect",
+    "توجہ / احترام",
+    "Noun",
+    "Achtung! Der Zug fährt jetzt ab. (Achtung! Der Zug fährt jetzt ab.)"
+  ],
+  "ähnlich": [
+    "similar",
+    "ملتا جلتا",
+    "Adjective",
+    "Mein Bruder und ich sehen uns sehr ähnlich. (Mein Bruder und ich sehen uns sehr ähnlich.)"
+  ],
+  "ahnen": [
+    "to suspect / guess",
+    "اندازہ لگانا",
+    "Verb",
+    "Ich ahnte schon, dass das passieren würde. (Ich ahnte schon, dass das passieren würde.)"
+  ],
+  "die Ahnung, -en": [
+    "idea / inkling",
+    "خیال / علم",
+    "Noun",
+    "Ich habe keine Ahnung, wo mein Schlüssel ist. (Ich habe keine Ahnung, wo mein Schlüssel ist.)"
+  ],
+  "außerdem": [
+    "besides / furthermore",
+    "اس کے علاوہ",
+    "Adverb",
+    "Ich lerne Deutsch, außerdem lerne ich Französisch. (Ich lerne Deutsch, außerdem lerne ich Französisch.)"
+  ],
+  "äußerst": [
+    "extremely",
+    "انتہائی",
+    "Adverb",
+    "Diese grammatikalische Regel ist äußerst wichtig. (Diese grammatikalische Regel ist äußerst wichtig.)"
+  ],
+  "bedeuten": [
+    "to mean / signify",
+    "مطلب ہونا",
+    "Verb",
+    "Was bedeutet dieses Wort auf Englisch? (Was bedeutet dieses Wort auf Englisch?)"
+  ],
+  "damit": [
+    "so that / with it",
+    "تاکہ / اس کے ساتھ",
+    "Conjunction / Adverb",
+    "Ich lerne viel, damit ich die Prüfung bestehe. (Ich lerne viel, damit ich die Prüfung bestehe.)"
+  ],
+  "enttäuschen": [
+    "to disappoint",
+    "مایوس کرنا",
+    "Verb",
+    "Ich möchte meine Eltern nicht enttäuschen. (Ich möchte meine Eltern nicht enttäuschen.)"
+  ],
+  "enttäuscht": [
+    "disappointed",
+    "مایوس",
+    "Adjective",
+    "Er war sehr enttäuscht über die schlechte Note. (Er war sehr enttäuscht über die schlechte Note.)"
+  ],
+  "erklären": [
+    "to explain",
+    "وضاحت کرنا / سمجھانا",
+    "Verb",
+    "Können Sie mir bitte den Weg erklären? (Können Sie mir bitte den Weg erklären?)"
+  ],
+  "erlauben": [
+    "to allow / permit",
+    "اجازت دینا",
+    "Verb",
+    "Meine Eltern erlauben mir nicht, spät auszugehen. (Meine Eltern erlauben mir nicht, spät auszugehen.)"
+  ],
+  "es kommt darauf an": [
+    "it depends",
+    "اس کا انحصار اس پر ہے",
+    "Phrase",
+    "Ob wir gehen? Es kommt auf das Wetter an. (Ob wir gehen? Es kommt auf das Wetter an.)"
+  ],
+  "fließend": [
+    "fluently",
+    "روانی سے",
+    "Adverb / Adjective",
+    "Nach einem Jahr spricht er fließend Deutsch. (Nach einem Jahr spricht er fließend Deutsch.)"
+  ],
+  "die Folge, -n": [
+    "consequence / episode",
+    "نتیجہ / قسط",
+    "Noun",
+    "Deine Faulheit wird schlimme Folgen haben. (Deine Faulheit wird schlimme Folgen haben.)"
+  ],
+  "gehören": [
+    "to belong to",
+    "ملکیت ہونا / تعلق رکھنا",
+    "Verb",
+    "Das rote Auto gehört meinem Nachbarn. (Das rote Auto gehört meinem Nachbarn.)"
+  ],
+  "genügen": [
+    "to suffice / be enough",
+    "کافی ہونا",
+    "Verb",
+    "Zwei Wochen Urlaub genügen mir völlig. (Zwei Wochen Urlaub genügen mir völlig.)"
+  ],
+  "geschehen": [
+    "to happen",
+    "واقع ہونا / ہونا",
+    "Verb",
+    "Es ist gestern ein schwerer Unfall geschehen. (Es ist gestern ein schwerer Unfall geschehen.)"
+  ],
+  "häufig": [
+    "frequently / often",
+    "اکثر / عام طور پر",
+    "Adjective / Adverb",
+    "In Deutschland regnet es im Herbst häufig. (In Deutschland regnet es im Herbst häufig.)"
+  ],
+  "heutzutage": [
+    "nowadays",
+    "آج کل / اس دور میں",
+    "Adverb",
+    "Heutzutage benutzen fast alle Menschen ein Smartphone. (Heutzutage benutzen fast alle Menschen ein Smartphone.)"
+  ],
+  "höchstens": [
+    "at most",
+    "زیادہ سے زیادہ",
+    "Adverb",
+    "Ich kann höchstens fünfzig Euro dafür bezahlen. (Ich kann höchstens fünfzig Euro dafür bezahlen.)"
+  ],
+  "im Voraus": [
+    "in advance",
+    "پیشگی / پہلے سے",
+    "Phrase",
+    "Vielen Dank im Voraus für Ihre Hilfe! (Vielen Dank im Voraus für Ihre Hilfe!)"
+  ],
+  "insgesamt": [
+    "altogether / in total",
+    "مجموعی طور پر",
+    "Adverb",
+    "Es gibt insgesamt zwanzig Personen im Raum. (Es gibt insgesamt zwanzig Personen im Raum.)"
+  ],
+  "sich irren": [
+    "to be wrong / mistaken",
+    "غلطی پر ہونا",
+    "Verb",
+    "Entschuldigung, ich habe mich geirrt. (Entschuldigung, ich habe mich geirrt.)"
+  ],
+  "kaum": [
+    "hardly / scarcely",
+    "مشکل سے",
+    "Adverb",
+    "Ich konnte das Schild im Nebel kaum sehen. (Ich konnte das Schild im Nebel kaum sehen.)"
+  ],
+  "ob": [
+    "whether / if",
+    "آیا / کیا",
+    "Conjunction",
+    "Ich weiß nicht, ob er morgen kommt. (Ich weiß nicht, ob er morgen kommt.)"
+  ],
+  "obwohl": [
+    "although",
+    "اگرچہ",
+    "Conjunction",
+    "Er ging spazieren, obwohl es regnete. (Er ging spazieren, obwohl es regnete.)"
+  ],
+  "statt": [
+    "instead of",
+    "کے بجائے",
+    "Preposition / Conjunction",
+    "Ich nehme Tee statt Kaffee. (Ich nehme Tee statt Kaffee.)"
+  ],
+  "umsonst": [
+    "for free / in vain",
+    "مفت / بیکار",
+    "Adverb",
+    "Das Essen war umsonst, wir mussten nichts bezahlen. (Das Essen war umsonst, wir mussten nichts bezahlen.)"
+  ],
+  "völlig": [
+    "completely / fully",
+    "مکمل طور پر",
+    "Adjective / Adverb",
+    "Ich bin mit deiner Idee völlig einverstanden. (Ich bin mit deiner Idee völlig einverstanden.)"
+  ],
+  "vor allem": [
+    "above all",
+    "سب سے بڑھ کر",
+    "Adverb",
+    "Er lernt Fremdsprachen, vor allem Deutsch. (Er lernt Fremdsprachen, vor allem Deutsch.)"
+  ],
+  "vor kurzem": [
+    "recently",
+    "حال ہی میں / تھوڑا عرصہ پہلے",
+    "Adverb",
+    "Ich habe vor kurzem eine neue Stelle bekommen. (Ich habe vor kurzem eine neue Stelle bekommen.)"
+  ],
+  "die Vorsicht": [
+    "caution / care",
+    "احتیاط / دھیان",
+    "Noun",
+    "Vorsicht beim Überqueren der Straße! (Vorsicht beim Überqueren der Straße!)"
+  ],
+  "vorsichtig": [
+    "careful",
+    "محتاط",
+    "Adjective",
+    "Fahr bitte vorsichtig, die Straße ist glatt. (Fahr bitte vorsichtig, die Straße ist glatt.)"
+  ],
+  "wagen": [
+    "to dare",
+    "ہمت کرنا / جرأت کرنا",
+    "Verb",
+    "Ich wage nicht, ihn nach Geld zu fragen. (Ich wage nicht, ihn nach Geld zu fragen.)"
+  ],
+  "während": [
+    "while / during",
+    "جبکہ / کے دوران",
+    "Conjunction / Preposition",
+    "Er lernt, während sein Bruder fernsieht. (Er lernt, während sein Bruder fernsieht.)"
+  ],
+  "weder ... noch": [
+    "neither ... nor",
+    "نہ ... نہ",
+    "Conjunction",
+    "Ich trinke weder Kaffee noch schwarzen Tee. (Ich trinke weder Kaffee noch schwarzen Tee.)"
+  ],
+  "wertvoll": [
+    "valuable",
+    "قیمتی",
+    "Adjective",
+    "Die goldene Uhr meiner Oma ist sehr wertvoll. (Die goldene Uhr meiner Oma ist sehr wertvoll.)"
+  ],
+  "wertlos": [
+    "worthless",
+    "بیکار / کم قیمت",
+    "Adjective",
+    "Ohne Schlüssel ist dieses Schloss wertlos. (Ohne Schlüssel ist dieses Schloss wertlos.)"
+  ],
+  "zusätzlich": [
+    "additional",
+    "اضافی",
+    "Adjective / Adverb",
+    "Für diesen Kurs fallen zusätzliche Gebühren an. (Für diesen Kurs fallen zusätzliche Gebühren an.)"
+  ],
+  "zwar": [
+    "indeed / to be sure",
+    "بلاشبہ / اگرچہ",
+    "Conjunction / Adverb",
+    "Das Buch ist zwar alt, aber sehr nützlich. (Das Buch ist zwar alt, aber sehr nützlich.)"
+  ],
+  "abtrocknen": [
+    "to dry up",
+    "برتن خشک کرنا",
+    "Verb",
+    "Kannst du bitte die Teller abtrocknen? (Kannst du bitte die Teller abtrocknen?)"
+  ],
+  "abwaschen": [
+    "to wash up",
+    "برتن دھونا",
+    "Verb",
+    "Ich muss nach dem Abendessen das Geschirr abwaschen. (Ich muss nach dem Abendessen das Geschirr abwaschen.)"
+  ],
+  "anmachen": [
+    "to put on / turn on",
+    "چلانا (لائٹ، ٹی وی)",
+    "Verb",
+    "Mach bitte das Licht im Badezimmer an. (Mach bitte das Licht im Badezimmer an.)"
+  ],
+  "anziehen": [
+    "to put on / get dressed",
+    "کپڑے پہننا",
+    "Verb",
+    "Du musst dir eine warme Jacke anziehen. (Du musst dir eine warme Jacke anziehen.)"
+  ],
+  "aufstehen": [
+    "to get up / stand up",
+    "اٹھنا",
+    "Verb",
+    "Ich muss morgens um 6:00 Uhr aufstehen. (Ich muss morgens um 6:00 Uhr aufstehen.)"
+  ],
+  "aufwachen": [
+    "to wake up",
+    "بیدار ہونا",
+    "Verb",
+    "Ich wache jeden Morgen ohne Wecker auf. (Ich wache jeden Morgen ohne Wecker auf.)"
+  ],
+  "auskommen mit": [
+    "to get on with",
+    "نبھانا / گزارا کرنا",
+    "Verb",
+    "Ich komme sehr gut mit meinem Bruder aus. (Ich komme sehr gut mit meinem Bruder aus.)"
+  ],
+  "ausruhen": [
+    "to rest / relax",
+    "آرام کرنا",
+    "Verb",
+    "Nach der Arbeit muss ich mich kurz ausruhen. (Nach der Arbeit muss ich mich kurz ausruhen.)"
+  ],
+  "aussehen": [
+    "to look (appearance)",
+    "دکھائی دینا / نظر آنا",
+    "Verb",
+    "Du siehst heute sehr glücklich aus. (Du siehst heute sehr glücklich aus.)"
+  ],
+  "ausziehen": [
+    "to undress / move out",
+    "کپڑے اتارنا / گھر خالی کرنا",
+    "Verb",
+    "Zieh deine schmutzigen Schuhe im Flur aus! (Zieh deine schmutzigen Schuhe im Flur aus!)"
+  ],
+  "backen": [
+    "to bake",
+    "بیک کرنا",
+    "Verb",
+    "Meine Mutter backt jeden Sonntag einen leckeren Kuchen. (Meine Mutter backt jeden Sonntag einen leckeren Kuchen.)"
+  ],
+  "beschreiben": [
+    "to describe",
+    "بیان کرنا / تفصیل لکھنا",
+    "Verb",
+    "Können Sie mir bitte den Weg zum Bahnhof beschreiben? (Können Sie mir bitte den Weg zum Bahnhof beschreiben?)"
+  ],
+  "der Buchstabe, -n": [
+    "letter (alphabet)",
+    "حرف (حروف تہجی)",
+    "Noun",
+    "Das deutsche Alphabet hat sechsundzwanzig Buchstaben. (Das deutsche Alphabet hat sechsundzwanzig Buchstaben.)"
+  ],
+  "buchstabieren": [
+    "to spell",
+    "ہجے کرنا",
+    "Verb",
+    "Können Sie Ihren Namen bitte buchstabieren? (Können Sie Ihren Namen bitte buchstabieren?)"
+  ],
+  "bügeln": [
+    "to iron",
+    "استری کرنا",
+    "Verb",
+    "Ich muss heute Abend meine Hemden bügeln. (Ich muss heute Abend meine Hemden bügeln.)"
+  ],
+  "bürsten": [
+    "to brush",
+    "برش کرنا",
+    "Verb",
+    "Sie bürstet ihre langen Haare vor dem Schlafen. (Sie bürstet ihre langen Haare vor dem Schlafen.)"
+  ],
+  "decken": [
+    "to lay / cover (table)",
+    "میز لگانا / دسترخوان بچھانا",
+    "Verb",
+    "Kann du bitte den Tisch fürs Mittagessen decken? (Kann du bitte den Tisch fürs Mittagessen decken?)"
+  ],
+  "einschlafen": [
+    "to go to sleep",
+    "سو جانا",
+    "Verb",
+    "Ich kann abends vor elf Uhr nie einschlafen. (Ich kann abends vor elf Uhr nie einschlafen.)"
+  ],
+  "hinlegen": [
+    "to lie down",
+    "لیٹنا",
+    "Verb",
+    "Ich lege mich für eine halbe Stunde hin. (Ich lege mich für eine halbe Stunde hin.)"
+  ],
+  "hinsetzen": [
+    "to sit down",
+    "بیٹھنا",
+    "Verb",
+    "Setzen Sie sich bitte auf den freien Stuhl! (Setzen Sie sich bitte auf den freien Stuhl!)"
+  ],
+  "kehren": [
+    "to sweep / clean",
+    "جھاڑو دینا / صاف کرنا",
+    "Verb",
+    "Ich muss die Einfahrt vor dem Haus kehren. (Ich muss die Einfahrt vor dem Haus kehren.)"
+  ],
+  "leer": [
+    "empty",
+    "خالی",
+    "Adjective",
+    "Die Milchflasche im Kühlschrank ist völlig leer. (Die Milchflasche im Kühlschrank ist völlig leer.)"
+  ],
+  "leeren": [
+    "to empty",
+    "خالی کرنا",
+    "Verb",
+    "Bitte leeren Sie den Mülleimer in der Küche. (Bitte leeren Sie den Mülleimer in der Küche.)"
+  ],
+  "legen": [
+    "to put / lay",
+    "کھڑا کر کے رکھنا / لٹانا",
+    "Verb",
+    "Bitte legen Sie das Buch auf meinen Tisch. (Bitte legen Sie das Buch auf meinen Tisch.)"
+  ],
+  "die Liebe": [
+    "love",
+    "محبت / پیار",
+    "Noun",
+    "Liebe ist das wichtigste Gefühl im Leben. (Liebe ist das wichtigste Gefühl im Leben.)"
+  ],
+  "lieben": [
+    "to love",
+    "محبت کرنا",
+    "Verb",
+    "Ich love meine Familie über alles. (Ich love meine Familie über alles.)"
+  ],
+  "liegen": [
+    "to lie / be located",
+    "لیٹنا / واقع ہونا",
+    "Verb",
+    "Das book liegt auf dem Schreibtisch im Büro. (Das book liegt auf dem Schreibtisch im Büro.)"
+  ],
+  "mähen": [
+    "to mow",
+    "گھاس کاٹنا",
+    "Verb",
+    "Mein Vater mäht samstags den Rasen im Garten. (Mein Vater mäht samstags den Rasen im Garten.)"
+  ],
+  "organisieren": [
+    "to organise",
+    "انتظام کرنا",
+    "Verb",
+    "Wir wollen am Samstag ein großes Fest organisieren. (Wir wollen am Samstag ein großes Fest organisieren.)"
+  ],
+  "putzen": [
+    "to clean",
+    "صاف کرنا",
+    "Verb",
+    "Ich muss heute die Fenster putzen. (Ich muss heute die Fenster putzen.)"
+  ],
+  "schlafen": [
+    "to sleep",
+    "سونا",
+    "Verb",
+    "Ich schlafe normalerweise acht Stunden pro Nacht. (Ich schlafe normalerweise acht Stunden pro Nacht.)"
+  ],
+  "schneiden": [
+    "to cut",
+    "کاٹنا",
+    "Verb",
+    "Kannst du bitte das Gemüse in kleine Stücke schneiden? (Kannst du bitte das Gemüse in kleine Stücke schneiden?)"
+  ],
+  "sitzen": [
+    "to sit",
+    "بیٹھنا / بیٹھا ہونا",
+    "Verb",
+    "Wir sitzen am Abend alle zusammen am Esstisch. (Wir sitzen am Abend alle zusammen am Esstisch.)"
+  ],
+  "spülen": [
+    "to wash / rinse",
+    "برتن دھونا / صاف کرنا",
+    "Verb",
+    "Ich muss noch die Tassen und Gläser spülen. (Ich muss noch die Tassen und Gläser spülen.)"
+  ],
+  "Staub saugen": [
+    "to vacuum",
+    "ویکیوم کلینر چلانا",
+    "Phrase",
+    "Ich muss am Samstag im Wohnzimmer Staub saugen. (Ich muss am Samstag im Wohnzimmer Staub saugen.)"
+  ],
+  "stecken": [
+    "to put inside",
+    "اندر گھسیڑنا / ڈالنا",
+    "Verb",
+    "Er steckt den Schlüssel in das Türschloss. (Er steckt den Schlüssel in das Türschloss.)"
+  ],
+  "stehen": [
+    "to stand",
+    "کھڑا ہونا",
+    "Verb",
+    "Der große Schrank steht im Schlafzimmer. (Der große Schrank steht im Schlafzimmer.)"
+  ],
+  "stellen": [
+    "to put / place",
+    "کھڑا کر کے رکھنا",
+    "Verb",
+    "Bitte stellen Sie die Vase auf den Tisch. (Bitte stellen Sie die Vase auf den Tisch.)"
+  ],
+  "der Teil, -e": [
+    "part / section",
+    "حصہ",
+    "Noun",
+    "Ich habe den ersten Teil der Prüfung bestanden. (Ich habe den ersten Teil der Prüfung bestanden.)"
+  ],
+  "teilen": [
+    "to share / divide",
+    "تقسیم کرنا / بانٹنا",
+    "Verb",
+    "Wir teilen uns die Miete für die Wohnung. (Wir teilen uns die Miete für die Wohnung.)"
+  ],
+  "trocken": [
+    "dry",
+    "خشک",
+    "Adjective",
+    "Das Gras im Garten ist nach dem Sommer trocken. (Das Gras im Garten ist nach dem Sommer trocken.)"
+  ],
+  "trocknen": [
+    "to dry",
+    "خشک کرنا",
+    "Verb",
+    "Ich muss meine nassen Haare mit dem Föhn trocknen. (Ich muss meine nassen Haare mit dem Föhn trocknen.)"
+  ],
+  "umziehen": [
+    "to move house / change clothes",
+    "گھر بدلنا / کپڑے بدلنا",
+    "Verb",
+    "Wir ziehen nächsten Monat in eine größere Wohnung um. (Wir ziehen nächsten Monat in eine größere Wohnung um.)"
+  ],
+  "vorbereiten": [
+    "to prepare",
+    "تیار کرنا / تیاری کرنا",
+    "Verb",
+    "Ich muss mich intensiv auf die B1-Prüfung vorbereiten. (Ich muss mich intensiv auf die B1-Prüfung vorbereiten.)"
+  ],
+  "waschen": [
+    "to wash",
+    "دھونا",
+    "Verb",
+    "Ich wasche meine Hände mit Seife und Wasser. (Ich wasche meine Hände mit Seife und Wasser.)"
+  ],
+  "wecken": [
+    "to wake someone",
+    "جگانا",
+    "Verb",
+    "Weck mich bitte morgen früh um sechs Uhr! (Weck mich bitte morgen früh um sechs Uhr!)"
+  ],
+  "wiegen": [
+    "to weigh",
+    "وزن کرنا",
+    "Verb",
+    "Wie viel wiegt dieser schwere Koffer? (Wie viel wiegt dieser schwere Koffer?)"
+  ],
+  "zunehmen": [
+    "to increase / put on weight",
+    "بڑھنا / وزن بڑھنا",
+    "Verb",
+    "Die Zahl der Studenten nimmt stetig zu. (Die Zahl der Studenten nimmt stetig zu.)"
+  ],
+  "die Adresse, -n": [
+    "address",
+    "پتہ",
+    "Noun",
+    "Bitte schreiben Sie Ihre Adresse auf dieses Formular. (Bitte schreiben Sie Ihre Adresse auf dieses Formular.)"
+  ],
+  "das Alter, -": [
+    "age",
+    "عمر",
+    "Noun",
+    "Das genaue Alter des Kindes ist unbekannt. (Das genaue Alter des Kindes ist unbekannt.)"
+  ],
+  "der Bart, ⸚e": [
+    "beard",
+    "داڑھی",
+    "Noun",
+    "Mein Vater hat einen dicken grauen Bart. (Mein Vater hat einen dicken grauen Bart.)"
+  ],
+  "die Brille, -n": [
+    "glasses",
+    "چشمہ / عینک",
+    "Noun",
+    "Ohne meine Brille kann ich die Zeitung nicht lesen. (Ohne meine Brille kann ich die Zeitung nicht lesen.)"
+  ],
+  "der Familienname, -n": [
+    "surname",
+    "خاندانی نام / ذات",
+    "Noun",
+    "Wie ist Ihr Vorname und Ihr Familienname? (Wie ist Ihr Vorname und Ihr Familienname?)"
+  ],
+  "geboren": [
+    "born",
+    "پیدا ہوا",
+    "Adjective",
+    "Ich bin im Jahr 1995 in Lahore geboren. (Ich bin im Jahr 1995 in Lahore geboren.)"
+  ],
+  "der Geburtstag, -e": [
+    "birthday",
+    "سالگرہ",
+    "Noun",
+    "Herzlichen Glückwunsch zum Geburtstag! (Herzlichen Glückwunsch zum Geburtstag!)"
+  ],
+  "der Geburtsort, -e": [
+    "birthplace",
+    "جائے پیدائش",
+    "Noun",
+    "Mein Geburtsort ist eine schöne Stadt in Pakistan. (Mein Geburtsort ist eine schöne Stadt in Pakistan.)"
+  ],
+  "die Heimat": [
+    "home / homeland",
+    "وطن",
+    "Noun",
+    "Ich reise im Sommer zurück in meine Heimat. (Ich reise im Sommer zurück in meine Heimat.)"
+  ],
+  "die Heimfahrt, -en": [
+    "journey home",
+    "گھر واپسی کا سفر",
+    "Noun",
+    "Die Heimfahrt mit dem Zug war sehr entspannend. (Die Heimfahrt mit dem Zug war sehr entspannend.)"
+  ],
+  "der Heimweg, -e": [
+    "way home",
+    "گھر کا راستہ",
+    "Noun",
+    "Auf dem Heimweg kaufe ich frisches Brot. (Auf dem Heimweg kaufe ich frisches Brot.)"
+  ],
+  "heiraten": [
+    "to marry",
+    "شادی کرنا",
+    "Verb",
+    "Sie wollen nächsten Monat im Rathaus heitaten. (Sie wollen nächsten Monat im Rathaus heitaten.)"
+  ],
+  "heißen": [
+    "to be called",
+    "نام ہونا",
+    "Verb",
+    "Wie heißen Sie? Ich heiße Ali. (Wie heißen Sie? Ich heiße Ali.)"
+  ],
+  "ledig": [
+    "single / unmarried",
+    "غیر شادی شدہ",
+    "Adjective",
+    "Ich bin ledig und wohne allein in Frankfurt. (Ich bin ledig und wohne allein in Frankfurt.)"
+  ],
+  "verheiratet": [
+    "married",
+    "شادی شدہ",
+    "Adjective",
+    "Sind Sie verheiratet oder ledig? (Sind Sie verheiratet oder ledig?)"
+  ],
+  "verlobt": [
+    "engaged",
+    "منگنی شدہ",
+    "Adjective",
+    "Wir sind seit einem Jahr verlobt und heiraten bald. (Wir sind seit einem Jahr verlobt und heiraten bald.)"
+  ],
+  "versprechen": [
+    "to promise",
+    "وعدہ کرنا",
+    "Verb",
+    "Ich verspreche dir, dass ich morgen pünktlich bin. (Ich verspreche dir, dass ich morgen pünktlich bin.)"
+  ],
+  "der Vorname, -n": [
+    "first name",
+    "پہلا نام",
+    "Noun",
+    "Mein Vorname ist Ahmed und mein Nachname ist Khan. (Mein Vorname ist Ahmed und mein Nachname ist Khan.)"
+  ],
+  "altmodisch": [
+    "old-fashioned",
+    "پرانے فیشن کا",
+    "Adjective",
+    "Das alte Sofa sieht sehr altmodisch aus. (Das alte Sofa sieht sehr altmodisch aus.)"
+  ],
+  "angenehm": [
+    "pleasant / enjoyable",
+    "خوشگوار / آرام دہ",
+    "Adjective",
+    "Das Wetter heute ist äußerst angenehm. (Das Wetter heute ist äußerst angenehm.)"
+  ],
+  "ängstlich": [
+    "anxious / fearful",
+    "خوفزدہ / فکرمند",
+    "Adjective",
+    "Das kind ist sehr ängstlich im dunklen Zimmer. (Das kind ist sehr ängstlich im dunklen Zimmer.)"
+  ],
+  "berühmt": [
+    "famous",
+    "مشہور",
+    "Adjective",
+    "Er ist ein sehr berühmter Musiker in Deutschland. (Er ist ein sehr berühmter Musiker in Deutschland.)"
+  ],
+  "blöd / dumm": [
+    "stupid",
+    "بیوقوف / احمق",
+    "Adjective",
+    "Das war ein extrem blöder Fehler von mir. (Das war ein extrem blöder Fehler von mir.)"
+  ],
+  "böse": [
+    "angry / evil",
+    "ناراض / برا",
+    "Adjective",
+    "Bist du noch böse auf mich wegen gestern? (Bist du noch böse auf mich wegen gestern?)"
+  ],
+  "dick": [
+    "fat / thick",
+    "موٹا",
+    "Adjective",
+    "Mein Buch für den Deutschkurs ist sehr dick. (Mein Buch für den Deutschkurs ist sehr dick.)"
+  ],
+  "doof": [
+    "stupid / silly",
+    "احمقانہ / فالتو",
+    "Adjective",
+    "Ich finde diese Fernsehsendung völlig doof. (Ich finde diese Fernsehsendung völlig doof.)"
+  ],
+  "ehrlich": [
+    "honest",
+    "ایماندار",
+    "Adjective",
+    "Er ist ein ehrlicher und hilfsbereiter Mensch. (Er ist ein ehrlicher und hilfsbereiter Mensch.)"
+  ],
+  "ernst": [
+    "serious",
+    "سنجیدہ",
+    "Adjective",
+    "Warum machst du so ein ernstes Gesicht? (Warum machst du so ein ernstes Gesicht?)"
+  ],
+  "fleißig": [
+    "hard working",
+    "محنتی",
+    "Adjective",
+    "Die Schüler in diesem Kurs sind sehr fleißig. (Die Schüler in diesem Kurs sind sehr fleißig.)"
+  ],
+  "frech": [
+    "cheeky / rude",
+    "گستاخ / شوخ",
+    "Adjective",
+    "Der kleine Junge gab eine freche Antwort. (Der kleine Junge gab eine freche Antwort.)"
+  ],
+  "die Freude, -n": [
+    "joy / pleasure",
+    "خوشی / مسرت",
+    "Noun",
+    "Es bringt mir große Freude, Deutsch zu lernen. (Es bringt mir große Freude, Deutsch zu lernen.)"
+  ],
+  "freundlich": [
+    "friendly",
+    "مہربان / اخلاق والا",
+    "Adjective",
+    "Unsere neuen Nachbarn sind extrem freundlich. (Unsere neuen Nachbarn sind extrem freundlich.)"
+  ],
+  "furchtbar": [
+    "awful / terrible",
+    "خوفناک / شدید",
+    "Adjective / Adverb",
+    "Ich habe furchtbare Kopfschmerzen seit heute Morgen. (Ich habe furchtbare Kopfschmerzen seit heute Morgen.)"
+  ],
+  "geduldig": [
+    "patient",
+    "صابر / صبوری والا",
+    "Adjective",
+    "Unsere Lehrerin ist sehr geduldig mit uns. (Unsere Lehrerin ist sehr geduldig mit uns.)"
+  ],
+  "gefallen": [
+    "to like / please",
+    "پسند آنا",
+    "Verb",
+    "Die neue Wohnung gefällt mir wirklich sehr. (Die neue Wohnung gefällt mir wirklich sehr.)"
+  ],
+  "gemütlich": [
+    "cosy / comfortable",
+    "آرام دہ / پرسکون",
+    "Adjective",
+    "Das Wohnzimmer ist klein aber sehr gemütlich. (Das Wohnzimmer ist klein aber sehr gemütlich.)"
+  ],
+  "glatt": [
+    "smooth / straight / slippery",
+    "ہموار / سیدھا (بال) / پھسلنا",
+    "Adjective",
+    "Vorsicht, die Straße ist extrem glatt wegen Eis. (Vorsicht, die Straße ist extrem glatt wegen Eis.)"
+  ],
+  "groß": [
+    "tall / big",
+    "بڑا / لمبا",
+    "Adjective",
+    "Er ist ein großer Mann mit braunen Haaren. (Er ist ein großer Mann mit braunen Haaren.)"
+  ],
+  "die Größe, -n": [
+    "size / height",
+    "قد / سائز",
+    "Noun",
+    "Welche Schuhgröße haben Sie? Ich habe Größe 42. (Welche Schuhgröße haben Sie? Ich habe Größe 42.)"
+  ],
+  "hassen": [
+    "to hate",
+    "نفرت کرنا",
+    "Verb",
+    "Ich hasse es, im kalten Regen zu warten. (Ich hasse es, im kalten Regen zu warten.)"
+  ],
+  "hässlich": [
+    "ugly",
+    "بدصورت",
+    "Adjective",
+    "Ich finde dieses Bild an der Wand hässlich. (Ich finde dieses Bild an der Wand hässlich.)"
+  ],
+  "hilfsbereit": [
+    "helpful",
+    "مددگار",
+    "Adjective",
+    "Der Hausmeister in der Schule ist sehr hilfsbereit. (Der Hausmeister in der Schule ist sehr hilfsbereit.)"
+  ],
+  "höflich": [
+    "polite",
+    "شائستہ / بااخلاق",
+    "Adjective",
+    "Du musst immer höflich zu den Gästen sein. (Du musst immer höflich zu den Gästen sein.)"
+  ],
+  "hübsch": [
+    "pretty / handsome",
+    "خوبصورت",
+    "Adjective",
+    "Sie hat ein sehr hübsches Gesicht. (Sie hat ein sehr hübsches Gesicht.)"
+  ],
+  "klein": [
+    "small / short",
+    "چھوٹا",
+    "Adjective",
+    "Das Haus hat einen kleinen grünen Garten. (Das Haus hat einen kleinen grünen Garten.)"
+  ],
+  "klug": [
+    "clever / smart",
+    "عقلمند",
+    "Adjective",
+    "Sie ist ein sehr kluges und fleißiges Mädchen. (Sie ist ein sehr kluges und fleißiges Mädchen.)"
+  ],
+  "komisch": [
+    "funny / strange",
+    "عجیب / مضحکہ خیز",
+    "Adjective",
+    "Das Essen schmeckt heute irgendwie komisch. (Das Essen schmeckt heute irgendwie komisch.)"
+  ],
+  "kurz": [
+    "short",
+    "مختصر / چھوٹا",
+    "Adjective",
+    "Ich mache eine kurze Pause, dann lerne ich weiter. (Ich mache eine kurze Pause, dann lerne ich weiter.)"
+  ],
+  "die Laune, -n": [
+    "mood / temper",
+    "مزاج / موڈ",
+    "Noun",
+    "Unser Lehrer hat heute extrem gute Laune. (Unser Lehrer hat heute extrem gute Laune.)"
+  ],
+  "laut": [
+    "noisy / loud",
+    "اونچی آواز / شور والا",
+    "Adjective",
+    "Die Musik im Auto ist mir zu laut. (Die Musik im Auto ist mir zu laut.)"
+  ],
+  "lockig": [
+    "curly",
+    "گھنگھریالے (بال)",
+    "Adjective",
+    "Das kleine Mädchen hat wunderschöne lockige Haare. (Das kleine Mädchen hat wunderschöne lockige Haare.)"
+  ],
+  "lustig": [
+    "funny / amusing",
+    "مزاحیہ / خوش طبع",
+    "Adjective",
+    "Der neue Film im Kino war wirklich sehr lustig. (Der neue Film im Kino war wirklich sehr lustig.)"
+  ],
+  "merkwürdig": [
+    "strange / odd",
+    "عجیب / حیران کن",
+    "Adjective",
+    "Es ist merkwürdig, dass er heute nicht angerufen hat. (Es ist merkwürdig, dass er heute nicht angerufen hat.)"
+  ],
+  "mittelgroß": [
+    "medium height",
+    "درمیانہ قد",
+    "Adjective",
+    "Er ist ein mittelgroßer Mann mit grauer Jacke. (Er ist ein mittelgroßer Mann mit grauer Jacke.)"
+  ],
+  "müde": [
+    "tired",
+    "تھکا ہوا",
+    "Adjective",
+    "Nach der Arbeit bin ich meistens sehr müde. (Nach der Arbeit bin ich meistens sehr müde.)"
+  ],
+  "nervös": [
+    "nervous",
+    "گھبرایا ہوا / بے چین",
+    "Adjective",
+    "Vor der Prüfung war ich extrem nervös. (Vor der Prüfung war ich extrem nervös.)"
+  ],
+  "nett": [
+    "nice / kind",
+    "اچھا / مہربان",
+    "Adjective",
+    "Die Nachbarn sind sehr nett zu unserer Familie. (Die Nachbarn sind sehr nett zu unserer Familie.)"
+  ],
+  "ordentlich": [
+    "tidy / neat",
+    "ترتیب والا / سلیقہ مند",
+    "Adjective",
+    "Dein Zimmer sieht heute sehr ordentlich aus. (Dein Zimmer sieht heute sehr ordentlich aus.)"
+  ],
+  "das Pech": [
+    "bad luck",
+    "بدقسمتی",
+    "Noun",
+    "Pech gehabt! Der Zug ist gerade abgefahren. (Pech gehabt! Der Zug ist gerade abgefahren.)"
+  ],
+  "reich": [
+    "rich / wealthy",
+    "امیر / مالدار",
+    "Adjective",
+    "Er träumt davon, eines Tages sehr reich zu sein. (Er träumt davon, eines Tages sehr reich zu sein.)"
+  ],
+  "sanft": [
+    "soft / gentle",
+    "نرم / ملائم",
+    "Adjective",
+    "Die Creme macht meine Haut weich und sanft. (Die Creme macht meine Haut weich und sanft.)"
+  ],
+  "satt": [
+    "full up (food)",
+    "پیٹ بھرا ہوا / مطمئن",
+    "Adjective",
+    "Danke, ich bin satt, das Essen war fantastisch. (Danke, ich bin satt, das Essen war fantastisch.)"
+  ],
+  "sauber": [
+    "clean",
+    "صاف ستھرا",
+    "Adjective",
+    "Das Hotelzimmer war ordentlich und sauber. (Das Hotelzimmer war ordentlich und sauber.)"
+  ],
+  "scharf": [
+    "sharp / spicy",
+    "تیز / مصالحہ دار / دھار دار",
+    "Adjective",
+    "Das Messer ist extrem scharf, pass bitte auf. (Das Messer ist extrem scharf, pass bitte auf.)"
+  ],
+  "schick": [
+    "smart / chic / stylish",
+    "نفیس / فیشن ایبل / شاندار",
+    "Adjective",
+    "Sie trägt heute ein sehr schickes Kleid. (Sie trägt heute ein sehr schickes Kleid.)"
+  ],
+  "schlank": [
+    "slim / slender",
+    "دبلا پتلا / سمارٹ",
+    "Adjective",
+    "Sie macht Sport, damit sie schlank bleibt. (Sie macht Sport, damit sie schlank bleibt.)"
+  ],
+  "schmutzig": [
+    "dirty",
+    "گندا",
+    "Adjective",
+    "Zieh die schmutzigen Schuhe im Flur aus! (Zieh die schmutzigen Schuhe im Flur aus!)"
+  ],
+  "schüchtern": [
+    "shy",
+    "شرمیلا",
+    "Adjective",
+    "Das kleine Kind ist sehr schüchtern bei Fremden. (Das kleine Kind ist sehr schüchtern bei Fremden.)"
+  ],
+  "stark": [
+    "strong",
+    "طاقتور",
+    "Adjective",
+    "Er ist stark genug, um den Koffer zu tragen. (Er ist stark genug, um den Koffer zu tragen.)"
+  ],
+  "streng": [
+    "strict",
+    "سخت",
+    "Adjective",
+    "Unser Lehrer für Grammatik ist manchmal sehr streng. (Unser Lehrer für Grammatik ist manchmal sehr streng.)"
+  ],
+  "tot": [
+    "dead",
+    "مردہ",
+    "Adjective",
+    "Der alte Baum im Garten ist leider völlig tot. (Der alte Baum im Garten ist leider völlig tot.)"
+  ],
+  "traurig": [
+    "sad",
+    "اداس",
+    "Adjective",
+    "Das Lied klingt wirklich extrem traurig. (Das Lied klingt wirklich extrem traurig.)"
+  ],
+  "unordentlich": [
+    "untidy",
+    "بے ترتیب / گندا",
+    "Adjective",
+    "Sein Schreibtisch im Büro ist sehr unordentlich. (Sein Schreibtisch im Büro ist sehr unordentlich.)"
+  ],
+  "Unrecht haben": [
+    "to be wrong",
+    "غلط ہونا",
+    "Phrase",
+    "Du hast Unrecht, die Hauptstadt ist Berlin. (Du hast Unrecht, die Hauptstadt ist Berlin.)"
+  ],
+  "verstehen": [
+    "to understand",
+    "سمجھنا",
+    "Verb",
+    "Ich kann diese grammatikalische Regel nicht verstehen. (Ich kann diese grammatikalische Regel nicht verstehen.)"
+  ],
+  "der Anzug, ⸚e": [
+    "suit (men's)",
+    "مردانہ سوٹ",
+    "Noun",
+    "Mein Vater trägt heute einen eleganten Anzug. (Mein Vater trägt heute einen eleganten Anzug.)"
+  ],
+  "die Armbanduhr, -en": [
+    "wristwatch",
+    "ہاتھ کی گھڑی",
+    "Noun",
+    "Diese goldene Armbanduhr war sehr teuer. (Diese goldene Armbanduhr war sehr teuer.)"
+  ],
+  "der BH / Büstenhalter, -": [
+    "bra",
+    "برا",
+    "Noun",
+    "Sie kauft einen neuen Büstenhalter im Modegeschäft. (Sie kauft einen neuen Büstenhalter im Modegeschäft.)"
+  ],
+  "die Bluse, -n": [
+    "blouse",
+    "خواتین کی قمیض",
+    "Noun",
+    "Sie kauft eine weiße Bluse für das Vorstellungsgespräch. (Sie kauft eine weiße Bluse für das Vorstellungsgespräch.)"
+  ],
+  "der Gürtel, -": [
+    "belt",
+    "بیلٹ / کمر بند",
+    "Noun",
+    "Ich brauche einen neuen Gürtel aus Leder. (Ich brauche einen neuen Gürtel aus Leder.)"
+  ],
+  "die Halskette, -n": [
+    "necklace",
+    "ہار / گلوبند",
+    "Noun",
+    "Sie trägt eine wunderschöne silberne Halskette. (Sie trägt eine wunderschöne silberne Halskette.)"
+  ],
+  "der Handschuh, -e": [
+    "glove",
+    "دستانہ",
+    "Noun",
+    "Im Winter trage ich immer dicke Handschuhe. (Im Winter trage ich immer dicke Handschuhe.)"
+  ],
+  "die Handtasche, -n": [
+    "handbag",
+    "خواتین کا ہینڈ بیگ",
+    "Noun",
+    "Wo hast du deine rote Handtasche gekauft? (Wo hast du deine rote Handtasche gekauft?)"
+  ],
+  "das Hemd, -en": [
+    "shirt",
+    "مردانہ قمیض",
+    "Noun",
+    "Er trägt ein blaues Hemd zur Arbeit. (Er trägt ein blaues Hemd zur Arbeit.)"
+  ],
+  "die Hose, -n": [
+    "trousers / pants",
+    "پتلون / شلوار",
+    "Noun",
+    "Diese schwarze Hose passt mir perfekt. (Diese schwarze Hose passt mir perfekt.)"
+  ],
+  "der Hut, ⸚e": [
+    "hat",
+    "ٹوپی",
+    "Noun",
+    "Der alte man trägt immer einen Hut auf dem Kopf. (Der alte man trägt immer einen Hut auf dem Kopf.)"
+  ],
+  "die Jacke, -n": [
+    "jacket",
+    "جیکٹ",
+    "Noun",
+    "Es ist kalt, zieh dir eine Jacke an! (Es ist kalt, zieh dir eine Jacke an!)"
+  ],
+  "das Kleid, -er": [
+    "dress",
+    "فراک / لباس",
+    "Noun",
+    "Das gelbe Kleid steht ihr wirklich gut. (Das gelbe Kleid steht ihr wirklich gut.)"
+  ],
+  "die Kleidung": [
+    "clothes / clothing",
+    "کپڑے",
+    "Noun",
+    "Im Schrank hängt viel warme Kleidung für den Winter. (Im Schrank hängt viel warme Kleidung für den Winter.)"
+  ],
+  "das Kostüm, -e": [
+    "suit (women's)",
+    "خواتین کا سوٹ",
+    "Noun",
+    "Sie trägt ein schickes graues Kostüm im Büro. (Sie trägt ein schickes graues Kostüm im Büro.)"
+  ],
+  "die Krawatte, -n": [
+    "tie",
+    "ٹائی",
+    "Noun",
+    "Er muss bei der Arbeit eine Krawatte tragen. (Er muss bei der Arbeit eine Krawatte tragen.)"
+  ],
+  "der Schlips, -e": [
+    "tie",
+    "ٹائی",
+    "Noun",
+    "Sein Schlips passt perfekt zu seinem neuen Hemd. (Sein Schlips passt perfekt zu seinem neuen Hemd.)"
+  ],
+  "der Lippenstift, -e": [
+    "lipstick",
+    "لپ اسٹک",
+    "Noun",
+    "Sie hat ihren roten Lippenstift in der Tasche. (Sie hat ihren roten Lippenstift in der Tasche.)"
+  ],
+  "der Mantel, ⸚": [
+    "coat",
+    "کوٹ",
+    "Noun",
+    "Er kauft einen dicken Mantel für die Reise nach Berlin. (Er kauft einen dicken mantel für die Reise nach Berlin.)"
+  ],
+  "die Mode, -n": [
+    "fashion",
+    "فیشن",
+    "Noun",
+    "Sie interessiert sich sehr für moderne Mode. (Sie interessiert sich sehr für moderne Mode.)"
+  ],
+  "die Mütze, -n": [
+    "cap / beanie",
+    "ٹوپی (گرم)",
+    "Noun",
+    "Die Kinder tragen Mützen auf dem Kopf. (Die Kinder tragen Mützen auf dem Kopf.)"
+  ],
+  "das Nachthemd, -en": [
+    "nightdress",
+    "نائٹ گاؤن",
+    "Noun",
+    "Sie zieht vor dem Schlafen ein bequemes Nachthemd an. (Sie zieht vor dem Schlafen ein bequemes Nachthemd an.)"
+  ],
+  "die Ohrringe (Pl.)": [
+    "earrings",
+    "بالیاں",
+    "Noun",
+    "Sie trägt schöne goldene Ohrringe. (Sie trägt schöne goldene Ohrringe.)"
+  ],
+  "das Parfüm, -s": [
+    "perfume",
+    "عطر / خوشبو",
+    "Noun",
+    "Dieses Parfüm riecht wirklich ausgezeichnet. (Dieses Parfüm riecht wirklich ausgezeichnet.)"
+  ],
+  "der Pulli, -s": [
+    "pullover / sweater",
+    "سویٹر",
+    "Noun",
+    "Dieser rote Pulli ist warm und weich. (Dieser rote Pulli ist warm und weich.)"
+  ],
+  "der Rock, ⸚e": [
+    "skirt",
+    "اسکرٹ",
+    "Noun",
+    "Sie trägt im Sommer gerne einen langen Rock. (Sie trägt im Sommer gerne einen langen Rock.)"
+  ],
+  "der Schal, -s": [
+    "scarf",
+    "گلوبند / اسکارف",
+    "Noun",
+    "Zieh dir einen warmen Schal um den Hals. (Zieh dir einen warmen Schal um den Hals.)"
+  ],
+  "der Schlafanzug, ⸚e": [
+    "pyjamas",
+    "پاجامہ / نائٹ سوٹ",
+    "Noun",
+    "Mein kleiner Sohn hat einen neuen Schlafanzug. (Mein kleiner Sohn hat einen neuen Schlafanzug.)"
+  ],
+  "die Schuhe (Pl.)": [
+    "shoes",
+    "جوتے",
+    "Noun",
+    "Meine neuen Schuhe sind sehr bequem. (Meine neuen Schuhe sind sehr bequem.)"
+  ],
+  "der Slip, -s": [
+    "panties / undergarment",
+    "اندرونی لباس",
+    "Noun",
+    "Ich muss neue Slips und Socken kaufen. (Ich muss neue Slips und Socken kaufen.)"
+  ],
+  "die Socke, -n": [
+    "sock",
+    "موزہ",
+    "Noun",
+    "Ich habe meine warmen Socken verloren. (Ich habe meine warmen Socken verloren.)"
+  ],
+  "der Stiefel, -": [
+    "boot",
+    "بوٹ / لمبے جوتے",
+    "Noun",
+    "Im Schnee tragen wir dicke Stiefel. (Im Schnee tragen wir dicke Stiefel.)"
+  ],
+  "die Strumpfhose, -n": [
+    "tights / pantyhose",
+    "ٹائٹس",
+    "Noun",
+    "Sie trägt eine schwarze Strumpfhose unter dem Rock. (Sie trägt eine schwarze Strumpfhose unter dem Rock.)"
+  ],
+  "die Tasche, -n": [
+    "pocket / bag",
+    "جیب / بیگ",
+    "Noun",
+    "Ich habe meinen Schlüssel in der Hosentasche. (Ich habe meinen Schlüssel in der Hosentasche.)"
+  ],
+  "tragen": [
+    "to carry / wear",
+    "پہننا / اٹھانا",
+    "Verb",
+    "Ich trage meine Jacke immer bei mir. (Ich trage meine Jacke immer bei mir.)"
+  ],
+  "der Trainingsanzug, ⸚e": [
+    "tracksuit",
+    "ٹریک سوٹ",
+    "Noun",
+    "Er trägt einen Trainingsanzug beim Joggen im Park. (Er trägt einen Trainingsanzug beim Joggen im Park.)"
+  ],
+  "die Turnschuhe (Pl.)": [
+    "trainers / sneakers",
+    "کھیل کے جوتے",
+    "Noun",
+    "Zum Sport braucht man gute Turnschuhe. (Zum Sport braucht man gute Turnschuhe.)"
+  ],
+  "die Unterhose, -n": [
+    "underpants",
+    "اندرونی شلوار",
+    "Noun",
+    "Die Unterhosen liegen frisch gewaschen im Schrank. (Die Unterhosen liegen frisch gewaschen im Schrank.)"
+  ],
+  "die Unterwäsche": [
+    "underwear",
+    "زیر جامہ",
+    "Noun",
+    "Ich muss meine Unterwäsche bei hoher Temperatur waschen. (Ich muss meine Unterwäsche bei hoher Temperatur waschen.)"
+  ],
+  "das Arbeitszimmer, -": [
+    "study / office",
+    "مطالعه کا کمرہ",
+    "Noun",
+    "Mein Vater arbeitet stundenlang im Arbeitszimmer. (Mein Vater arbeitet stundenlang im Arbeitszimmer.)"
+  ],
+  "der Backofen, ⸚": [
+    "oven",
+    "تندور / اون",
+    "Noun",
+    "Der kuchen steht schon im heißen Backofen. (Der kuchen steht schon im heißen Backofen.)"
+  ],
+  "die Badewanne, -n": [
+    "bathtub",
+    "نہانے کا ٹب",
+    "Noun",
+    "Ich nehme am Abend ein warmes Bad in der Badewanne. (Ich nehme am Abend ein warmes Bad in der Badewanne.)"
+  ],
+  "das Badezimmer, -": [
+    "bathroom",
+    "غسل خانہ / باتھ روم",
+    "Noun",
+    "Das Badezimmer hat eine Dusche und ein großes Fenster. (Das Badezimmer hat eine Dusche und ein großes Fenster.)"
+  ],
+  "das Bücherregal, -e": [
+    "bookcase / bookshelf",
+    "کتابوں کا شیلف",
+    "Noun",
+    "Im Bücherregal stehen viele deutsche Bücher. (Im Bücherregal stehen viele deutsche Bücher.)"
+  ],
+  "die Bude, -n": [
+    "room / cabin / stall",
+    "کمرہ / چھوٹی دکان",
+    "Noun",
+    "Er hat eine gemütliche kleine Bude im Dachgeschoss. (Er hat eine gemütliche kleine Bude im Dachgeschoss.)"
+  ],
+  "die Decke, -n": [
+    "blanket / ceiling",
+    "کمبل / چھت",
+    "Noun",
+    "Ich brauche nachts eine warme Decke. (Ich brauche nachts eine warme Decke.)"
+  ],
+  "die Diele, -n": [
+    "hallway / wooden board",
+    "دالان / برآمدہ",
+    "Noun",
+    "Wir begrüßen unsere Gäste in der hellen Diele. (Wir begrüßen unsere Gäste in der hellen Diele.)"
+  ],
+  "das Doppelhaus, ⸚er": [
+    "semi-detached house",
+    "جڑا ہوا مکان",
+    "Noun",
+    "Sie wohnen in einem modernen Doppelhaus am Stadtrand. (Sie wohnen in einem modernen Doppelhaus am Stadtrand.)"
+  ],
+  "die Dusche, -n": [
+    "shower",
+    "شاور / غسل",
+    "Noun",
+    "Unsere Dusche funktioniert momentan leider nicht. (Unsere Dusche funktioniert momentan leider nicht.)"
+  ],
+  "duschen": [
+    "to shower",
+    "شاور لینا / نہانا",
+    "Verb",
+    "Ich dusche mich jeden Morgen nach dem Aufstehen. (Ich dusche mich jeden Morgen nach dem Aufstehen.)"
+  ],
+  "das Einfamilienhaus, ⸚er": [
+    "detached house",
+    "ایک خاندان کا مکان",
+    "Noun",
+    "Ein Einfamilienhaus mit großem Garten ist sehr teuer. (Ein Einfamilienhaus mit großem Garten ist sehr teuer.)"
+  ],
+  "der Elektroherd, -e": [
+    "electric cooker",
+    "بجلی کا چولہا",
+    "Noun",
+    "Ich koche die Suppe auf dem neuen Elektroherd. (Ich koche die Suppe auf dem neuen Elektroherd.)"
+  ],
+  "das Erdgeschoss, -e": [
+    "ground floor",
+    "نیچے کی منزل",
+    "Noun",
+    "Unsere Wohnung liegt im gemütlichen Erdgeschoss. (Unsere Wohnung liegt im gemütlichen Erdgeschoss.)"
+  ],
+  "das Esszimmer, -": [
+    "dining room",
+    "کھانے کا کمرہ",
+    "Noun",
+    "Wir essen am Abend alle im Esszimmer. (Wir essen am Abend alle im Esszimmer.)"
+  ],
+  "das Etagenbett, -en": [
+    "bunk bed",
+    "دو منزلہ بستر",
+    "Noun",
+    "Die Kinder schlafen gerne im großen Etagenbett. (Die Kinder schlafen gerne im großen Etagenbett.)"
+  ],
+  "das Fenster, -": [
+    "window",
+    "کھڑکی",
+    "Noun",
+    "Mach bitte das Fenster auf, es ist warm hier. (Mach bitte das Fenster auf, es ist warm hier.)"
+  ],
+  "der Flur, -e": [
+    "hallway / corridor",
+    "دالان / برآمدہ",
+    "Noun",
+    "Im Flur stehen alle unsere Schuhe. (Im Flur stehen alle unsere Schuhe.)"
+  ],
+  "der Fußboden, ⸚": [
+    "floor",
+    "فرش",
+    "Noun",
+    "Der Fußboden im Badezimmer ist mit Fliesen bedeckt. (Der Fußboden im Badezimmer ist mit Fliesen bedeckt.)"
+  ],
+  "die Gardine, -n": [
+    "curtain",
+    "پردہ",
+    "Noun",
+    "Sie zieht die weißen Gardinen am Abend zu. (Sie zieht die weißen Gardinen am Abend zu.)"
+  ],
+  "der Garten, ⸚": [
+    "garden",
+    "باغ / چمن",
+    "Noun",
+    "Im Garten blühen viele schöne Blumen. (Im Garten blühen viele schöne Blumen.)"
+  ],
+  "der Gasherd, -e": [
+    "gas cooker",
+    "گیس کا چولہا",
+    "Noun",
+    "Viele Köche kochen lieber auf einem Gasherd. (Viele Köche kochen lieber auf einem Gasherd.)"
+  ],
+  "die Haarbürste, -n": [
+    "hairbrush",
+    "بالوں کا برش",
+    "Noun",
+    "Ich brauche meine Haarbürste, um meine Haare zu kämmen. (Ich brauche meine Haarbürste, um meine Haare zu kämmen.)"
+  ],
+  "das Handtuch, ⸚er": [
+    "towel",
+    "تولیہ",
+    "Noun",
+    "Häng das nasse Handtuch bitte ins Badezimmer. (Häng das nasse Handtuch bitte ins Badezimmer.)"
+  ],
+  "der Heizkörper, -": [
+    "radiator",
+    "ریڈی ایٹر",
+    "Noun",
+    "Der Heizkörper im Schlafzimmer ist warm und sauber. (Der Heizkörper im Schlafzimmer ist warm und sauber.)"
+  ],
+  "die Heizung, -en": [
+    "heating",
+    "ہیٹنگ / گرمائش کا نظام",
+    "Noun",
+    "Wir müssen im Winter die Heizung einschalten. (Wir müssen im Winter die Heizung einschalten.)"
+  ],
+  "der Kamm, ⸚e": [
+    "comb",
+    "کنگھی",
+    "Noun",
+    "Wo ist mein Kamm? Ich kann ihn nirgends finden. (Wo ist mein Kamm? Ich kann ihn nirgends finden.)"
+  ],
+  "kämmen": [
+    "to comb",
+    "کنگھی کرنا",
+    "Verb",
+    "Sie kämmt sich vor dem Spiegel die Haare. (Sie kämmt sich vor dem Spiegel die Haare.)"
+  ],
+  "der Keller, -": [
+    "cellar / basement",
+    "تہہ خانہ",
+    "Noun",
+    "Wir lagern unsere Kartoffeln im kühlen Keller. (Wir lagern unsere Kartoffeln im kühlen Keller.)"
+  ],
+  "das Kissen, -": [
+    "cushion / pillow",
+    "تکیہ",
+    "Noun",
+    "Ich brauche ein weiches Kissen zum Schlafen. (Ich brauche ein weiches Kissen zum Schlafen.)"
+  ],
+  "der Kleiderschrank, ⸚e": [
+    "wardrobe",
+    "کپڑوں کی الماری",
+    "Noun",
+    "Häng dein neues Kleid in den Kleiderschrank. (Häng dein neues Kleid in den Kleiderschrank.)"
+  ],
+  "die Klingel, -n": [
+    "doorbell",
+    "گھنٹی",
+    "Noun",
+    "Ich habe die Klingel an der Haustür nicht gehört. (Ich habe die Klingel an der Haustür nicht gehört.)"
+  ],
+  "das Klo, -s": [
+    "loo / toilet",
+    "بیت الخلا",
+    "Noun",
+    "Entschuldigung, wo ist das Klo? (Entschuldigung, wo ist das Klo?)"
+  ],
+  "der Knopf, ⸚e": [
+    "button / knob",
+    "بٹن / گھنڈی",
+    "Noun",
+    "An meinem Hemd fehlt ein kleiner weißer Knopf. (An meinem Hemd fehlt ein kleiner weißer Knopf.)"
+  ],
+  "die Kommode, -n": [
+    "chest of drawers",
+    "درازوں والی الماری",
+    "Noun",
+    "Die Socken liegen in der obersten Schublade der Kommode. (Die Socken liegen in der obersten Schublade der Kommode.)"
+  ],
+  "der Kühlschrank, ⸚e": [
+    "fridge",
+    "فریج",
+    "Noun",
+    "Der Milchkarton steht im kalten Kühlschrank. (Der Milchkarton steht im kalten Kühlschrank.)"
+  ],
+  "die Lampe, -n": [
+    "lamp",
+    "لیپ / چراغ",
+    "Noun",
+    "Die Lampe auf dem Schreibtisch gibt helles Licht. (Die Lampe auf dem Schreibtisch gibt helles Licht.)"
+  ],
+  "das Licht, -er": [
+    "light",
+    "روشنی",
+    "Noun",
+    "Mach bitte das Licht aus, wenn du gehst. (Mach bitte das Licht aus, wenn du gehst.)"
+  ],
+  "der Mikrowellenherd, -e": [
+    "microwave oven",
+    "مائیکرو ویو اوون",
+    "Noun",
+    "Ich wärme mein Mittagessen im Mikrowellenherd auf. (Ich wärme mein Mittagessen im Mikrowellenherd auf.)"
+  ],
+  "die Möbel (Pl.)": [
+    "furniture",
+    "فرنیچر / اثاثہ",
+    "Noun",
+    "Wir kaufen neue Möbel für unser Wohnzimmer. (Wir kaufen neue Möbel für unser Wohnzimmer.)"
+  ],
+  "möbliert": [
+    "furnished",
+    "فرنیچر سے آراستہ",
+    "Adjective",
+    "Ich suche eine möblierte Wohnung im Zentrum. (Ich suche eine möblierte Wohnung im Zentrum.)"
+  ],
+  "oben": [
+    "upstairs / at the top",
+    "اوپر",
+    "Adverb",
+    "Meine Wohnung liegt ganz oben im vierten Stock. (Meine Wohnung liegt ganz oben im vierten Stock.)"
+  ],
+  "die Pflanze, -n": [
+    "plant",
+    "پودا",
+    "Noun",
+    "Vergiss nicht, die Pflanze im Zimmer zu gießen. (Vergiss nicht, die Pflanze im Zimmer zu gießen.)"
+  ],
+  "der Rasen, -": [
+    "lawn",
+    "سبزہ زار / گھاس",
+    "Noun",
+    "Die Kinder dürfen nicht auf dem nassen Rasen spielen. (Die children dürfen nicht auf dem nassen Rasen spielen.)"
+  ],
+  "das Regal, -e": [
+    "shelf",
+    "شیلف",
+    "Noun",
+    "Die Bücher liegen ordentlich geordnet im Regal. (Die Bücher liegen ordentlich geordnet im Regal.)"
+  ],
+  "die Reihe, -n": [
+    "row / turn",
+    "قطار / باری",
+    "Noun",
+    "Wir sitzen in der ersten Reihe im Kino. (Wir sitzen in der ersten Reihe im Kino.)"
+  ],
+  "das Reihenhaus, ⸚er": [
+    "terraced house",
+    "قطار میں بنے گھر",
+    "Noun",
+    "Sie haben ein schönes Reihenhaus mit kleinem Garten gekauft. (Sie haben ein schönes Reihenhaus mit kleinem Garten gekauft.)"
+  ],
+  "das Schlafzimmer, -": [
+    "bedroom",
+    "سونے کا کمرہ / بیڈ روم",
+    "Noun",
+    "Mein Schlafzimmer hat ein bequemes Doppelbett. (Mein Schlafzimmer hat ein bequemes Doppelbett.)"
+  ],
+  "der Schlüssel, -": [
+    "key",
+    "چابی",
+    "Noun",
+    "Ich kann meinen Schlüssel nicht finden. (Ich kann meinen Schlüssel nicht finden.)"
+  ],
+  "der Schrank, ⸚e": [
+    "cupboard / wardrobe",
+    "الماری",
+    "Noun",
+    "Häng deine Kleidung in den großen Schrank. (Häng deine Kleidung in den großen Schrank.)"
+  ],
+  "die Seife, -n": [
+    "soap",
+    "صابن",
+    "Noun",
+    "Wasch deine Hände gründlich mit Seife. (Wasch deine Hände gründlich mit Seife.)"
+  ],
+  "der Sessel, -": [
+    "armchair",
+    "آرام دہ کرسی",
+    "Noun",
+    "Mein Opa schläft gerne im großen Sessel ein. (Mein Opa schläft gerne im großen Sessel ein.)"
+  ],
+  "das Sofa, -s": [
+    "sofa",
+    "صوفہ",
+    "Noun",
+    "Wir sitzen am Abend gemütlich auf dem Sofa. (Wir sitzen am Abend gemütlich auf dem Sofa.)"
+  ],
+  "das Spülbecken, -": [
+    "sink",
+    "سنک / برتن دھونے کا حوض",
+    "Noun",
+    "Das Geschirr stapelt sich im schmutzigen Spülbecken. (Das Geschirr stapelt sich im schmutzigen Spülbecken.)"
+  ],
+  "die Spülmaschine, -n": [
+    "dishwasher",
+    "برتن دھونے کی مشین",
+    "Noun",
+    "Wir müssen die Spülmaschine nach dem Essen einräumen. (Wir müssen die Spülmaschine nach dem Essen einräumen.)"
+  ],
+  "die Steppdecke, -n": [
+    "duvet / quilt",
+    "لحاف",
+    "Noun",
+    "Im Winter brauche ich eine dicke Steppdecke. (Im Winter brauche ich eine dicke Steppdecke.)"
+  ],
+  "die Stereoanlage, -n": [
+    "stereo system",
+    "اسٹیریو سسٹم",
+    "Noun",
+    "Die Stereoanlage spielt laute klassische Musik. (Die Stereoanlage spielt laute klassische Musik.)"
+  ],
+  "der Stock / Stockwerk, -e": [
+    "floor / storey",
+    "منزل",
+    "Noun",
+    "Unsere neue Wohnung liegt im zweiten Stock. (Unsere neue Wohnung liegt im zweiten Stock.)"
+  ],
+  "die Stufe, -n": [
+    "step / stair",
+    "سیڑھی / درجہ",
+    "Noun",
+    "Pass auf, die Stufen vor der Tür sind nass! (Pass auf, die Stufen vor der Tür sind nass!)"
+  ],
+  "der Stuhl, ⸚e": [
+    "chair",
+    "کرسی",
+    "Noun",
+    "Bitte nehmen Sie auf diesem Stuhl Platz. (Bitte nehmen Sie auf diesem Stuhl Platz.)"
+  ],
+  "das Tablett, -e": [
+    "tray",
+    "ٹرے / طشتری",
+    "Noun",
+    "Sie bringt den Kaffee und Kuchen auf einem Tablett. (Sie bringt den Kaffee und Kuchen auf einem Tablett.)"
+  ],
+  "die Tapete, -n": [
+    "wallpaper",
+    "دیوار کا کاغذ / وال پیپر",
+    "Noun",
+    "Die hellen Tapeten machen das Zimmer sehr freundlich. (Die hellen Tapeten machen das Zimmer sehr freundlich.)"
+  ],
+  "der Teppich, -e": [
+    "carpet",
+    "قالین",
+    "Noun",
+    "Der bunte Teppich liegt auf dem Fußboden im Wohnzimmer. (Der bunte Teppich liegt auf dem Fußboden im Wohnzimmer.)"
+  ],
+  "die Terrasse, -n": [
+    "terrace / patio",
+    "صحن / چھت",
+    "Noun",
+    "Wir trinken im Sommer gerne Tee auf der Terrasse. (Wir trinken im Sommer gerne Tee auf der Terrasse.)"
+  ],
+  "tief": [
+    "deep / low",
+    "گہرا",
+    "Adjective",
+    "Der Fluss ist an dieser Stelle sehr tief. (Der Fluss ist an dieser Stelle sehr tief.)"
+  ],
+  "die Tiefkühltruhe, -n": [
+    "freezer",
+    "فریزر",
+    "Noun",
+    "Wir bewahren das gefrorene Gemüse in der Tiefkühltruhe auf. (Wir bewahren das gefrorene Gemüse in der Tiefkühltruhe auf.)"
+  ],
+  "der Tisch, -e": [
+    "table",
+    "میز",
+    "Noun",
+    "Das Essen steht schon auf dem Tisch. (Das Essen steht schon auf dem Tisch.)"
+  ],
+  "das Tischtuch, ⸚er": [
+    "tablecloth",
+    "دسترخوان / میز کا کپڑا",
+    "Noun",
+    "Sie legt ein sauberes Tischtuch auf den großen Holztisch. (Sie legt ein sauberes Tischtuch auf den großen Holztisch.)"
+  ],
+  "die Treppe, -n": [
+    "stairs / staircase",
+    "سیڑھیاں",
+    "Noun",
+    "Er geht die Treppe hoch in den ersten Stock. (Er geht die Treppe hoch in den ersten Stock.)"
+  ],
+  "das Tuch, ⸚er": [
+    "cloth / towel / scarf",
+    "کپڑا / رومال",
+    "Noun",
+    "Wisch den Tisch bitte mit einem feuchten Tuch ab. (Wisch den Tisch bitte mit einem feuchten Tuch ab.)"
+  ],
+  "die Tür, -en": [
+    "door",
+    "دروازہ",
+    "Noun",
+    "Mach bitte die Tür zu, es ist laut draußen. (Mach bitte die Tür zu, es ist laut draußen.)"
+  ],
+  "unten": [
+    "downstairs / at the bottom",
+    "نیچے",
+    "Adverb",
+    "Der cellar liegt ganz unten im Haus. (Der cellar liegt ganz unten im Haus.)"
+  ],
+  "der Vorhang, ⸚e": [
+    "curtain",
+    "پردہ",
+    "Noun",
+    "Zieh bitte die Vorhänge vor dem Schlafengehen zu. (Zieh bitte die Vorhänge vor dem Schlafengehen zu.)"
+  ],
+  "die Wand, ⸚e": [
+    "wall (interior)",
+    "دیوار (اندرونی)",
+    "Noun",
+    "An der Wand hängt ein großes buntes Bild. (An der Wand hängt ein großes buntes Bild.)"
+  ],
+  "das Waschbecken, -": [
+    "washbasin / bathroom sink",
+    "واش بیسن / ہینڈ سنک",
+    "Noun",
+    "Putze deine Zähne über dem sauberen Waschbecken. (Putze deine Zähne über dem sauberen Waschbecken.)"
+  ],
+  "die Wäsche": [
+    "washing / laundry",
+    "دھلائی / کپڑے (دھلنے والے)",
+    "Noun",
+    "Ich muss heute die schmutzige Wäsche waschen. (Ich muss heute die schmutzige Wäsche waschen.)"
+  ],
+  "die Waschküche, -n": [
+    "utility room / laundry room",
+    "دھوبی خانہ / دھلائی کا کمرہ",
+    "Noun",
+    "Die Waschmaschine steht unten in der Waschküche. (Die Waschmaschine steht unten in der Waschküche.)"
+  ],
+  "die Waschmaschine, -n": [
+    "washing machine",
+    "واشنگ مشین",
+    "Noun",
+    "Unsere Waschmaschine wäscht die Kleidung sehr sauber. (Unsere Waschmaschine wäscht die Kleidung sehr sauber.)"
+  ],
+  "das Waschpulver, -": [
+    "washing powder",
+    "کپڑے دھونے کا پاؤڈر",
+    "Noun",
+    "Füll bitte etwas Waschpulver in die machine. (Füll bitte etwas Waschpulver in die machine.)"
+  ],
+  "der Wasserhahn, ⸚e": [
+    "tap / faucet",
+    "نل / ٹونٹی",
+    "Noun",
+    "Dreh den Wasserhahn bitte fest zu, es tropft! (Dreh den Wasserhahn bitte fest zu, es tropft!)"
+  ],
+  "der Wecker, -": [
+    "alarm clock",
+    "الارم گھڑی",
+    "Noun",
+    "Mein Wecker klingelt morgens pünktlich um sechs Uhr. (Mein Wecker klingelt morgens pünktlich um sechs Uhr.)"
+  ],
+  "das Wohnzimmer, -": [
+    "living room",
+    "بیٹھک / لونگ روم",
+    "Noun",
+    "Unser Wohnzimmer hat einen großen Fernseher. (Unser Wohnzimmer hat einen großen Fernseher.)"
+  ],
+  "der Brief, -e": [
+    "letter",
+    "خط",
+    "Noun",
+    "Ich schreibe heute einen wichtigen Brief an meine Eltern. (Ich schreibe heute einen wichtigen Brief an meine Eltern.)"
+  ],
+  "der Brieffreund, -e": [
+    "penfriend (male)",
+    "قلمی دوست",
+    "Noun",
+    "Mein Brieffreund wohnt in Berlin und lernt Urdu. (Mein Brieffreund wohnt in Berlin und lernt Urdu.)"
+  ],
+  "die Brieffreundin, -nen": [
+    "penfriend (female)",
+    "قلمی دوست",
+    "Noun",
+    "Ich schreibe meiner deutschen Brieffreundin jede Woche. (Ich schreibe meiner deutschen Brieffreundin jede Woche.)"
+  ],
+  "der Bruder, ⸚": [
+    "brother",
+    "بھائی",
+    "Noun",
+    "Mein jüngerer Bruder lernt auch Deutsch. (Mein jüngerer Bruder lernt auch Deutsch.)"
+  ],
+  "der Cousin, -s": [
+    "cousin (male)",
+    "کزن (مرد)",
+    "Noun",
+    "Mein Cousin lädt uns zu seiner Hochzeit ein. (Mein Cousin lädt uns zu seiner Hochzeit ein.)"
+  ],
+  "die Kusine, -n": [
+    "cousin (female)",
+    "کزن (عورت)",
+    "Noun",
+    "Meine Kusine studiert Zahnmedizin an der Universität. (Meine Kusine studiert Zahnmedizin an der Universität.)"
+  ],
+  "die Dame, -n": [
+    "lady",
+    "خاتون",
+    "Noun",
+    "Sehr geehrte Damen und Herren! (Sehr geehrte Damen und Herren!)"
+  ],
+  "die Ehefrau, -en": [
+    "wife",
+    "بیوی",
+    "Noun",
+    "Meine Ehefrau arbeitet als Lehrerin in Frankfurt. (Meine Ehefrau arbeitet als Lehrerin in Frankfurt.)"
+  ],
+  "der Ehemann, ⸚er": [
+    "husband",
+    "شوہر",
+    "Noun",
+    "Ihr Ehemann kocht jeden Abend das Abendessen. (Ihr Ehemann kocht jeden Abend das Abendessen.)"
+  ],
+  "das Einzelkind, -er": [
+    "only child",
+    "اکلوتا بچہ",
+    "Noun",
+    "Er hat keine Geschwister, er ist ein Einzelkind. (Er hat keine Geschwister, er ist ein Einzelkind.)"
+  ],
+  "die Eltern (Pl.)": [
+    "parents",
+    "والدین",
+    "Noun",
+    "Meine Eltern wohnen noch in Lahore. (Meine Eltern wohnen noch in Lahore.)"
+  ],
+  "das Enkelkind, -er": [
+    "grandchild",
+    "پوتا / نواسہ",
+    "Noun",
+    "Die Großeltern spielen gerne mit ihrem Enkelkind. (Die Großeltern spielen gerne mit ihrem Enkelkind.)"
+  ],
+  "die Erwachsene, -n": [
+    "adult",
+    "بالغ / بڑا شخص",
+    "Noun",
+    "Kinder bezahlen die Hälfte, Erwachsene den vollen Preis. (Kinder bezahlen die Hälfte, Erwachsene den vollen Preis.)"
+  ],
+  "die Familie, -n": [
+    "family",
+    "خاندان / فیملی",
+    "Noun",
+    "Ich habe eine große und glückliche Familie. (Ich habe eine große und glückliche Familie.)"
+  ],
+  "die Frau, -en": [
+    "woman / wife / Mrs.",
+    "عورت / بیوی / خاتون",
+    "Noun",
+    "Frau Müller ist unsere geduldige Deutschlehrerin. (Frau Müller ist unsere geduldige Deutschlehrerin.)"
+  ],
+  "der Freund, -e": [
+    "friend (male) / boyfriend",
+    "دوست (مرد)",
+    "Noun",
+    "Mein bester Freund hilft mir immer beim Lernen. (Mein bester Freund hilft mir immer beim Lernen.)"
+  ],
+  "die Freundin, -nen": [
+    "friend (female) / girlfriend",
+    "دوست (عورت)",
+    "Noun",
+    "Ich treffe heute Abend meine beste Freundin. (Ich treffe heute Abend meine beste Freundin.)"
+  ],
+  "die Geschwister (Pl.)": [
+    "siblings",
+    "بہن بھائی",
+    "Noun",
+    "Hast du Geschwister? Ja, eine Schwester. (Hast du Geschwister? Ja, eine Schwester.)"
+  ],
+  "die Großeltern (Pl.)": [
+    "grandparents",
+    "دادا دادی / نانا نانی",
+    "Noun",
+    "Meine Großeltern wohnen in einem kleinen Dorf. (Meine Großeltern wohnen in einem kleinen Dorf.)"
+  ],
+  "der Junge, -n": [
+    "boy",
+    "لڑکا",
+    "Noun",
+    "Der kleine Junge spielt Fußball im Garten. (Der kleine Junge spielt Fußball im Garten.)"
+  ],
+  "die Leute / Menschen (Pl.)": [
+    "people",
+    "لوگ",
+    "Noun",
+    "Auf der Straße stehen heute sehr viele Leute. (Auf der Straße stehen heute sehr viele Leute.)"
+  ],
+  "das Mädchen, -": [
+    "girl",
+    "لड़की",
+    "Noun",
+    "Das kleine Mädchen lernt das ABC. (Das kleine Mädchen lernt das ABC.)"
+  ],
+  "männlich": [
+    "male",
+    "مردانہ / مذکر",
+    "Adjective",
+    "Füllen Sie bitte das Geschlecht aus: männlich oder weiblich. (Füllen Sie bitte das Geschlecht aus: männlich oder weiblich.)"
+  ],
+  "die Mutter, ⸚": [
+    "mother",
+    "ماں",
+    "Noun",
+    "Meine Mutter backt fantastischen Apfelkuchen. (Meine Mutter backt fantastischen Apfelkuchen.)"
+  ],
+  "der Nachbar, -n": [
+    "neighbour (male)",
+    "پڑوسی (مرد)",
+    "Noun",
+    "Mein Nachbar hilft mir freundlich beim Umzug. (Mein Nachbar hilft mir freundlich beim Umzug.)"
+  ],
+  "die Nachbarin, -nen": [
+    "neighbour (female)",
+    "پڑوسی (عورت)",
+    "Noun",
+    "Unsere neue Nachbarin ist extrem nett und ruhig. (Unsere neue Nachbarin ist extrem nett und ruhig.)"
+  ],
+  "der Neffe, -n": [
+    "nephew",
+    "بھتیجا / بھانجا",
+    "Noun",
+    "Mein kleiner Neffe fängt nächste Woche mit der Schule an. (Mein kleiner Neffe fängt nächste Woche mit der Schule an.)"
+  ],
+  "die Nichte, -n": [
+    "niece",
+    "بھتیجی / بھانجی",
+    "Noun",
+    "Meine Nichte wünscht sich eine Puppe zum Geburtstag. (Meine Nichte wünscht sich eine Puppe zum Geburtstag.)"
+  ],
+  "der Onkel, -": [
+    "uncle",
+    "چچا / ماموں",
+    "Noun",
+    "Mein Onkel arbeitet als Arzt im großen Krankenhaus. (Mein Onkel arbeitet als Arzt im großen Krankenhaus.)"
+  ],
+  "der Opa, -s": [
+    "grandad",
+    "دادا / نانا",
+    "Noun",
+    "Mein Opa erzählt uns oft spannende Geschichten. (Mein Opa erzählt uns oft spannende Geschichten.)"
+  ],
+  "die Oma, -s": [
+    "granny / grandmother",
+    "دادی / نانی",
+    "Noun",
+    "Meine Oma kocht das leckerste Essen für die Familie. (Meine Oma kocht das leckerste Essen für die Familie.)"
+  ],
+  "die Schwester, -n": [
+    "sister",
+    "بہن",
+    "Noun",
+    "Meine Schwester studiert Medizin in Heidelberg. (Meine Schwester studiert Medizin in Heidelberg.)"
+  ],
+  "der Sohn, ⸚e": [
+    "son",
+    "بیٹا",
+    "Noun",
+    "Ihr Sohn geht schon in die erste Klasse. (Ihr Sohn geht schon in die erste Klasse.)"
+  ],
+  "die Tante, -n": [
+    "aunt",
+    "خالہ / پھوپھی",
+    "Noun",
+    "Meine Tante schenkt mir ein interessantes Buch. (Meine Tante schenkt mir ein interessantes Buch.)"
+  ],
+  "die Tochter, ⸚": [
+    "daughter",
+    "بیٹی",
+    "Noun",
+    "Meine Tochter möchte Lehrerin werden. (Meine Tochter möchte Lehrerin werden.)"
+  ],
+  "der Vater, ⸚": [
+    "father",
+    "والد / باپ",
+    "Noun",
+    "Mein Vater arbeitet in einem großen Büro. (Mein Vater arbeitet in einem großen Büro.)"
+  ],
+  "der Verwandte, -n": [
+    "relative / relation",
+    "رشتہ دار",
+    "Noun",
+    "Zu unserem großen Fest kommen alle Verwandten. (Zu unserem großen Fest kommen alle Verwandten.)"
+  ],
+  "weiblich": [
+    "female",
+    "زنانه / مؤنث",
+    "Adjective",
+    "Sie sucht eine weibliche Mitbewohnerin für die WG. (Sie sucht eine weibliche Mitbewohnerin für die WG.)"
+  ],
+  "die Zwillinge (Pl.)": [
+    "twins",
+    "جڑواں (بہن بھائی)",
+    "Noun",
+    "Meine Cousine hat gestern Zwillinge geboren. (Meine Cousine hat gestern Zwillinge geboren.)"
+  ],
+  "die Biene, -n": [
+    "bee",
+    "شہد کی مکھی",
+    "Noun",
+    "Die Biene fliegt fleißig von Blume zu Blume. (Die Biene fliegt fleißig von Blume zu Blume.)"
+  ],
+  "die Ente, -n": [
+    "duck",
+    "بطخ",
+    "Noun",
+    "Die weißen Enten schwimmen ruhig auf dem See. (Die weißen Enten schwimmen ruhig auf dem See.)"
+  ],
+  "fressen": [
+    "to eat (animals)",
+    "چرنا / کھانا (جانوروں کا)",
+    "Verb",
+    "Unser Hund frisst sein Futter sehr schnell. (Unser Hund frisst sein Futter sehr schnell.)"
+  ],
+  "füttern": [
+    "to feed",
+    "کھلانا (جانوروں کو)",
+    "Verb",
+    "Vergiss bitte nicht, die Vögel im Garten zu füttern. (Vergiss bitte nicht, die Vögel im Garten zu füttern.)"
+  ],
+  "der Hase, -n": [
+    "hare / rabbit",
+    "خرگوش",
+    "Noun",
+    "Der wilde Hase springt schnell über das field. (Der wilde Hase springt schnell über das field.)"
+  ],
+  "der Hund, -e": [
+    "dog",
+    "کتا",
+    "Noun",
+    "Mein Hund läuft gerne im großen Park. (Mein Hund läuft gerne im großen Park.)"
+  ],
+  "das Kaninchen, -": [
+    "rabbit",
+    "پالتو خرگوش",
+    "Noun",
+    "Das kleine weiße Kaninchen frisst gerne frische Karotten. (Das kleine weiße Kaninchen frisst gerne frische Karotten.)"
+  ],
+  "die Katze, -n": [
+    "cat",
+    "بلی",
+    "Noun",
+    "Unsere kleine Katze schläft auf dem Sofa. (Unsere kleine Katze schläft auf dem Sofa.)"
+  ],
+  "die Kuh, ⸚e": [
+    "cow",
+    "گائے",
+    "Noun",
+    "Die Kühe stehen auf der Wiese und fressen Gras. (Die Kühe stehen auf der Wiese und fressen Gras.)"
+  ],
+  "das Meerschweinchen, -": [
+    "guinea pig",
+    "گنی پگ",
+    "Noun",
+    "Mein Sohn wünscht sich ein kleines Meerschweinchen als Haustier. (Mein Sohn wünscht sich ein kleines Meerschweinchen als Haustier.)"
+  ],
+  "das Pferd, -e": [
+    "horse",
+    "گھوڑا",
+    "Noun",
+    "Er kann sehr gut auf dem Pferd reiten. (Er kann sehr gut auf dem Pferd reiten.)"
+  ],
+  "das Schaf, -e": [
+    "sheep",
+    "بھیڑ",
+    "Noun",
+    "Die weißen Schafe grasen friedlich auf dem Hügel. (Die weißen Schafe grasen friedlich auf dem Hügel.)"
+  ],
+  "die Schildkröte, -n": [
+    "tortoise / turtle",
+    "کچھوا",
+    "Noun",
+    "Die Schildkröte läuft extrem langsam im Sand. (Die Schildkröte läuft extrem langsam im Sand.)"
+  ],
+  "die Schlange, -n": [
+    "snake / queue",
+    "سانپ / قطار",
+    "Noun",
+    "Vor der Kinokasse steht eine lange Schlange. (Vor der Kinokasse steht eine lange Schlange.)"
+  ],
+  "das Tier, -e": [
+    "animal",
+    "جانور",
+    "Noun",
+    "Im großen Zoo gibt es viele verschiedene Tiere. (Im großen Zoo gibt es viele verschiedene Tiere.)"
+  ],
+  "das Haustier, -e": [
+    "pet",
+    "پالتو جانور",
+    "Noun",
+    "Hast du ein Haustier zu Hause? (Hast du ein Haustier zu Hause?)"
+  ],
+  "der Vogel, ⸚": [
+    "bird",
+    "پرندہ",
+    "Noun",
+    "Der bunte Vogel singt am Morgen ein Lied. (Der bunte Vogel singt am Morgen ein Lied.)"
+  ],
+  "der Wellensittich, -e": [
+    "budgerigar / budgie",
+    "بجری طوطا",
+    "Noun",
+    "Unser Wellensittich kann einige deutsche Wörter sprechen. (Unser Wellensittich kann einige deutsche Wörter sprechen.)"
+  ],
+  "der Backstein, -e": [
+    "brick",
+    "اینٹ",
+    "Noun",
+    "Das alte Haus wurde aus roten Backsteinen gebaut. (Das alte Haus wurde aus roten Backsteinen gebaut.)"
+  ],
+  "die Baumwolle": [
+    "cotton",
+    "روئی / سوتی کپڑا",
+    "Noun",
+    "Dieses T-Shirt besteht aus einhundert Prozent reiner Baumwolle. (Dieses T-shirt besteht aus einhundert Prozent reiner Baumwolle.)"
+  ],
+  "das Holz, ⸚er": [
+    "wood",
+    "لکڑی",
+    "Noun",
+    "Der Tisch im Esszimmer ist aus massivem Holz gebaut. (Der Tisch im Esszimmer ist aus massivem Holz gebaut.)"
+  ],
+  "die Kohle, -n": [
+    "coal",
+    "کوئلہ",
+    "Noun",
+    "Früher heizten die Menschen ihre Häuser mit Kohle. (Früher heizten die Menschen ihre Häuser mit Kohle.)"
+  ],
+  "der Kunststoff, -e": [
+    "plastic / synthetic material",
+    "پلاسٹک",
+    "Noun",
+    "Die Flaschen sind aus leichtem Kunststoff hergestellt. (Die Flaschen sind aus leichtem Kunststoff hergestellt.)"
+  ],
+  "das Leder": [
+    "leather",
+    "چمڑا",
+    "Noun",
+    "Ich habe eine schicke Jacke aus echtem Leder gekauft. (Ich habe eine schicke jacke aus echtem Leder gekauft.)"
+  ],
+  "das Metall, -e": [
+    "metal",
+    "دھات",
+    "Noun",
+    "Die Schlüssel sind aus starkem Metall gefertigt. (Die Schlüssel sind aus starkem Metall gefertigt.)"
+  ],
+  "die Seide": [
+    "silk",
+    "ریشم",
+    "Noun",
+    "Sie trägt einen feinen Schal aus echter Seide. (Sie trägt einen feinen Schal aus echter Seide.)"
+  ],
+  "der Stahl, ⸚e": [
+    "steel",
+    "فولاد / سٹیل",
+    "Noun",
+    "Die Brücke über den breiten Fluss besteht aus Stahl. (Die Brücke über den breiten Fluss besteht aus Stahl.)"
+  ],
+  "der Stein, -e": [
+    "stone",
+    "پتھر",
+    "Noun",
+    "Die accumulation von Steinen versperrt den Weg. (The accumulation of stones blocks the path.)"
+  ],
+  "der Stoff, -e": [
+    "material / fabric",
+    "کپڑا / مواد",
+    "Noun",
+    "Dieser weiche Stoff eignet sich perfekt für ein Kleid. (Dieser weiche Stoff eignet sich perfekt für ein Kleid.)"
+  ],
+  "die Wolle": [
+    "wool",
+    "اون / اونی کپڑا",
+    "Noun",
+    "Im Winter trage ich am liebsten Pullover aus Schafswolle. (Im Winter trage ich am liebsten Pullover aus Schafswolle.)"
+  ],
+  "blau": [
+    "blue",
+    "نیلا",
+    "Adjective",
+    "Der Himmel über dem Meer ist heute wunderschön blau. (Der Himmel über dem Meer ist heute wunderschön blau.)"
+  ],
+  "bunt": [
+    "colourful",
+    "رنگ برنگا",
+    "Adjective",
+    "Die bunte Kleidung passt perfekt zum Sommerfest. (Die bunte Kleidung passt perfekt zum Sommerfest.)"
+  ],
+  "die Farbe, -n": [
+    "colour / paint",
+    "رنگ",
+    "Noun",
+    "Welche Farbe gefällt dir am besten? Rot oder Blau? (Welche Farbe gefällt dir am besten? Rot oder Blau?)"
+  ],
+  "gelb": [
+    "yellow",
+    "پیلا",
+    "Adjective",
+    "Die Zitrone ist sehr sauer und gelb. (Die Zitrone ist sehr sauer und gelb.)"
+  ],
+  "grau": [
+    "grey",
+    "سرمئی",
+    "Adjective",
+    "Mein Vater hat dicke graue Haare bekommen. (Mein Vater hat dicke graue Haare bekommen.)"
+  ],
+  "grün": [
+    "green",
+    "سبز",
+    "Adjective",
+    "Das Gras im Garten ist saftig grün. (Das Gras im Garten ist saftig grün.)"
+  ],
+  "hell": [
+    "light / pale / bright",
+    "ہلکا رنگ / روشن",
+    "Adjective",
+    "Das Zimmer ist wegen des großen Fensters sehr hell. (Das Zimmer ist wegen des großen Fensters sehr hell.)"
+  ],
+  "lila": [
+    "purple / violet",
+    "جامنی",
+    "Adjective",
+    "Sie hat sich ein schickes lila T-Shirt gekauft. (Sie hat sich ein schickes lila T-Shirt gekauft.)"
+  ],
+  "rosa": [
+    "pink",
+    "گلابی",
+    "Adjective",
+    "Das kleine Mädchen mag am liebsten rosa Kleider. (Das kleine Mädchen mag am liebsten rosa Kleider.)"
+  ],
+  "rot": [
+    "red",
+    "سرخ / لال",
+    "Adjective",
+    "Sie trägt eine schicke rote Jacke. (Sie trägt eine schicke rote Jacke.)"
+  ],
+  "schwarz": [
+    "black",
+    "کالا / سیاہ",
+    "Adjective",
+    "Er hat elegante schwarze Lederschuhe gekauft. (Er hat elegante schwarze Lederschuhe gekauft.)"
+  ],
+  "silber": [
+    "silver",
+    "چاندی والا / سلور",
+    "Adjective",
+    "Er hat eine schicke silberne Armbanduhr bekommen. (Er hat eine schicke silberne Armbanduhr bekommen.)"
+  ],
+  "das Auge, -n": [
+    "eye",
+    "آنکھ",
+    "Noun",
+    "Sie hat wunderschöne blaue Augen. (Sie hat wunderschöne blaue Augen.)"
+  ],
+  "der Bauch, ⸚e": [
+    "tummy / stomach",
+    "پیٹ",
+    "Noun",
+    "Mein Bauch tut seit dem Abendessen weh. (Mein Bauch tut seit dem Abendessen weh.)"
+  ],
+  "das Bein, -e": [
+    "leg",
+    "ٹانگ",
+    "Noun",
+    "Er hat Schmerzen im linken Bein. (Er hat Schmerzen im linken Bein.)"
+  ],
+  "das Gesicht, -er": [
+    "face",
+    "چہرہ",
+    "Noun",
+    "Sie wäscht ihr Gesicht mit kaltem Wasser. (Sie wäscht ihr Gesicht mit kaltem Wasser.)"
+  ],
+  "die Haare (Pl.)": [
+    "hair",
+    "بال",
+    "Noun",
+    "Sie hat lange blonde Haare. (Sie hat lange blonde Haare.)"
+  ],
+  "der Hals, ⸚e": [
+    "neck / throat",
+    "گردن / گلا",
+    "Noun",
+    "Ich habe seit gestern starke Halsschmerzen. (Ich habe seit gestern starke Halsschmerzen.)"
+  ],
+  "das Knie, -": [
+    "knee",
+    "گھٹنا",
+    "Noun",
+    "Er hat sich das rechte Knie beim Sport verletzt. (Er hat sich das rechte Knie beim Sport verletzt.)"
+  ],
+  "der Körper, -": [
+    "body",
+    "جسم",
+    "Noun",
+    "Regelmäßige Bewegung ist gut für den Körper. (Regelmäßige Bewegung ist gut für den Körper.)"
+  ],
+  "der Mund, ⸚er": [
+    "mouth",
+    "منہ",
+    "Noun",
+    "Mach bitte den Mund weit auf beim Arzt. (Mach bitte den Mund weit auf beim Arzt.)"
+  ],
+  "die Nase, -n": [
+    "nose",
+    "ناک",
+    "Noun",
+    "Seine Nase ist rot wegen der Erkältung. (Seine Nase ist rot wegen der Erkältung.)"
+  ],
+  "das Ohr, -en": [
+    "ear",
+    "کان",
+    "Noun",
+    "Das Baby hat kleine süße Ohren. (Das Baby hat kleine süße Ohren.)"
+  ],
+  "die Schulter, -n": [
+    "shoulder",
+    "کندھا",
+    "Noun",
+    "Ich trage meine Tasche immer auf der Schulter. (Ich trage meine Tasche immer auf der Schulter.)"
+  ],
+  "angeln": [
+    "to fish",
+    "مچھلی پکڑنا",
+    "Verb",
+    "Mein Opa geht sonntags gerne am Fluss angeln. (Mein Opa geht sonntags gerne am Fluss angeln.)"
+  ],
+  "baden": [
+    "to bathe / swim",
+    "نہانا / غسل کرنا",
+    "Verb",
+    "Im Urlaub baden wir täglich im warmen Meer. (Im Urlaub baden wir täglich im warmen Meer.)"
+  ],
+  "bewegen (sich)": [
+    "to move",
+    "حرکت کرنا / ورزش کرنا",
+    "Verb",
+    "Man muss sich im Alltag mehr bewegen. (Man muss sich im Alltag mehr bewegen.)"
+  ],
+  "gewinnen": [
+    "to win",
+    "جیتنا",
+    "Verb",
+    "Wir wollen das Fußballspiel morgen unbedingt gewinnen. (Wir wollen das Fußballspiel morgen unbedingt gewinnen.)"
+  ],
+  "laufen": [
+    "to run / walk",
+    "دوڑنا",
+    "Verb",
+    "Er läuft jeden Morgen fünf Kilometer im Park. (Er läuft jeden Morgen fünf Kilometer im Park.)"
+  ],
+  "schwimmen": [
+    "to swim",
+    "تیرنا",
+    "Verb",
+    "Ich kann im tiefen Schwimmbad schwimmen. (Ich kann im tiefen Schwimmbad schwimmen.)"
+  ],
+  "verlieren": [
+    "to lose",
+    "ہارنا / کھونا",
+    "Verb",
+    "Wir dürfen den Schlüssel auf keinen Fall verlieren. (Wir dürfen den Schlüssel auf keinen Fall verlieren.)"
+  ],
+  "wandern": [
+    "to hike",
+    "پیدل سفر کرنا",
+    "Verb",
+    "Im Herbst wandern wir gerne in den Bergen. (Im Herbst wandern wir gerne in den Bergen.)"
+  ],
+  "die Erkältung, -en": [
+    "a cold",
+    "سردی / زکام",
+    "Noun",
+    "Ich habe eine Erkältung und bleibe im Bett. (Ich habe eine Erkältung und bleibe im Bett.)"
+  ],
+  "das Fieber": [
+    "fever / temperature",
+    "بخار",
+    "Noun",
+    "Das kranke Kind hat seit gestern hohes Fieber. (Das kranke Kind hat seit gestern hohes Fieber.)"
+  ],
+  "gesund": [
+    "healthy",
+    "تندرست / صحت مند",
+    "Adjective",
+    "Obst und Gemüse zu essen ist sehr gesund. (Obst und Gemüse zu essen ist sehr gesund.)"
+  ],
+  "die Grippe": [
+    "flu",
+    "نزلہ / زکام (شدید)",
+    "Noun",
+    "Wegen einer Grippe konnte er nicht arbeiten. (Wegen einer Grippe konnte er nicht arbeiten.)"
+  ],
+  "der Husten": [
+    "cough",
+    "کھانسی",
+    "Noun",
+    "Der Arzt gab mir einen Saft gegen den Husten. (Der Arzt gab mir einen Saft gegen den Husten.)"
+  ],
+  "krank": [
+    "ill / sick",
+    "بیمار",
+    "Adjective",
+    "Ich fühle mich schlecht, ich glaube ich bin krank. (Ich fühle mich schlecht, ich glaube ich bin krank.)"
+  ],
+  "das Krankenhaus, ⸚er": [
+    "hospital",
+    "ہسپتال",
+    "Noun",
+    "Er muss für zwei Tage im Krankenhaus bleiben. (Er muss für zwei Tage im Krankenhaus bleiben.)"
+  ],
+  "das Medikament, -e": [
+    "medicine",
+    "دوا",
+    "Noun",
+    "Nehmen Sie dieses Medikament nach dem Essen. (Nehmen Sie dieses Medikament nach dem Essen.)"
+  ],
+  "der Unfall, ⸚er": [
+    "accident",
+    "حادثہ",
+    "Noun",
+    "Gestern gab es einen kleinen Unfall auf der Straße. (Gestern gab es einen kleinen Unfall auf der Straße.)"
+  ],
+  "die Wunde, -n": [
+    "wound",
+    "زخم",
+    "Noun",
+    "Die Wunde am Arm muss gereinigt werden. (Die Wunde am Arm muss gereinigt werden.)"
+  ],
+  "der Zahnarzt, ⸚e": [
+    "dentist",
+    "دانوں کا ڈاکٹر",
+    "Noun",
+    "Ich habe morgen einen Termin beim Zahnarzt. (Ich habe morgen einen Termin beim Zahnarzt.)"
+  ],
+  "die Zahnbürste, -n": [
+    "toothbrush",
+    "ٹوتھ برش",
+    "Noun",
+    "Ich brauche eine neue Zahnbürste aus dem Supermarkt. (Ich brauche eine neue Zahnbürste aus dem Supermarkt.)"
+  ],
+  "die Zahnpasta, -pasten": [
+    "toothpaste",
+    "ٹوتھ پیسٹ",
+    "Noun",
+    "Füll bitte etwas Zahnpasta auf die Bürste. (Füll bitte etwas Zahnpasta auf die Bürste.)"
+  ],
+  "der Anfänger, -": [
+    "beginner",
+    "نوسکھیا",
+    "Noun",
+    "Dieser Skikurs ist nur für Anfänger gedacht. (Dieser Skikurs ist nur für Anfänger gedacht.)"
+  ],
+  "bluten": [
+    "to bleed",
+    "خون بہنا",
+    "Verb",
+    "Die Wunde am Finger blutet immer noch stark. (Die Wunde am Finger blutet immer noch stark.)"
+  ],
+  "die Brust, ⸚e": [
+    "chest / breast",
+    "سینہ",
+    "Noun",
+    "Er hat Schmerzen in der Brust und atmet schwer. (Er hat Schmerzen in der Brust und atmet schwer.)"
+  ],
+  "der Chirurg, -en": [
+    "surgeon (male)",
+    "سرجن (مرد)",
+    "Noun",
+    "Der Chirurg operiert den Patienten im OP-Saal. (Der Chirurg operiert den Patienten im OP-Saal.)"
+  ],
+  "der Durchfall": [
+    "diarrhoea",
+    "دست / اسہال",
+    "Noun",
+    "Wegen des Durchfalls muss er viel Wasser trinken. (Wegen des Durchfalls muss er viel Wasser trinken.)"
+  ],
+  "der Ellbogen, -": [
+    "elbow",
+    "کہنی",
+    "Noun",
+    "Er hat sich beim Sport den linken Ellbogen verletzt. (Er hat sich beim Sport den linken Ellbogen verletzt.)"
+  ],
+  "erbrechen": [
+    "to vomit / be sick",
+    "الٹی کرنا / قے کرنا",
+    "Verb",
+    "Das kid musste sich nach dem Essen erbrechen. (Das kid musste sich nach dem Essen erbrechen.)"
+  ],
+  "der Erfolg, -e": [
+    "success",
+    "کامیابی",
+    "Noun",
+    "Ich wünsche dir viel Erfolg bei der B1-Prüfung! (Ich wünsche dir viel Erfolg bei der B1-Prüfung!)"
+  ],
+  "das Ergebnis, -se": [
+    "result / score",
+    "نتیجہ / اسکور",
+    "Noun",
+    "Das Spielergebnis war eins zu eins unentschieden. (Das Spielergebnis war eins zu eins unentschieden.)"
+  ],
+  "sich erholen": [
+    "to recover / recuperate",
+    "صحت یاب ہونا",
+    "Verb",
+    "Er muss sich nach der Operation im Bett erholen. (Er muss sich nach der Operation im Bett erholen.)"
+  ],
+  "erreichen": [
+    "to reach / catch",
+    "پہنچنا / حاصل کرنا",
+    "Verb",
+    "Wir haben das Ziel nach einer langen Fahrt erreicht. (Wir haben das Ziel nach einer langen Fahrt erreicht.)"
+  ],
+  "erste Hilfe": [
+    "first aid",
+    "ابتدائی طبی امداد",
+    "Phrase",
+    "Er leistete sofort erste Hilfe nach dem Unfall. (Er leistete sofort erste Hilfe nach dem Unfall.)"
+  ],
+  "fangen": [
+    "to catch",
+    "پکڑنا / دبوچنا",
+    "Verb",
+    "Die Katze versucht, einen kleinen Vogel zu fangen. (Die Katze versucht, einen kleinen Vogel zu fangen.)"
+  ],
+  "das Gehirn, -e": [
+    "brain",
+    "دماغ",
+    "Noun",
+    "Das menschliche Gehirn benötigt viel Sauerstoff. (Das menschliche Gehirn benötigt viel Sauerstoff.)"
+  ],
+  "der Geruch, ⸚e": [
+    "smell / odour",
+    "بو / خوشبو",
+    "Noun",
+    "Der Geruch von frisch gebackenem Brot ist toll. (Der Geruch von frisch gebackenem Brot ist toll.)"
+  ],
+  "geschwollen": [
+    "swollen",
+    "سوجا ہوا / متورم",
+    "Adjective",
+    "Sein rechtes Knie ist nach dem Sturz geschwollen. (Sein rechtes Knie ist nach dem Sturz geschwollen.)"
+  ],
+  "der Gips / Gipsverband, ⸚e": [
+    "plaster cast",
+    "پلاسٹر / گچ پٹی",
+    "Noun",
+    "Er muss den Gipsverband am Arm vier Wochen tragen. (Er muss den Gipsverband am Arm vier Wochen tragen.)"
+  ],
+  "das Handgelenk, -e": [
+    "wrist",
+    "کلائی",
+    "Noun",
+    "Sie trägt eine schicke Uhr am linken Handgelenk. (Sie trägt eine schicke Uhr am linken Handgelenk.)"
+  ],
+  "die Haut, ⸚e": [
+    "skin",
+    "جلد / چمڑی",
+    "Noun",
+    "Die Creme schützt die Haut vor der heißen Sonne. (Die Creme schützt die Haut vor der heißen Sonne.)"
+  ],
+  "heben": [
+    "to lift / raise",
+    "اٹھانا",
+    "Verb",
+    "Er kann die schwere Kiste kaum alleine heben. (Er kann die schwere Kiste kaum alleine heben.)"
+  ],
+  "das Heimweh": [
+    "homesickness",
+    "وطن کی یاد / گھر کی یاد",
+    "Noun",
+    "Im Ausland hatte er am Anfang großes Heimweh. (Im Ausland hatte er am Anfang großes Heimweh.)"
+  ],
+  "der Helm, -e": [
+    "helmet",
+    "ہیلمٹ / حفاظتی ٹوپی",
+    "Noun",
+    "Beim Radfahren muss man immer einen Helm tragen. (Beim Radfahren muss man immer einen Helm tragen.)"
+  ],
+  "der Heuschnupfen": [
+    "hay fever",
+    "الرجی والا زکام",
+    "Noun",
+    "Im Frühling leidet er stark an Heuschnupfen. (Im Frühling leidet er stark an Heuschnupfen.)"
+  ],
+  "das Kinn, -e": [
+    "chin",
+    "ٹھوڑی",
+    "Noun",
+    "Er hat eine kleine Narbe am spitzen Kinn. (Er hat eine kleine Narbe am spitzen Kinn.)"
+  ],
+  "der Knochen, -": [
+    "bone",
+    "ہڈی",
+    "Noun",
+    "Der Hund kaut glücklich auf einem großen Knochen. (Der Hund kaut glücklich auf einem großen Knochen.)"
+  ],
+  "leiden": [
+    "to suffer",
+    "تکلیف اٹھانا / جھیلنا",
+    "Verb",
+    "Er leidet seit Jahren an starken Kopfschmerzen. (Er leidet seit Jahren an starken Kopfschmerzen.)"
+  ],
+  "die Meisterschaft, -en": [
+    "championship",
+    "چیمپئن شپ",
+    "Noun",
+    "Unsere Mannschaft hat die Meisterschaft gewonnen. (Unsere Mannschaft hat die Meisterschaft gewonnen.)"
+  ],
+  "messen": [
+    "to measure",
+    "ناپنا / پیمائش کرنا",
+    "Verb",
+    "Der Arzt misst das Fieber des kranken Kindes. (Der Arzt misst das Fieber des kranken Kindes.)"
+  ],
+  "pflegen": [
+    "to nurse / look after",
+    "دیکھ بھال کرنا / تیمارداری کرنا",
+    "Verb",
+    "Die Krankenschwester pflegt die älteren Patienten. (Die Krankenschwester pflegt die älteren Patienten.)"
+  ],
+  "der Pokal, -e": [
+    "cup / trophy",
+    "ٹرافی / پیالہ",
+    "Noun",
+    "Der Kapitän hält den goldenen Pokal stolz hoch. (Der Kapitän hält den goldenen Pokal stolz hoch.)"
+  ],
+  "die Salbe, -n": [
+    "ointment / cream",
+    "مرہم",
+    "Noun",
+    "Trage diese lindernde Salbe auf die Wunde auf. (Trage diese lindernde Salbe auf die Wunde auf.)"
+  ],
+  "der Schiedsrichter, -": [
+    "referee / umpire",
+    "امپائر / ریفری",
+    "Noun",
+    "Der Schiedsrichter leitete das schwierige Spiel gut. (Der Schiedsrichter leitete das schwierige Spiel gut.)"
+  ],
+  "schlucken": [
+    "to swallow",
+    "نگلنا",
+    "Verb",
+    "Es tut weh, diese große Tablette zu schlucken. (Es tut weh, diese große Tablette zu schlucken.)"
+  ],
+  "der Sieg, -e": [
+    "victory / win",
+    "فتح / جیت",
+    "Noun",
+    "Alle feierten den wichtigen Sieg der Mannschaft. (Alle feierten den wichtigen Sieg der Mannschaft.)"
+  ],
+  "der Sonnenstich, -e": [
+    "sunstroke",
+    "لو لگنا / دھوپ کا اثر",
+    "Noun",
+    "Er bekam einen Sonnenstich nach stundenlanger Sonne. (Er bekam einen Sonnenstich nach stundenlanger Sonne.)"
+  ],
+  "die Sorge, -n": [
+    "worry / concern",
+    "فکر / تشویش",
+    "Noun",
+    "Mach dir keine Sorgen, alles wird gut gehen! (Mach dir keine Sorgen, alles wird gut gehen!)"
+  ],
+  "die Spritze, -n": [
+    "injection / syringe",
+    "انجکشن",
+    "Noun",
+    "Ich habe große Angst vor einer Spritze beim Arzt. (Ich habe große Angst vor einer Spritze beim Arzt.)"
+  ],
+  "tauchen": [
+    "to dive",
+    "غوطہ لگانا",
+    "Verb",
+    "Im Urlaub möchte er im klaren Meer tauchen lernen. (Im Urlaub möchte er im klaren Meer tauchen lernen.)"
+  ],
+  "teilnehmen": [
+    "to participate / take part",
+    "شرکت کرنا / حصہ لینا",
+    "Verb",
+    "Möchten Sie an unserem Deutschkurs teilnehmen? (Möchten Sie an unserem Deutschkurs teilnehmen?)"
+  ],
+  "das Turnier, -e": [
+    "tournament",
+    "ٹورنامنٹ / مقابلہ",
+    "Noun",
+    "Das Tennis-Turnier fängt am nächsten Montag an. (Das Tennis-Turnier fängt am nächsten Montag an.)"
+  ],
+  "untersuchen": [
+    "to examine",
+    "معائنہ کرنا / جانچنا",
+    "Verb",
+    "Der Arzt muss den kranken Patienten untersuchen. (Der Arzt muss den kranken Patienten untersuchen.)"
+  ],
+  "der Verband, ⸚e": [
+    "bandage / association",
+    "پٹی / تنظیم",
+    "Noun",
+    "Der Arzt wickelt einen sauberen Verband um den Arm. (Der Arzt wickelt einen sauberen Verband um den Arm.)"
+  ],
+  "verstauchen": [
+    "to sprain",
+    "موچ آنا",
+    "Verb",
+    "Ich habe mir beim Sport den Knöchel verstaucht. (Ich habe mir beim Sport den Knöchel verstaucht.)"
+  ],
+  "die Wange, -n": [
+    "cheek",
+    "گال",
+    "Noun",
+    "Das kleine Baby hat dicke rote Wangen. (Das kleine Baby hat dicke rote Wangen.)"
+  ],
+  "der Wettbewerb, -e": [
+    "competition / contest",
+    "مقابلہ",
+    "Noun",
+    "Sie nimmt an einem musikalischen Wettbewerb teil. (Sie nimmt an einem musikalischen Wettbewerb teil.)"
+  ],
+  "der Zeh, -en": [
+    "toe",
+    "پاؤں کی انگلی",
+    "Noun",
+    "Er hat sich den kleinen Zeh am Tisch gestoßen. (Er hat sich den kleinen Zeh am Tisch gestoßen.)"
+  ],
+  "die Zunge, -n": [
+    "tongue",
+    "زبان",
+    "Noun",
+    "Strecken Sie bitte die Zunge heraus beim Arzt. (Strecken Sie bitte die Zunge heraus beim Arzt.)"
+  ],
+  "das Abendessen, -": [
+    "dinner / evening meal",
+    "رات کا کھانا",
+    "Noun",
+    "Um 19:00 Uhr essen wir gewöhnlich Abendessen. (Um 19:00 Uhr essen wir gewöhnlich Abendessen.)"
+  ],
+  "der Appetit": [
+    "appetite",
+    "بھوک",
+    "Noun",
+    "Guten Appetit! Lass dir das Essen schmecken. (Guten Appetit! Lass dir das Essen schmecken.)"
+  ],
+  "der Durst": [
+    "thirst",
+    "پیاس",
+    "Noun",
+    "Ich habe großen Durst, gib mir bitte Wasser. (Ich habe großen Durst, gib mir bitte Wasser.)"
+  ],
+  "durstig": [
+    "thirsty",
+    "پیاسا",
+    "Adjective",
+    "Nach dem Sport bin ich immer extrem durstig. (Nach dem Sport bin ich immer extrem durstig.)"
+  ],
+  "die Flasche, -n": [
+    "bottle",
+    "بوتل",
+    "Noun",
+    "Eine große Flasche Mineralwasser kostet einen Euro. (Eine große Flasche Mineralwasser kostet einen Euro.)"
+  ],
+  "frisch": [
+    "fresh",
+    "تازہ",
+    "Adjective",
+    "Im Supermarkt gibt es heute frischen Fisch. (Im Supermarkt gibt es heute frischen Fisch.)"
+  ],
+  "das Frühstück, -e": [
+    "breakfast",
+    "ناشتہ",
+    "Noun",
+    "Zum Frühstück esse ich Brot mit Honig. (Zum Frühstück esse ich Brot mit Honig.)"
+  ],
+  "das Getränk, -e": [
+    "drink / beverage",
+    "مشروب / پینے کی چیز",
+    "Noun",
+    "Welches Getränk möchten Sie zum Fleisch bestellen? (Welches Getränk möchten Sie zum Fleisch bestellen?)"
+  ],
+  "lecker": [
+    "delicious / tasty",
+    "لذیذ / مزیدار",
+    "Adjective",
+    "Der Apfelkuchen schmeckt wirklich sehr lecker. (Der Apfelkuchen schmeckt wirklich sehr lecker.)"
+  ],
+  "das Mittagessen, -": [
+    "lunch",
+    "دوپہر کا کھانا",
+    "Noun",
+    "Wir gehen um 13:00 Uhr zum Mittagessen. (Wir gehen um 13:00 Uhr zum Mittagessen.)"
+  ],
+  "der Nachtisch, -e": [
+    "dessert",
+    "میٹھا (کھانے کے بعد)",
+    "Noun",
+    "Als Nachtisch gibt es leckeres Vanilleeis. (Als Nachtisch gibt es leckeres Vanilleeis.)"
+  ],
+  "schmecken": [
+    "to taste",
+    "ذائقہ دینا / چکھنا",
+    "Verb",
+    "Die Suppe schmeckt mir leider gar nicht. (Die Suppe schmeckt mir leider gar nicht.)"
+  ],
+  "süß": [
+    "sweet",
+    "میٹھا",
+    "Adjective",
+    "Die Schokolade ist mir viel zu süß. (Die Schokolade ist mir viel zu süß.)"
+  ],
+  "die Tasse, -n": [
+    "cup",
+    "کپ / پیالی",
+    "Noun",
+    "Trinkst du morgens eine Tasse Kaffee? (Trinkst du morgens eine Tasse Kaffee?)"
+  ],
+  "trinken": [
+    "to drink",
+    "پینا",
+    "Verb",
+    "Ich trinke am Abend nur stilles Wasser. (Ich trinke am Abend nur stilles Wasser.)"
+  ],
+  "essen": [
+    "to eat",
+    "کھانا",
+    "Verb",
+    "Ich esse heute Mittag einen großen Salat. (Ich esse heute Mittag einen großen Salat.)"
+  ],
+  "das Fleisch": [
+    "meat",
+    "گوشت",
+    "Noun",
+    "Ich esse kein Fleisch, ich bin Vegetarier. (Ich esse kein Fleisch, ich bin Vegetarier.)"
+  ],
+  "das Gemüse": [
+    "vegetables",
+    "سبزیاں",
+    "Noun",
+    "Man muss jeden Tag frisches Gemüse essen. (Man muss jeden Tag frisches Gemüse essen.)"
+  ],
+  "das Obst": [
+    "fruit",
+    "پھل",
+    "Noun",
+    "Obst enthält viele gesunde Vitamine. (Obst enthält viele gesunde Vitamine.)"
+  ],
+  "das Brot, -e": [
+    "bread",
+    "روٹی / ڈبل روٹی",
+    "Noun",
+    "Wir kaufen frisches Brot beim Bäcker. (Wir kaufen frisches Brot beim Bäcker.)"
+  ],
+  "das Ei, -er": [
+    "egg",
+    "انڈا",
+    "Noun",
+    "Ich esse morgens gerne ein gekochtes Ei. (Ich esse morgens gerne ein gekochtes Ei.)"
+  ],
+  "der Apfel, ⸚": [
+    "apple",
+    "سیب",
+    "Noun",
+    "Ich esse jeden Tag einen roten Apfel. (I eat a red apple every day.)"
+  ],
+  "die Banane, -n": [
+    "banana",
+    "کیلا",
+    "Noun",
+    "Bananen sind sehr süß und gesund. (Bananas are very sweet and healthy.)"
+  ],
+  "die Birne, -n": [
+    "pear",
+    "ناشپاتی",
+    "Noun",
+    "Die Birne schmeckt süß und saftig. (The pear tastes sweet and juicy.)"
+  ],
+  "die Bohnen (Pl.)": [
+    "beans",
+    "لوبیا",
+    "Noun",
+    "Grüne Bohnen passen perfekt als Beilage. (Green beans fit perfectly as a side dish.)"
+  ],
+  "das Brötchen, -": [
+    "bread roll",
+    "چھوٹی روٹی",
+    "Noun",
+    "Morgens kaufe ich frische Brötchen beim Bäcker. (In the morning I buy fresh bread rolls at the bakery.)"
+  ],
+  "die Butter": [
+    "butter",
+    "مکھن",
+    "Noun",
+    "Streich bitte etwas Butter auf mein Brot. (Please spread some butter on my bread.)"
+  ],
+  "das Eis": [
+    "ice cream",
+    "آئس کریم",
+    "Noun",
+    "Im Sommer essen die Kinder gerne leckeres Eis. (In summer the children like to eat delicious ice cream.)"
+  ],
+  "die Erbsen (Pl.)": [
+    "peas",
+    "مٹر",
+    "Noun",
+    "Möchtest du Erbsen und Karotten zum Fleisch? (Would you like peas and carrots with the meat?)"
+  ],
+  "die Erdbeere, -n": [
+    "strawberry",
+    "اسٹرابری",
+    "Noun",
+    "Frische Erdbeeren schmecken im Sommer hervorragend. (Fresh strawberries taste excellent in summer.)"
+  ],
+  "die Forelle, -n": [
+    "trout",
+    "مچھلی (ٹراؤٹ)",
+    "Noun",
+    "Die Forelle wird in der Pfanne frisch gebraten. (The trout is freshly fried in the pan.)"
+  ],
+  "das Hähnchen, -": [
+    "chicken",
+    "مرغی کا گوشت",
+    "Noun",
+    "Wir essen am Sonntag gebratenes Hähnchen mit Pommes. (We eat fried chicken with chips on Sunday.)"
+  ],
+  "der Honig": [
+    "honey",
+    "شہد",
+    "Noun",
+    "Der süße Honig ist gut gegen Erkältungen. (The sweet honey is good against colds.)"
+  ],
+  "die Karotte, -n": [
+    "carrot",
+    "گاجر",
+    "Noun",
+    "Karotten sind sehr gut für die Augen. (Carrots are very good for the eyes.)"
+  ],
+  "die Kartoffel, -n": [
+    "potato",
+    "آلو",
+    "Noun",
+    "Kartoffeln sind ein sehr beliebtes Gemüse in Deutschland. (Potatoes are a very popular vegetable in Germany.)"
+  ],
+  "der Käse": [
+    "cheese",
+    "پنیر",
+    "Noun",
+    "Ich esse am liebsten Brot mit Käse und Tomaten. (I prefer to eat bread with cheese and tomatoes.)"
+  ],
+  "der Kuchen, -": [
+    "cake",
+    "کیک / پیسٹری",
+    "Noun",
+    "Zum Geburtstag gibt es einen leckeren Schokoladenkuchen. (For the birthday there is a delicious chocolate cake.)"
+  ],
+  "der Lachs, -e": [
+    "salmon",
+    "سالمن مچھلی",
+    "Noun",
+    "Der Lachs schmeckt ausgezeichnet mit frischem Gemüse. (The salmon tastes excellent with fresh vegetables.)"
+  ],
+  "die Marmelade, -n": [
+    "jam",
+    "مربہ",
+    "Noun",
+    "Ich esse Toast mit Erdbeermarmelade zum Frühstück. (I eat toast with strawberry jam for breakfast.)"
+  ],
+  "die Nudeln (Pl.)": [
+    "pasta / noodles",
+    "پاستا / نوڈلز",
+    "Noun",
+    "Nudeln mit Tomatensoße ist mein Lieblingsgericht. (Pasta with tomato sauce is my favorite dish.)"
+  ],
+  "die Nuss, ⸚e": [
+    "nut",
+    "اخروٹ / گری",
+    "Noun",
+    "Im Herbst sammeln wir reife Nüsse im Garten. (In autumn we collect ripe nuts in the garden.)"
+  ],
+  "das Öl, -e": [
+    "oil",
+    "تیل",
+    "Noun",
+    "Nutze Olivenöl für den frischen Salat. (Use olive oil for the fresh salad.)"
+  ],
+  "der Pfeffer": [
+    "pepper",
+    "کالی مرچ",
+    "Noun",
+    "Gib bitte etwas Salz und Pfeffer in die Suppe. (Please put some salt and pepper into the soup.)"
+  ],
+  "der Pilz, -e": [
+    "mushroom",
+    "کھمبی",
+    "Noun",
+    "Wir sammeln frische Pilze im dunklen Wald. (We collect fresh mushrooms in the dark forest.)"
+  ],
+  "die Pommes frites (Pl.)": [
+    "chips / French fries",
+    "آلو کے چپس",
+    "Noun",
+    "Die Kinder essen Pommes frites mit Ketchup. (The children eat French fries with ketchup.)"
+  ],
+  "das Rindfleisch": [
+    "beef",
+    "گائے کا گوشت",
+    "Noun",
+    "Rindfleisch benötigt eine lange Kochzeit. (Beef requires a long cooking time.)"
+  ],
+  "das Salz": [
+    "salt",
+    "نمک",
+    "Noun",
+    "Die Suppe hat leider viel zu wenig Salz. (Unfortunately, the soup has way too little salt.)"
+  ],
+  "der Schinken, -": [
+    "ham",
+    "ران کا گوشت",
+    "Noun",
+    "Möchtest du Brot mit Schinken oder Käse? (Would you like bread with ham or cheese?)"
+  ],
+  "die Schokolade, -n": [
+    "chocolate",
+    "چاکلیٹ",
+    "Noun",
+    "Die süße Schokolade macht Kinder glücklich. (The sweet chocolate makes children happy.)"
+  ],
+  "das Schweinefleisch": [
+    "pork",
+    "سور کا گوشت",
+    "Noun",
+    "In Deutschland wird viel Schweinefleisch gegessen. (In Germany, a lot of pork is eaten.)"
+  ],
+  "der Senf": [
+    "mustard",
+    "سرسوں کی چٹنی",
+    "Noun",
+    "Die Bratwurst schmeckt hervorragend mit scharfem Senf. (The fried sausage tastes excellent with hot mustard.)"
+  ],
+  "die Soße, -n": [
+    "sauce / gravy",
+    "چٹنی / سالن کا شوربہ",
+    "Noun",
+    "Die Nudeln schwimmen in einer leckeren Tomatensoße. (The pasta swims in a delicious tomato sauce.)"
+  ],
+  "die Suppe, -n": [
+    "soup",
+    "سوپ / شوربہ",
+    "Noun",
+    "Eine heiße Hühnersuppe hilft bei Erkältungen. (A hot chicken soup helps with colds.)"
+  ],
+  "die Wurst, ⸚e": [
+    "sausage",
+    "ساسیج",
+    "Noun",
+    "Eine Currywurst ist eine berühmte Spezialität. (A currywurst is a famous specialty.)"
+  ],
+  "die Zitrone, -n": [
+    "lemon",
+    "لیمو",
+    "Noun",
+    "Die Zitrone schmeckt extrem sauer und frisch. (The lemon tastes extremely sour and fresh.)"
+  ],
+  "der Zucker": [
+    "sugar",
+    "چینی",
+    "Noun",
+    "Trinkst du deinen Tee mit oder ohne Zucker? (Do you drink your tea with or without sugar?)"
+  ],
+  "die Zwiebel, -n": [
+    "onion",
+    "پیاز",
+    "Noun",
+    "Ich schneide Zwiebeln für das Abendessen. (I cut onions for dinner.)"
+  ],
+  "abfahren": [
+    "to depart",
+    "روانہ ہونا",
+    "Verb",
+    "Der Zug fährt pünktlich um zehn Uhr ab. (The train departs on time at ten o'clock.)"
+  ],
+  "die Abfahrt, -en": [
+    "departure",
+    "روانگی",
+    "Noun",
+    "Die genaue Abfahrtszeit steht auf dem Fahrplan. (The exact departure time is on the timetable.)"
+  ],
+  "abholen": [
+    "to pick up",
+    "لینے جانا",
+    "Verb",
+    "Ich hole dich morgen vom Bahnhof ab. (I will pick you up from the station tomorrow.)"
+  ],
+  "das Abteil, -e": [
+    "compartment",
+    "ڈبہ / کیبن",
+    "Noun",
+    "Wir haben ein ruhiges Abteil im Zug reserviert. (We reserved a quiet compartment on the train.)"
+  ],
+  "anhalten": [
+    "to stop",
+    "رکنا",
+    "Verb",
+    "Das Auto musste an der roten Ampel anhalten. (The car had to stop at the red traffic light.)"
+  ],
+  "ankommen": [
+    "to arrive",
+    "پہنچنا / آمد ہونا",
+    "Verb",
+    "Wann kommt der Zug in Frankfurt an? (When does the train arrive in Frankfurt?)"
+  ],
+  "die Ankunft, ⸚e": [
+    "arrival",
+    "آمد",
+    "Noun",
+    "Die Ankunft des Flugzeugs verspätet sich um eine Stunde. (The arrival of the plane is delayed by an hour.)"
+  ],
+  "aussteigen": [
+    "to get off",
+    "اترنا",
+    "Verb",
+    "An der nächsten Station müssen wir aussteigen. (At the next station we have to get off.)"
+  ],
+  "der Automat, -en": [
+    "ticket machine",
+    "مشین / خودکار مشین",
+    "Noun",
+    "Ich kaufe meine Fahrkarte am Ticketautomaten. (I buy my ticket at the ticket machine.)"
+  ],
+  "der Bahnhof, ⸚e": [
+    "railway station",
+    "ریلوے اسٹیشن",
+    "Noun",
+    "Der Hauptbahnhof liegt mitten im Stadtzentrum. (The main railway station lies in the middle of the city center.)"
+  ],
+  "besetzt": [
+    "occupied / busy",
+    "مصروف / ریزروڈ",
+    "Adjective",
+    "Dieser Platz im Zug ist leider schon besetzt. (This seat on the train is unfortunately already occupied.)"
+  ],
+  "einfach": [
+    "simple / single ticket",
+    "سادہ / یکطرفہ ٹکٹ",
+    "Adjective",
+    "Ich möchte eine einfache Fahrkarte nach Berlin. (I want a single ticket to Berlin.)"
+  ],
+  "die Fahrkarte, -n": [
+    "ticket",
+    "ٹکٹ",
+    "Noun",
+    "Zeigen Sie mir bitte Ihre Fahrkarte vor. (Please show me your ticket.)"
+  ],
+  "der Fahrplan, ⸚e": [
+    "timetable",
+    "اوقات نامہ",
+    "Noun",
+    "Der neue Fahrplan gilt ab dem nächsten Monat. (The new timetable applies from next month.)"
+  ],
+  "die Fahrt, -en": [
+    "journey / ride",
+    "سفر / گاڑی کا سفر",
+    "Noun",
+    "Die Fahrt mit der U-Bahn war sehr kurz. (The ride on the underground was very short.)"
+  ],
+  "das Gleis, -e": [
+    "platform / track",
+    "پلیٹ فارم نمبر",
+    "Noun",
+    "Der Zug nach München fährt auf Gleis vier ab. (The train to Munich departs on platform four.)"
+  ],
+  "hin und zurück": [
+    "return (ticket)",
+    "آنا اور جانا / واپسی کا ٹکٹ",
+    "Phrase",
+    "Ich möchte eine Fahrkarte nach Berlin und zurück. (I want a return ticket to Berlin.)"
+  ],
+  "die Rückfahrt, -en": [
+    "return journey",
+    "واپسی کا سفر",
+    "Noun",
+    "Die Rückfahrt war viel anstrengender als die Hinfahrt. (The return journey was much more tiring than the outward journey.)"
+  ],
+  "die S-Bahn, -en": [
+    "suburban train",
+    "مضافاتی ریل گاڑی",
+    "Noun",
+    "Ich fahre täglich mit der S-Bahn zur Arbeit. (I ride the suburban train to work daily.)"
+  ],
+  "die U-Bahn, -en": [
+    "underground train / metro",
+    "زیر زمین ریل گاڑی",
+    "Noun",
+    "Die U-Bahn fährt schnell durch das Stadtzentrum. (The underground train rides quickly through the city center.)"
+  ],
+  "umsteigen": [
+    "to change trains",
+    "گاڑی بدلنا",
+    "Verb",
+    "In Hannover müssen wir in einen anderen Zug umsteigen. (In Hannover we have to change to another train.)"
+  ],
+  "verpassen": [
+    "to miss (bus/train)",
+    "مس کر دینا / چھوٹ جانا",
+    "Verb",
+    "Er hat den Bus wegen seiner Verspätung verpasst. (He missed the bus because of his delay.)"
+  ],
+  "die Verspätung, -en": [
+    "delay",
+    "تاخیر / لیٹ ہونا",
+    "Noun",
+    "Der Zug hat heute leider zwanzig Minuten Verspätung. (Unfortunately, the train has a twenty-minute delay today.)"
+  ],
+  "warten auf": [
+    "to wait for",
+    "انتظار کرنا",
+    "Verb",
+    "Ich warte schon seit einer Stunde auf dich. (I have been waiting for you for an hour already.)"
+  ],
+  "der Zug, ⸚e": [
+    "train",
+    "ریل گاڑی",
+    "Noun",
+    "Der schnelle Zug fährt direkt nach Frankfurt. (The fast train goes directly to Frankfurt.)"
+  ],
+  "zurückkommen": [
+    "to return",
+    "واپس آنا",
+    "Verb",
+    "Wann wirst du aus deinem Urlaub zurückkommen? (When will you return from your holiday?)"
+  ],
+  "die Hausaufgabe, -n": [
+    "homework",
+    "ہوم ورک / گھر کا کام",
+    "Noun",
+    "Hast du deine Hausaufgaben für morgen schon fertig? (Have you finished your homework for tomorrow already?)"
+  ],
+  "die Klassenarbeit, -en": [
+    "test / class test",
+    "کلاسی ٹیسٹ",
+    "Noun",
+    "Wir schreiben morgen eine schwere Klassenarbeit in Mathe. (We are writing a difficult class test in maths tomorrow.)"
+  ],
+  "der Klassenkamerad, -en": [
+    "classmate (male)",
+    "کلاس کا ساتھی",
+    "Noun",
+    "Mein Klassenkamerad hilft mir bei den Aufgaben. (My classmate helps me with the tasks.)"
+  ],
+  "die Klassenkameradin, -nen": [
+    "classmate (female)",
+    "کلاس کی ساتھی",
+    "Noun",
+    "Sie ist eine nette Klassenkameradin aus Heidelberg. (She is a nice classmate from Heidelberg.)"
+  ],
+  "die Universität, -en": [
+    "university",
+    "یونیورسٹی",
+    "Noun",
+    "Sie studiert Medizin an der Universität in Heidelberg. (She studies medicine at the university in Heidelberg.)"
+  ],
+  "der Beruf, -e": [
+    "profession / job",
+    "پیشہ / ملازمت",
+    "Noun",
+    "Was sind Sie von Beruf? Ich bin Webentwickler. (What is your profession? I am a web developer.)"
+  ],
+  "das Büro, -s": [
+    "office",
+    "دفتر",
+    "Noun",
+    "Mein Büro liegt im Stadtzentrum von Frankfurt. (My office lies in the city center of Frankfurt.)"
+  ],
+  "die Stelle, -n": [
+    "job post / vacancy",
+    "ملازمت کی جگہ / آسامی",
+    "Noun",
+    "Ich bewerbe mich um diese freie Stelle. (I am applying for this vacant position.)"
+  ],
+  "suchen": [
+    "to search / look for",
+    "تلاش کرنا",
+    "Verb",
+    "Ich suche eine kleine Wohnung im Zentrum. (I am looking for a small apartment in the center.)"
+  ],
+  "amüsieren (sich)": [
+    "to enjoy oneself",
+    "لطف اندوز ہونا",
+    "Verb",
+    "Wir amüsieren uns auf der Party sehr. (We enjoy ourselves very much at the party.)"
+  ],
+  "ausgeben": [
+    "to spend (money)",
+    "خرچ کرنا",
+    "Verb",
+    "Er gibt viel Geld für Bücher aus. (He spends a lot of money on books.)"
+  ],
+  "ausgehen": [
+    "to go out",
+    "باہر جانا (تفریح کے لئے)",
+    "Verb",
+    "Am Wochenende gehen wir oft aus. (At the weekend we often go out.)"
+  ],
+  "basteln": [
+    "to make things / do DIY",
+    "دستکاری کرنا",
+    "Verb",
+    "Die Kinder basteln ein schönes Geschenk. (The children are making a beautiful gift.)"
+  ],
+  "besichtigen": [
+    "to visit / sightsee",
+    "سier کرنا / دیکھنا",
+    "Verb",
+    "Morgen besichtigen wir das Schloss. (Tomorrow we will visit the castle.)"
+  ],
+  "bestellen": [
+    "to order",
+    "آرڈر دینا",
+    "Verb",
+    "Ich möchte eine Pizza bestellen. (I would like to order a pizza.)"
+  ],
+  "bezahlen": [
+    "to pay",
+    "ادائیگی کرنا",
+    "Verb",
+    "Kann ich bitte bezahlen? (Can I pay, please?)"
+  ],
+  "das Bild, -er": [
+    "picture / photo",
+    "تصویر",
+    "Noun",
+    "Das Bild an der Wand gefällt mir sehr. (I like the picture on the wall very much.)"
+  ],
+  "das Computerspiel, -e": [
+    "computer game",
+    "کمپیوٹر گیم",
+    "Noun",
+    "Mein Bruder spielt gerne Computerspiele. (My brother likes playing computer games.)"
+  ],
+  "das Fest, -e": [
+    "festival / party",
+    "تہوار / تقریب",
+    "Noun",
+    "Das Weihnachtsfest wird in der Familie gefeiert. (The Christmas festival is celebrated in the family.)"
+  ],
+  "das Feuerwerk, -e": [
+    "fireworks",
+    "آتش بازی",
+    "Noun",
+    "Das Feuerwerk zu Silvester war wunderschön. (The fireworks on New Year's Eve were beautiful.)"
+  ],
+  "das Geschenk, -e": [
+    "present / gift",
+    "تحفہ",
+    "Noun",
+    "Ich habe ein schönes Geschenk bekommen. (I received a beautiful gift.)"
+  ],
+  "das Handy, -s": [
+    "mobile phone",
+    "موبائل فون",
+    "Noun",
+    "Wo ist mein neues Handy? (Where is my new mobile phone?)"
+  ],
+  "das Kaufhaus, ⸚er": [
+    "department store",
+    "شاپنگ مال / ڈیپارٹمنٹل اسٹور",
+    "Noun",
+    "Ich kaufe Kleidung im großen Kaufhaus. (I buy clothes in the big department store.)"
+  ],
+  "das Klavier, -e": [
+    "piano",
+    "پیانو",
+    "Noun",
+    "Sie spielt sehr gut Klavier. (She plays the piano very well.)"
+  ],
+  "das Konzert, -e": [
+    "concert",
+    "کنسرٹ",
+    "Noun",
+    "Wir gehen am Samstag zu einem Rockkonzert. (We are going to a rock concert on Saturday.)"
+  ],
+  "das Lied, -er": [
+    "song",
+    "گیت / نغمہ",
+    "Noun",
+    "Das neue Lied im Radio ist sehr schön. (The new song on the radio is very beautiful.)"
+  ],
+  "das Mitglied, -er": [
+    "member",
+    "رکن",
+    "Noun",
+    "Er ist ein aktives Mitglied im Sportverein. (He is an active member in the sports club.)"
+  ],
+  "das Schach": [
+    "chess",
+    "شطرنج",
+    "Noun",
+    "Wir spielen am Abend gerne Schach. (We like to play chess in the evening.)"
+  ],
+  "das Schlagzeug, -e": [
+    "drums",
+    "ڈرم",
+    "Noun",
+    "Das Schlagzeug ist ein lautes Instrument. (The drums are a loud instrument.)"
+  ],
+  "das Taschenbuch, ⸚er": [
+    "paperback",
+    "سستی جلد والی کتاب",
+    "Noun",
+    "Ich kaufe Romane am liebsten als Taschenbuch. (I prefer to buy novels as paperbacks.)"
+  ],
+  "der Bildschirm, -e": [
+    "screen",
+    "اسکرین / مانیٹر",
+    "Noun",
+    "Der Bildschirm meines Laptops ist beschädigt. (The screen of my laptop is damaged.)"
+  ],
+  "der Chor, ⸚e": [
+    "choir",
+    "گلوکاروں کا گروہ",
+    "Noun",
+    "Sie singt jeden Dienstag im Chor. (She sings in the choir every Tuesday.)"
+  ],
+  "der Dokumentarfilm, -e": [
+    "documentary",
+    "دستاویزی فلم",
+    "Noun",
+    "Wir schauen einen Dokumentarfilm über Tiere. (We are watching a documentary about animals.)"
+  ],
+  "der Eintritt, -e": [
+    "admission / entry fee",
+    "داخلی فیس / داخلہ",
+    "Noun",
+    "Der Eintritt in das Museum ist heute kostenlos. (Entry to the museum is free today.)"
+  ],
+  "der Fernseher, -": [
+    "television set",
+    "ٹیلی ویژن",
+    "Noun",
+    "Wir kaufen einen modernen Fernseher fürs Wohnzimmer. (We are buying a modern TV for the living room.)"
+  ],
+  "der Kopfhörer, -": [
+    "headphones",
+    "ہیڈ فون",
+    "Noun",
+    "Ich höre Musik mit meinen Kopfhörern. (I listen to music with my headphones.)"
+  ],
+  "der Krimi, -s": [
+    "detective story / thriller",
+    "جاسوسی کہانی",
+    "Noun",
+    "Ich lese abends gerne spannende Krimis. (I like to read exciting thrillers in the evening.)"
+  ],
+  "der Kuss, ⸚e": [
+    "kiss",
+    "بوسہ",
+    "Noun",
+    "Sie gab ihrem Kind einen Kuss. (She gave her child a kiss.)"
+  ],
+  "der Musiker, - / die Musikerin, -nen": [
+    "musician",
+    "موسیقار",
+    "Noun",
+    "Er möchte ein berühmter Musiker werden. (He wants to become a famous musician.)"
+  ],
+  "der Roman, -e": [
+    "novel",
+    "ناول",
+    "Noun",
+    "Der dicke Roman ist sehr spannend geschrieben. (The thick novel is written very excitingly.)"
+  ],
+  "der Schauspieler, - / die Schauspielerin, -nen": [
+    "actor / actress",
+    "اداکار",
+    "Noun",
+    "Er ist ein bekannter Schauspieler im Fernsehen. (He is a well-known actor on television.)"
+  ],
+  "der Sänger, - / die Sängerin, -nen": [
+    "singer",
+    "گلوکار",
+    "Noun",
+    "Sie ist eine hervorragende Sängerin aus Pakistan. (She is an excellent singer from Pakistan.)"
+  ],
+  "der Zeichentrickfilm, -e": [
+    "cartoon",
+    "کارٹون فلم",
+    "Noun",
+    "Die Kinder lieben Zeichentrickfilme. (The children love cartoons.)"
+  ],
+  "der Zuschauer, -": [
+    "viewer / spectator",
+    "تماشائی / ناظر",
+    "Noun",
+    "Millionen Zuschauer verfolgten das Finale live. (Millions of viewers followed the final live.)"
+  ],
+  "die Abenteuer, -": [
+    "adventure",
+    "مہم جوئی",
+    "Noun",
+    "Die Reise durch Afrika war ein großes Abenteuer. (The journey through Africa was a great adventure.)"
+  ],
+  "die Ansichtskarte, -n": [
+    "postcard",
+    "تصویری پوسٹ کارڈ",
+    "Noun",
+    "Ich schreibe eine Ansichtskarte aus Berlin. (I am writing a postcard from Berlin.)"
+  ],
+  "die Aufführung, -en": [
+    "performance",
+    "نمائش / پیشکش",
+    "Noun",
+    "Die Aufführung im Theater war ein großer Erfolg. (The performance in the theatre was a great success.)"
+  ],
+  "die Auskunft, ⸚e": [
+    "information",
+    "معلومات",
+    "Noun",
+    "Die Auskunft am Bahnhof war sehr hilfreich. (The information at the station was very helpful.)"
+  ],
+  "die Ausstellung, -en": [
+    "exhibition",
+    "نمائش",
+    "Noun",
+    "Wir besuchen eine Ausstellung über moderne Kunst. (We are visiting an exhibition about modern art.)"
+  ],
+  "die Blume, -n": [
+    "flower",
+    "پھول",
+    "Noun",
+    "Ich schenke meiner Mutter schöne Blumen. (I give my mother beautiful flowers.)"
+  ],
+  "die Bühne, -n": [
+    "stage",
+    "اسٹیج / تھیٹر",
+    "Noun",
+    "Die Schauspieler stehen auf der großen Bühne. (The actors are standing on the big stage.)"
+  ],
+  "die Einladung, -en": [
+    "invitation",
+    "دعوت نامہ",
+    "Noun",
+    "Vielen Dank für die nette Einladung. (Thank you very much for the nice invitation.)"
+  ],
+  "die Eisbahn, -en": [
+    "ice rink",
+    "برفانی ٹریک",
+    "Noun",
+    "Im Winter gehen wir oft zur Eisbahn. (In winter we often go to the ice rink.)"
+  ],
+  "die Fernbedienung, -en": [
+    "remote control",
+    "ریموٹ کنٹرول",
+    "Noun",
+    "Wo liegt die Fernbedienung für den Fernseher? (Where is the remote control for the TV?)"
+  ],
+  "die Freizeit": [
+    "leisure time",
+    "فارغ وقت",
+    "Noun",
+    "In meiner Freizeit spiele ich gerne Fußball. (In my free time I like to play football.)"
+  ],
+  "die Geige, -n": [
+    "violin",
+    "وائلن",
+    "Noun",
+    "Die Geige macht wunderschöne Musik. (The violin makes beautiful music.)"
+  ],
+  "die Gitarre, -n": [
+    "guitar",
+    "گٹار",
+    "Noun",
+    "Er lernt seit einem Jahr Gitarre spielen. (He has been learning to play the guitar for a year.)"
+  ],
+  "die Illustrierte, -n": [
+    "magazine",
+    "رنگین رسالہ",
+    "Noun",
+    "Sie liest beim Friseur eine Illustrierte. (She reads a magazine at the hairdresser.)"
+  ],
+  "die Komödie, -n": [
+    "comedy",
+    "مزاحیہ ڈرامہ / فلم",
+    "Noun",
+    "Die Komödie war wirklich sehr lustig. (The comedy was really very funny.)"
+  ],
+  "die Medien (Pl.)": [
+    "media",
+    "ذرائع ابلاغ",
+    "Noun",
+    "Die modernen Medien beeinflussen unsere Meinung. (The modern media influence our opinion.)"
+  ],
+  "die Musik": [
+    "music",
+    "موسیقی",
+    "Noun",
+    "Klassische Musik entspannt mich sehr. (Classical music relaxes me a lot.)"
+  ],
+  "die Nachrichten (Pl.)": [
+    "news",
+    "خبریں",
+    "Noun",
+    "Ich sehe mir jeden Abend die Nachrichten an. (I watch the news every evening.)"
+  ],
+  "die Oper, -n": [
+    "opera",
+    "اوپیرا ڈرامہ",
+    "Noun",
+    "Wir besuchen heute Abend die Oper in Wien. (We are visiting the opera in Vienna tonight.)"
+  ],
+  "die Quizsendung, -en": [
+    "quiz show",
+    "کوئز شو",
+    "Noun",
+    "Diese Quizsendung ist sehr populär im Fernsehen. (This quiz show is very popular on TV.)"
+  ],
+  "die Rechnung, -en": [
+    "bill",
+    "بل",
+    "Noun",
+    "Bringen Sie mir bitte die Rechnung. (Please bring me the bill.)"
+  ],
+  "die Seifenoper, -n": [
+    "soap opera",
+    "ڈرامہ سیریل",
+    "Noun",
+    "Meine Oma schaut jeden Tag eine Seifenoper. (My grandma watches a soap opera every day.)"
+  ],
+  "die Sendung, -en": [
+    "TV show / broadcast",
+    "ٹی وی پروگرام",
+    "Noun",
+    "Die Sendung beginnt pünktlich um acht Uhr. (The show begins on time at eight o'clock.)"
+  ],
+  "die Serie, -n": [
+    "TV series",
+    "ڈرامہ سیریز",
+    "Noun",
+    "Ich schaue eine neue Serie auf Netflix. (I am watching a new series on Netflix.)"
+  ],
+  "die Tragödie, -n": [
+    "tragedy",
+    "المناک کھیل / سانحہ",
+    "Noun",
+    "Das Drama von Shakespeare ist eine berühmte Tragödie. (Shakespeare's drama is a famous tragedy.)"
+  ],
+  "die Unterhaltung": [
+    "entertainment / conversation",
+    "تفریح / گفتگو",
+    "Noun",
+    "Das Programm bot eine hervorragende Unterhaltung. (The program offered excellent entertainment.)"
+  ],
+  "die Vorstellung, -en": [
+    "performance / introduction",
+    "تعارف / شو",
+    "Noun",
+    "Die nächste Vorstellung im Kino beginnt um 20 Uhr. (The next performance in the cinema begins at 8 pm.)"
+  ],
+  "die Werbung, -en": [
+    "advertising / commercial",
+    "اشتہار بازی / تشہیر",
+    "Noun",
+    "Die Werbung im Fernsehen nervt mich sehr. (The commercials on TV annoy me a lot.)"
+  ],
+  "die Zeitschrift, -en": [
+    "magazine",
+    "رسالہ / مجلہ",
+    "Noun",
+    "Ich lese eine Zeitschrift über Wissenschaft. (I read a magazine about science.)"
+  ],
+  "die Zeitung, -en": [
+    "newspaper",
+    "اخبار",
+    "Noun",
+    "Mein Vater liest morgens die Zeitung. (My father reads the newspaper in the morning.)"
+  ],
+  "einkaufen": [
+    "to shop / go shopping",
+    "خریداری کرنا",
+    "Verb",
+    "Ich muss heute Nachmittag einkaufen gehen. (I have to go shopping this afternoon.)"
+  ],
+  "einladen": [
+    "to invite",
+    "دعوت دینا",
+    "Verb",
+    "Ich möchte dich zu meiner Party einladen. (I would like to invite you to my party.)"
+  ],
+  "frei": [
+    "free",
+    "آزاد / فارغ",
+    "Adjective",
+    "Am Wochenende habe ich endlich frei. (At the weekend I am finally free.)"
+  ],
+  "funktionieren": [
+    "to work / function",
+    "کام کرنا",
+    "Verb",
+    "Mein altes Handy funktioniert nicht mehr. (My old mobile phone does not work anymore.)"
+  ],
+  "genießen": [
+    "to enjoy",
+    "لطف اٹھانا",
+    "Verb",
+    "Wir genießen das sonnige Wetter im Park. (We are enjoying the sunny weather in the park.)"
+  ],
+  "kennen": [
+    "to know (people/places)",
+    "جاننا / واقف ہونا",
+    "Verb",
+    "Kennst du meinen Freund Ali? (Do you know my friend Ali?)"
+  ],
+  "kennenlernen": [
+    "to get to know",
+    "واقفیت حاصل کرنا",
+    "Verb",
+    "Ich möchte nette Leute kennenlernen. (I would like to get to know nice people.)"
+  ],
+  "kostenlos": [
+    "free of charge",
+    "مفت",
+    "Adjective",
+    "Der Deutschkurs ist völlig kostenlos. (The German course is completely free of charge.)"
+  ],
+  "lachen": [
+    "to laugh",
+    "ہنسنا",
+    "Verb",
+    "Wir müssen oft über seine Witze lachen. (We often have to laugh at his jokes.)"
+  ],
+  "malen": [
+    "to paint / draw",
+    "رنگ بھرنا / مصوری کرنا",
+    "Verb",
+    "Sie kann wunderschöne Bilder malen. (She can paint beautiful pictures.)"
+  ],
+  "preiswert": [
+    "reasonable (price) / cheap",
+    "سستا / مناسب قیمت",
+    "Adjective",
+    "Das Essen hier is lecker und preiswert. (The food here is delicious and reasonably priced.)"
+  ],
+  "reservieren": [
+    "to reserve / book",
+    "بک کرنا",
+    "Verb",
+    "Wir haben einen Tisch im Restaurant reserviert. (We reserved a table in the restaurant.)"
+  ],
+  "sammeln": [
+    "to collect",
+    "جمع کرنا",
+    "Verb",
+    "Mein Bruder sammelt alte Briefmarken. (My brother collects old stamps.)"
+  ],
+  "schenken": [
+    "to give (a present)",
+    "تحفہ دینا",
+    "Verb",
+    "Ich schenke ihr eine Schachtel Pralinen. (I give her a box of chocolates.)"
+  ],
+  "schicken": [
+    "to send",
+    "بھیجنا",
+    "Verb",
+    "Ich schicke dir eine SMS. (I will send you a text message.)"
+  ],
+  "singen": [
+    "to sing",
+    "گانا",
+    "Verb",
+    "Die Kinder singen fröhliche Weihnachtslieder. (The children sing happy Christmas songs.)"
+  ],
+  "üben": [
+    "to practice",
+    "مشق کرنا",
+    "Verb",
+    "Du musst jeden Tag Grammatik üben. (You must practice grammar every day.)"
+  ],
+  "das Boot, -e": [
+    "boat",
+    "کشتی",
+    "Noun",
+    "Wir mieten ein kleines Boot auf dem See. (We rent a small boat on the lake.)"
+  ],
+  "das Dorf, ⸚er": [
+    "village",
+    "گاؤں",
+    "Noun",
+    "Ich wohne in einem kleinen, ruhigen Dorf. (I live in a small, quiet village.)"
+  ],
+  "das Fahrrad, ⸚er": [
+    "bicycle",
+    "سائیکل",
+    "Noun",
+    "Ich fahre jeden Tag mit dem Fahrrad zur Arbeit. (I ride my bicycle to work every day.)"
+  ],
+  "das Flugzeug, -e": [
+    "airplane",
+    "ہوائی جہاز",
+    "Noun",
+    "Das Flugzeug fliegt hoch über den Wolken. (The airplane flies high above the clouds.)"
+  ],
+  "das Schiff, -e": [
+    "ship",
+    "سمندری جہاز",
+    "Noun",
+    "Das große Schiff fährt über den Ozean. (The large ship sails across the ocean.)"
+  ],
+  "der Abfall, ⸚e": [
+    "waste / rubbish",
+    "کچرا / فضلہ",
+    "Noun",
+    "Wir müssen den Abfall richtig trennen. (We must separate the waste correctly.)"
+  ],
+  "der Aufenthalt, -e": [
+    "stay / residency",
+    "قیام",
+    "Noun",
+    "Unser Aufenthalt in Berlin war sehr angenehm. (Our stay in Berlin was very pleasant.)"
+  ],
+  "der Aufzug, ⸚e": [
+    "lift / elevator",
+    "لفٹ",
+    "Noun",
+    "Wir nehmen den Aufzug in den fünften Stock. (We take the lift to the fifth floor.)"
+  ],
+  "der Ausflug, ⸚e": [
+    "excursion / trip",
+    "سیر و تفریح / پکنک",
+    "Noun",
+    "Am Sonntag machen wir einen Ausflug in die Berge. (On Sunday we are making a trip to the mountains.)"
+  ],
+  "der Brand, ⸚e": [
+    "fire / blaze",
+    "آگ",
+    "Noun",
+    "Die Feuerwehr konnte den großen Brand löschen. (The fire brigade was able to extinguish the big fire.)"
+  ],
+  "der Einwohner, - / die Einwohnerin, -nen": [
+    "inhabitant",
+    "رہائشی",
+    "Noun",
+    "Diese Stadt hat über eine Million Einwohner. (This city has over a million inhabitants.)"
+  ],
+  "der Flug, ⸚e": [
+    "flight",
+    "پرواز",
+    "Noun",
+    "Der Flug nach Frankfurt dauert zwei Stunden. (The flight to Frankfurt takes two hours.)"
+  ],
+  "der Flughafen, ⸚er": [
+    "airport",
+    "ہوائی اڈہ",
+    "Noun",
+    "Ich muss rechtzeitig am Flughafen sein. (Ich muss rechtzeitig am Flughafen sein.)"
+  ],
+  "der Hafen, ⸚er": [
+    "harbour / port",
+    "بندرگاہ",
+    "Noun",
+    "Viele Schiffe liegen im sicheren Hafen. (Many ships lie in the safe harbor.)"
+  ],
+  "der Norden": [
+    "north",
+    "شمال",
+    "Noun",
+    "Hamburg liegt im Norden von Deutschland. (Hamburg lies in the north of Germany.)"
+  ],
+  "der Osten": [
+    "east",
+    "مشرق",
+    "Noun",
+    "Die Sonne geht im Osten auf. (The sun rises in the east.)"
+  ],
+  "der Regen": [
+    "rain",
+    "بارش",
+    "Noun",
+    "Ich liebe den warmen Regen im Sommer. (I love the warm rain in summer.)"
+  ],
+  "der Schnee": [
+    "snow",
+    "برف",
+    "Noun",
+    "Im Winter liegt hier immer viel weißer Schnee. (In winter there is always a lot of white snow here.)"
+  ],
+  "der Strom": [
+    "electricity / current",
+    "بجلی",
+    "Noun",
+    "Wir sparen Strom, indem wir das Licht ausschalten. (We save electricity by switching off the light.)"
+  ],
+  "der Süden": [
+    "south",
+    "جنوب",
+    "Noun",
+    "München liegt im Süden des Landes. (Munich lies in the south of the country.)"
+  ],
+  "der Vorort, -e": [
+    "suburb",
+    "مضافاتی علاقہ",
+    "Noun",
+    "Wir wohnen in einem grünen Vorort von München. (We live in a green suburb of Munich.)"
+  ],
+  "der Westen": [
+    "west",
+    "مغرب",
+    "Noun",
+    "Die Sonne geht im Westen unter. (The sun sets in the west.)"
+  ],
+  "der Wind, -e": [
+    "wind",
+    "ہوا",
+    "Noun",
+    "Ein kalter Wind weht durch die engen Gassen. (A cold wind blows through the narrow streets.)"
+  ],
+  "der Zoll, ⸚e": [
+    "customs / duty",
+    "کسٹم / ٹیکس",
+    "Noun",
+    "Wir mussten beim Zoll am Flughafen warten. (We had to wait at customs at the airport.)"
+  ],
+  "die Ecke, -n": [
+    "corner",
+    "کونا",
+    "Noun",
+    "Die Apotheke liegt direkt an der nächsten Ecke. (The pharmacy lies right on the next corner.)"
+  ],
+  "die Erde": [
+    "earth / ground",
+    "زمین / مٹی",
+    "Noun",
+    "Die Erde dreht sich um die Sonne. (The earth revolves around the sun.)"
+  ],
+  "die Grenze, -n": [
+    "border / boundary",
+    "سرحد",
+    "Noun",
+    "Wir müssen an der Grenze unseren Ausweis zeigen. (We must show our ID at the border.)"
+  ],
+  "die Großstadt, ⸚e": [
+    "city / large town",
+    "بڑا شہر",
+    "Noun",
+    "Das Leben in einer Großstadt ist oft hektisch. (Life in a big city is often hectic.)"
+  ],
+  "die Hauptstadt, ⸚e": [
+    "capital city",
+    "دارالحکومت",
+    "Noun",
+    "Berlin ist die Hauptstadt von Deutschland. (Berlin is the capital of Germany.)"
+  ],
+  "die Miete, -n": [
+    "rent",
+    "کرایہ",
+    "Noun",
+    "Die Miete für diese Wohnung ist sehr hoch. (The rent for this apartment is very high.)"
+  ],
+  "die Richtung, -en": [
+    "direction",
+    "سمت",
+    "Noun",
+    "In welche Richtung müssen wir jetzt gehen? (In which direction do we have to go now?)"
+  ],
+  "die Sonne": [
+    "sun",
+    "سورج",
+    "Noun",
+    "Die Sonne scheint heute sehr kräftig. (The sun is shining very brightly today.)"
+  ],
+  "die Stadtrundfahrt, -en": [
+    "city tour",
+    "شہر کا دورہ",
+    "Noun",
+    "Wir machen eine Stadtrundfahrt im offenen Bus. (We are taking a city tour in the open bus.)"
+  ],
+  "die Umwelt": [
+    "environment",
+    "ماحول",
+    "Noun",
+    "Wir müssen die Umwelt vor Verschmutzung schützen. (We must protect the environment from pollution.)"
+  ],
+  "die Wolke, -n": [
+    "cloud",
+    "بادل",
+    "Noun",
+    "Es gibt heute keine einzige Wolke am Himmel. (There is not a single cloud in the sky today.)"
+  ],
+  "draußen": [
+    "outside",
+    "باہر",
+    "Adverb",
+    "Die Kinder spielen draußen im Garten. (The children are playing outside in the garden.)"
+  ],
+  "drinnen": [
+    "inside",
+    "اندر",
+    "Adverb",
+    "Es regnet draußen, also bleiben wir drinnen. (It is raining outside, so we stay inside.)"
+  ],
+  "geradeaus": [
+    "straight ahead",
+    "سیدھا آگے",
+    "Adverb",
+    "Gehen Sie immer geradeaus bis zur Kreuzung. (Go straight ahead until the crossroads.)"
+  ],
+  "mieten": [
+    "to rent",
+    "کرائے پر لینا",
+    "Verb",
+    "Wir mieten ein Ferienhaus am Meer. (We are renting a holiday home by the sea.)"
+  ],
+  "vermieten": [
+    "to rent out",
+    "کرائے پر دینا",
+    "Verb",
+    "Er möchte sein Zimmer an Studenten vermieten. (He wants to rent out his room to students.)"
+  ],
+  "aufhören": [
+    "to stop (doing something)",
+    "روکنا / ختم کرنا",
+    "Verb",
+    "Hör bitte auf, so viel Lärm zu machen. (Please stop making so much noise.)"
+  ],
+  "aufmachen": [
+    "to open",
+    "کھولنا",
+    "Verb",
+    "Kannst du bitte das Fenster aufmachen? (Can you open the window, please?)"
+  ],
+  "aufpassen": [
+    "to pay attention",
+    "دھیان دینا",
+    "Verb",
+    "Du musst im Deutschkurs besser aufpassen. (You must pay better attention in the German course.)"
+  ],
+  "aufräumen": [
+    "to tidy up",
+    "صاف کرنا / ترتیب دینا",
+    "Verb",
+    "Ich muss heute mein Zimmer aufräumen. (I have to tidy up my room today.)"
+  ],
+  "ausmachen": [
+    "to turn off / extinguish",
+    "بند کرنا (لائٹ، ٹی وی)",
+    "Verb",
+    "Mach bitte den Fernseher aus, bevor du schläfst. (Please turn off the TV before you sleep.)"
+  ],
+  "das Abitur": [
+    "high school graduation exam (A-levels)",
+    "اعلیٰ ثانوی امتحان",
+    "Noun",
+    "Nach dem Abitur möchte er an der Universität studieren. (After graduating high school, he wants to study at university.)"
+  ],
+  "das Bewerbungsgespräch, -e": [
+    "job interview",
+    "نوکری کا انٹرویو",
+    "Noun",
+    "Ich habe morgen ein wichtiges Bewerbungsgespräch. (I have an important job interview tomorrow.)"
+  ],
+  "das Gebäude, -": [
+    "building",
+    "عمارت",
+    "Noun",
+    "Das neue Universitätsgebäude ist sehr modern. (The new university building is very modern.)"
+  ],
+  "das Gespräch, -e": [
+    "conversation",
+    "گفتگو",
+    "Noun",
+    "Das Gespräch mit dem Lehrer war sehr hilfreich. (The conversation with the teacher was very helpful.)"
+  ],
+  "das Gymnasium, -en": [
+    "grammar school",
+    "جمنازیم اسکول",
+    "Noun",
+    "Nach der Grundschule geht sie aufs Gymnasium. (After primary school, she goes to the grammar school.)"
+  ],
+  "das Heft, -e": [
+    "exercise book / notebook",
+    "کاپی / نوٹ بک",
+    "Noun",
+    "Schreibe die neuen Wörter in dein Heft. (Write the new words in your notebook.)"
+  ],
+  "das Labor, -e": [
+    "laboratory",
+    "لیبارٹری",
+    "Noun",
+    "Wir machen Experimente im chemischen Labor. (We do experiments in the chemistry lab.)"
+  ],
+  "das Wörterbuch, ⸚er": [
+    "dictionary",
+    "لغت",
+    "Noun",
+    "Ich schlage das schwierige Wort im Wörterbuch nach. (I look up the difficult word in the dictionary.)"
+  ],
+  "der Chef, -s / die Chefin, -nen": [
+    "boss",
+    "باس / افسر",
+    "Noun",
+    "Mein Chef hat mir eine Gehaltserhöhung gegeben. (My boss gave me a salary raise.)"
+  ],
+  "der Hausmeister, - / die Hausmeisterin, -nen": [
+    "caretaker / janitor",
+    "اسکول کا چوکیدار / نگران",
+    "Noun",
+    "Der Hausmeister repariert das Schloss an der Tür. (The janitor repairs the lock on the door.)"
+  ],
+  "der Lebenslauf, ⸚e": [
+    "CV / resume",
+    "سوانح حیات / سی وی",
+    "Noun",
+    "Bitte fügen Sie Ihren Lebenslauf der Bewerbung bei. (Please attach your CV to the application.)"
+  ],
+  "der Lehrer, - / die Lehrerin, -nen": [
+    "teacher",
+    "استاد / استانی",
+    "Noun",
+    "Unser Deutschlehrer erklärt die Regeln sehr gut. (Our German teacher explains the rules very well.)"
+  ],
+  "der Schüler, - / die Schülerin, -nen": [
+    "pupil / student",
+    "طالب علم",
+    "Noun",
+    "Die Schüler hören dem Lehrer aufmerksam zu. (The pupils listen to the teacher attentively.)"
+  ],
+  "der Stundenplan, ⸚e": [
+    "school timetable",
+    "اوقات نامہ (اسکول)",
+    "Noun",
+    "Wir haben einen neuen Stundenplan bekommen. (We have received a new timetable.)"
+  ],
+  "der Vorschlag, ⸚e": [
+    "suggestion / proposal",
+    "تجویز",
+    "Noun",
+    "Dein Vorschlag für das Projekt ist hervorragend. (Your suggestion for the project is excellent.)"
+  ],
+  "die Aufgabe, -n": [
+    "task / exercise",
+    "مشق / کام",
+    "Noun",
+    "Unsere Hausaufgabe für morgen ist sehr einfach. (Our homework for tomorrow is very simple.)"
+  ],
+  "die Aula, -en": [
+    "school hall / auditorium",
+    "اسکول کا ہال",
+    "Noun",
+    "Die Abschlussfeier findet in der Aula statt. (The graduation ceremony takes place in the school hall.)"
+  ],
+  "die Firma, -en": [
+    "company / firm",
+    "کمپنی / فرم",
+    "Noun",
+    "Ich arbeite bei einer großen Softwarefirma. (I work at a large software company.)"
+  ],
+  "die Fremdsprache, -n": [
+    "foreign language",
+    "غیر ملکی زبان",
+    "Noun",
+    "Es ist wichtig, eine Fremdsprache zu lernen. (It is important to learn a foreign language.)"
+  ],
+  "die Gruppe, -n": [
+    "group",
+    "گروہ / گروپ",
+    "Noun",
+    "Wir arbeiten heute in einer kleinen Gruppe. (We are working in a small group today.)"
+  ],
+  "die Klasse, -n": [
+    "class / classroom",
+    "جماعت / کلاس",
+    "Noun",
+    "Unsere Klasse besteht aus fünfzehn Studenten. (Our class consists of fifteen students.)"
+  ],
+  "die Prüfung, -en": [
+    "exam / test",
+    "امتحان",
+    "Noun",
+    "Ich hoffe, ich bestehe die B1-Prüfung. (I hope I pass the B1 exam.)"
+  ],
+  "die Schule, -n": [
+    "school",
+    "اسکول",
+    "Noun",
+    "Meine Kinder gehen morgens in die Schule. (My children go to school in the morning.)"
+  ],
+  "interessant": [
+    "interesting",
+    "دلچسپ",
+    "Adjective",
+    "Ich finde das Thema des Kurses sehr interessant. (I find the topic of the course very interesting.)"
+  ],
+  "kompliziert": [
+    "complicated",
+    "پیچیدہ",
+    "Adjective",
+    "Die deutsche Grammatik ist manchmal kompliziert. (German grammar is sometimes complicated.)"
+  ],
+  "korrigieren": [
+    "to correct / mark",
+    "درست کرنا / نمبر دینا",
+    "Verb",
+    "Der Lehrer korrigiert unsere Hausaufgaben. (The teacher corrects our homework.)"
+  ],
+  "langweilig": [
+    "boring",
+    "بورنگ / غیر دلچسپ",
+    "Adjective",
+    "Der Vortrag war leider sehr langweilig. (Unfortunately, the lecture was very boring.)"
+  ],
+  "lernen": [
+    "to learn / study",
+    "سیکھنا",
+    "Verb",
+    "Ich lerne jeden Tag zwei Stunden Deutsch. (I study German for two hours every day.)"
+  ],
+  "nützlich": [
+    "useful",
+    "مفید",
+    "Adjective",
+    "Dieses Wörterbuch ist sehr nützlich für mich. (This dictionary is very useful for me.)"
+  ],
+  "pünktlich": [
+    "punctual / on time",
+    "وقت کا پابند",
+    "Adjective",
+    "In Deutschland muss man immer pünktlich sein. (In Germany one must always be on time.)"
+  ],
+  "sich interessieren für": [
+    "to be interested in",
+    "دلچسپی رکھنا",
+    "Verb",
+    "Ich interessiere mich für deutsche Geschichte. (I am interested in German history.)"
+  ],
+  "sich langweilen": [
+    "to be bored",
+    "بور ہونا",
+    "Verb",
+    "In den Ferien langweile ich mich nie. (In the holidays I am never bored.)"
+  ]
+}

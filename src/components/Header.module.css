@@ -1,0 +1,128 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.01), 0 1px 2px rgba(15, 23, 42, 0.01);
+}
+
+.flagBar {
+  display: flex;
+  height: 3px;
+  width: 100%;
+}
+
+.flagBlack {
+  flex: 1;
+  background: #0f172a;
+}
+
+.flagRed {
+  flex: 1;
+  background: #f43f5e;
+}
+
+.flagGold {
+  flex: 1;
+  background: #f59e0b;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logoArea {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.logoIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-red) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(13, 148, 136, 0.2);
+}
+
+.logoText {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+}
+
+.logoText span {
+  color: var(--accent-gold);
+  font-weight: 400;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navLink {
+  padding: 7px 14px;
+  border-radius: 20px;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+
+.navLink:hover {
+  color: var(--accent-gold);
+  background: rgba(13, 148, 136, 0.05);
+}
+
+.activeNavLink {
+  color: var(--accent-gold);
+  background: rgba(13, 148, 136, 0.08);
+  border: 1px solid rgba(13, 148, 136, 0.12);
+  font-weight: 600;
+}
+
+.badge {
+  background: rgba(13, 148, 136, 0.1);
+  color: var(--accent-gold);
+  border: 1px solid rgba(13, 148, 136, 0.2);
+  font-weight: 700;
+  font-size: 0.68rem;
+  padding: 2px 7px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-left: 8px;
+}
+
+/* Mobile responsive navigation controls */
+@media (max-width: 900px) {
+  .nav {
+    display: none; /* Keep desktop nav hidden on mobile for layout integrity, simple wrap could be added later */
+  }
+}

@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+/* Custom Global Style Sheet - TELC B1 German Coach - White, Black & Teal Theme */
+:root {
+  /* Premium Minimalist White, Black & Teal Color Palette */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8fafc;
+  --bg-tertiary: #f1f5f9;
+  --surface-card: rgba(255, 255, 255, 0.95);
+  --surface-card-hover: #ffffff;
+  
+  --border-color: rgba(15, 23, 42, 0.08);
+  --border-color-active: rgba(13, 148, 136, 0.3);
+  
+  --text-primary: #0f172a;       /* Deep Slate Black */
+  --text-secondary: #334155;     /* Slate Dark Grey */
+  --text-muted: #64748b;         /* Muted Slate Grey */
+  
+  /* Modern Soothing Teal Accent Colors */
+  --accent-gold: #0d9488;        /* Vivid Teal */
+  --accent-gold-rgb: 13, 148, 136;
+  --accent-red: #0f766e;         /* Dark Teal Accent */
+  --accent-red-rgb: 15, 118, 110;
+  --accent-black: #0f172a;
+  
+  /* Status Indicators */
+  --success: #10b981;
+  --error: #ef4444;
+  --info: #06b6d4;
+  
+  /* Attractive Plus Jakarta Sans & JetBrains Mono Fonts */
+  --font-family: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-mono), monospace;
+  
+  --transition-fast: 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-medium: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Soft High-Contrast Shadows & Glows */
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.03), 0 1px 2px rgba(15, 23, 42, 0.02);
+  --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 8px 10px -6px rgba(15, 23, 42, 0.05);
+  --glow-gold: 0 0 15px rgba(13, 148, 136, 0.12);
+  --glow-red: 0 0 15px rgba(15, 118, 110, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Custom Soothing Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-gold);
+}
+
+/* Selection Highlight */
+::selection {
+  background: rgba(13, 148, 136, 0.15);
+  color: var(--text-primary);
+}
+
+/* Common Global Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 0.85; }
+}
+
+@keyframes wave {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+/* Custom Layout Utilities */
+.glassmorphism {
+  background: var(--surface-card);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+  border-radius: 16px;
+}
+
+.gradient-text-gold {
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent-gold) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-germany {
+  background: linear-gradient(90deg, var(--text-primary) 0%, var(--accent-gold) 60%, var(--accent-red) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Badges */
+.badge-gold {
+  background: rgba(13, 148, 136, 0.06);
+  color: var(--accent-gold);
+  border: 1px solid rgba(13, 148, 136, 0.2);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.badge-red {
+  background: rgba(15, 118, 110, 0.06);
+  color: var(--accent-red);
+  border: 1px solid rgba(15, 118, 110, 0.2);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Keycap shortcut styling matching native theme */
+.keycap {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-bottom: 3px solid #94a3b8;
+  color: #1e293b;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 800;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+/* Dark mode Keycap */
+.dark-keycap {
+  background: #1e293b;
+  border: 1px solid #475569;
+  border-bottom: 3px solid #334155;
+  color: #cbd5e1;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 800;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Frosted self-test blur style */
+.frosted-blur {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.7);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark-frosted-blur {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(15, 23, 42, 0.75);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
