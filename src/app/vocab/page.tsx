@@ -357,7 +357,7 @@ export default function VocabularyPage() {
               { icon: <Layers size={18} color="#64748b" />, label: "Gesamt", value: `${totalCount}`, sub: "Wörter geladen", accent: "#64748b" },
               { icon: <TrendingUp size={18} color="#0d9488" />, label: "Gefiltert", value: `${sortedList.length}`, sub: "sichtbare Ergebnisse", accent: "#0d9488" },
               { icon: <CheckCircle size={18} color="#10b981" />, label: "Gelernt", value: `${learnedCount}`, sub: `${learnedPercentage}% abgeschlossen`, accent: "#10b981" },
-              { icon: <Star size={18} color="#f59e0b" />, label: "Favoriten", value: `${favoriteCount}`, sub: "markierte Wörter", accent: "#f59e0b" },
+              { icon: <Star size={18} color="var(--accent-gold)" />, label: "Favoriten", value: `${favoriteCount}`, sub: "markierte Wörter", accent: "var(--accent-gold)" },
             ].map((s, i) => (
               <div key={i} style={{ background: "var(--surface-card)", border: "1px solid var(--border-color)", borderRadius: 16, padding: "20px 22px", display: "flex", flexDirection: "column", gap: 8, boxShadow: "0 1px 3px rgba(15,23,42,0.03)", transition: "all 0.2s", cursor: "default" }}>
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
@@ -522,7 +522,7 @@ export default function VocabularyPage() {
 
                           {columnVisibility.favorite && (
                             <td style={{ padding: "10px 12px", textAlign: "center" }}>
-                              <button onClick={() => toggleFavorite(item.id)} style={{ background: "none", border: "none", cursor: "pointer", color: item.favorite ? "#f59e0b" : "#cbd5e1", fontSize: "1rem", transition: "all 0.15s", transform: item.favorite ? "scale(1.1)" : "scale(1)" }}>
+                              <button onClick={() => toggleFavorite(item.id)} style={{ background: "none", border: "none", cursor: "pointer", color: item.favorite ? "var(--accent-gold)" : "#cbd5e1", fontSize: "1rem", transition: "all 0.15s", transform: item.favorite ? "scale(1.1)" : "scale(1)" }}>
                                 {item.favorite ? "★" : "☆"}
                               </button>
                             </td>
@@ -583,9 +583,9 @@ export default function VocabularyPage() {
                             <td style={{ padding: "10px 12px" }}>
                               {isFieldHidden(item.id, "pos") ? <RevealButton onClick={() => handleCellReveal(item.id, "pos")} label="Zeigen" />
                                 : <span style={{ fontSize: "0.65rem", fontWeight: 800, textTransform: "uppercase", padding: "3px 8px", borderRadius: 5, letterSpacing: "0.04em",
-                                    background: item.pos === "noun" ? "#f5f3ff" : item.pos === "verb" ? "#eff6ff" : item.pos === "adjective" ? "#fffbeb" : "#f8fafc",
-                                    color: item.pos === "noun" ? "#7c3aed" : item.pos === "verb" ? "#2563eb" : item.pos === "adjective" ? "#d97706" : "#64748b",
-                                    border: `1px solid ${item.pos === "noun" ? "#ddd6fe" : item.pos === "verb" ? "#bfdbfe" : item.pos === "adjective" ? "#fde68a" : "#e2e8f0"}` }}>
+                                    background: item.pos === "noun" ? "#f5f3ff" : item.pos === "verb" ? "#eff6ff" : item.pos === "adjective" ? "#f0fdfa" : "#f8fafc",
+                                    color: item.pos === "noun" ? "#7c3aed" : item.pos === "verb" ? "#2563eb" : item.pos === "adjective" ? "#0d9488" : "#64748b",
+                                    border: `1px solid ${item.pos === "noun" ? "#ddd6fe" : item.pos === "verb" ? "#bfdbfe" : item.pos === "adjective" ? "#99f6e4" : "#e2e8f0"}` }}>
                                   {item.pos}
                                 </span>}
                             </td>
@@ -723,7 +723,7 @@ export default function VocabularyPage() {
             {/* Actions */}
             <div style={{ display: "flex", gap: 8 }}>
               <button onClick={() => { const n = focusTheme === "dark" ? "light" : "dark"; setFocusTheme(n); savePreference("vocab_focus_theme", n); }}
-                style={{ padding: 8, border: `1px solid ${focusTheme === "dark" ? "#334155" : "#e2e8f0"}`, borderRadius: 10, background: focusTheme === "dark" ? "#1e293b" : "#fff", cursor: "pointer", color: focusTheme === "dark" ? "#fbbf24" : "#64748b", lineHeight: 0 }}>
+                style={{ padding: 8, border: `1px solid ${focusTheme === "dark" ? "#334155" : "#e2e8f0"}`, borderRadius: 10, background: focusTheme === "dark" ? "#1e293b" : "#fff", cursor: "pointer", color: focusTheme === "dark" ? "var(--accent-gold)" : "#64748b", lineHeight: 0 }}>
                 {focusTheme === "dark" ? <Sun size={15} /> : <Moon size={15} />}
               </button>
               <button onClick={() => { setFocusMode(false); savePreference("vocab_focus_mode", false); }}

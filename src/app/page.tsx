@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useMemo, useCallback } from "react";
+import { useState, useEffect, useMemo, useCallback, useRef } from "react";
 import Link from "next/link";
 import Header from "@/components/Header";
 import { getFullVocabList } from "@/lib/vocabDatabaseLarge";
@@ -133,19 +133,51 @@ export default function Home() {
   const [quizRevealed, setQuizRevealed] = useState(false);
   const [sessionCompletedCount, setSessionCompletedCount] = useState(0);
 
-  // Expanded states for roadmap branches (n8n-style)
+  // Expanded states for roadmap branches (n8n-style) - Expanded by default for better user visibility
   const [nodesExpanded, setNodesExpanded] = useState({
     vocab: true,
     grammar: true,
     exam: false,
-    grammarA1: false,
-    grammarA2: false,
-    grammarB1: false
+    grammarA1: true,
+    grammarA2: true,
+    grammarB1: true
   });
 
   // Fullscreen and detailed preview states
   const [isTreeFullScreen, setIsTreeFullScreen] = useState(false);
   const [activeTopicDetail, setActiveTopicDetail] = useState<any | null>(null);
+
+  // Drag-to-scroll ref and logic for interactive canvas panning
+  const containerRef = useRef<HTMLDivElement>(null);
+  const [isDragging, setIsDragging] = useState(false);
+  const [startX, setStartX] = useState(0);
+  const [scrollLeft, setScrollLeft] = useState(0);
+
+  const handleMouseDown = (e: React.MouseEvent) => {
+    // Only drag on canvas background, not on clickable button/cards
+    const target = e.target as HTMLElement;
+    if (target.closest("button") || target.closest("a")) return;
+    if (!containerRef.current) return;
+    setIsDragging(true);
+    setStartX(e.pageX - containerRef.current.offsetLeft);
+    setScrollLeft(containerRef.current.scrollLeft);
+  };
+
+  const handleMouseLeave = () => {
+    setIsDragging(false);
+  };
+
+  const handleMouseUp = () => {
+    setIsDragging(false);
+  };
+
+  const handleMouseMove = (e: React.MouseEvent) => {
+    if (!isDragging || !containerRef.current) return;
+    e.preventDefault();
+    const x = e.pageX - containerRef.current.offsetLeft;
+    const walk = (x - startX) * 1.5; // Scroll speed modifier
+    containerRef.current.scrollLeft = scrollLeft - walk;
+  };
 
   const handleSubNodeClick = (topicId: string, event: React.MouseEvent) => {
     event.preventDefault();
@@ -161,6 +193,18 @@ export default function Home() {
       [branch]: !prev[branch]
     }));
   };
+
+  // Keyboard Escape listener to dismiss fullscreen and detail modals
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setActiveTopicDetail(null);
+        setIsTreeFullScreen(false);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, []);
 
   const launchVocabTopic = (topicId: string) => {
     handleTopicSelect(topicId);
@@ -497,7 +541,7 @@ export default function Home() {
               <div className={`${styles.metricCard} glassmorphism`}>
                 <div className={styles.metricHeader}>
                   <span className={styles.metricLabel}>Grammatik-Bestwert</span>
-                  <Award size={20} style={{ color: "#f59e0b" }} />
+                  <Award size={20} style={{ color: "var(--accent-gold)" }} />
                 </div>
                 <span className={styles.metricValue}>
                   {stats.grammarBest > 0 ? `${stats.grammarBest} / 10` : "0 / 10"}
@@ -511,7 +555,7 @@ export default function Home() {
               <div className={`${styles.metricCard} glassmorphism`}>
                 <div className={styles.metricHeader}>
                   <span className={styles.metricLabel}>Markierte Wörter</span>
-                  <Trophy size={20} style={{ color: "#d97706" }} />
+                  <Trophy size={20} style={{ color: "#a78bfa" }} />
                 </div>
                 <span className={styles.metricValue}>{stats.favoritesCount} ★</span>
                 <span className={styles.metricSub}>Schwere Wörter gespeichert</span>
@@ -552,12 +596,24 @@ export default function Home() {
             )}
           </div>
 
-          <div className={`${styles.roadmapCanvasWrapper} ${isTreeFullScreen ? styles.roadmapFullScreen : ""}`}>
+          <div 
+            ref={containerRef}
+            className={`${styles.roadmapCanvasWrapper} ${isTreeFullScreen ? styles.roadmapFullScreen : ""}`}
+            onMouseDown={handleMouseDown}
+            onMouseLeave={handleMouseLeave}
+            onMouseUp={handleMouseUp}
+            onMouseMove={handleMouseMove}
+          >
+            {/* FLOATING HINT BANNER */}
+            <div className={styles.dragHintBanner}>
+              <span>🖱️ Drag canvas to pan grid • Click nodes for formula details</span>
+            </div>
+
             {isTreeFullScreen && (
               <div className={styles.fullscreenOverlayHeader}>
                 <div className={styles.fullscreenOverlayHeaderLeft}>
                   <h3>🗺️ Lernpfad Fokusmodus (Roadmap Focus Mode)</h3>
-                  <p>Klicken Sie auf ein Thema für Details und Formeln.</p>
+                  <p>Drücken Sie ESC oder Beenden zum Verlassen. Ziehen Sie das Grid zum Scrollen.</p>
                 </div>
                 <button 
                   type="button"
@@ -578,12 +634,12 @@ export default function Home() {
                     <stop offset="100%" stopColor="#34d399" />
                   </linearGradient>
                   <linearGradient id="gradientA2" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#fbbf24" />
-                    <stop offset="100%" stopColor="#f59e0b" />
+                    <stop offset="0%" stopColor="#0284c7" />
+                    <stop offset="100%" stopColor="#38bdf8" />
                   </linearGradient>
                   <linearGradient id="gradientB1" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stopColor="#f43f5e" />
-                    <stop offset="100%" stopColor="#fb7185" />
+                    <stop offset="0%" stopColor="#8b5cf6" />
+                    <stop offset="100%" stopColor="#a78bfa" />
                   </linearGradient>
                   {/* Filter glow for SVG paths */}
                   <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
@@ -615,6 +671,17 @@ export default function Home() {
                   filter="url(#glow)"
                 />
 
+                {/* Flowing animated particle dots */}
+                <circle r="2.5" fill="#34d399">
+                  <animateMotion dur="4s" repeatCount="indefinite" path="M 100 45 C 100 90, 36 90, 36 140" />
+                </circle>
+                <circle r="2.5" fill="#38bdf8">
+                  <animateMotion dur="4s" repeatCount="indefinite" path="M 100 45 L 100 140" />
+                </circle>
+                <circle r="2.5" fill="#a78bfa">
+                  <animateMotion dur="4s" repeatCount="indefinite" path="M 100 45 C 100 90, 164 90, 164 140" />
+                </circle>
+
                 {/* Grammar A1 Backbone & subtopic lines */}
                 {nodesExpanded.grammarA1 && (
                   <>
@@ -633,6 +700,9 @@ export default function Home() {
                         />
                       );
                     })}
+                    <circle r="2" fill="#34d399">
+                      <animateMotion dur="6s" repeatCount="indefinite" path="M 12 140 L 12 770" />
+                    </circle>
                   </>
                 )}
 
@@ -654,6 +724,9 @@ export default function Home() {
                         />
                       );
                     })}
+                    <circle r="2" fill="#38bdf8">
+                      <animateMotion dur="8s" repeatCount="indefinite" path="M 76 140 L 76 935" />
+                    </circle>
                   </>
                 )}
 
@@ -675,6 +748,9 @@ export default function Home() {
                         />
                       );
                     })}
+                    <circle r="2" fill="#a78bfa">
+                      <animateMotion dur="7s" repeatCount="indefinite" path="M 140 140 L 140 880" />
+                    </circle>
                   </>
                 )}
               </svg>
@@ -710,7 +786,7 @@ export default function Home() {
                 style={{ top: "140px", left: "50%" }}
                 onClick={() => toggleNodeBranch('grammarA2')}
               >
-                <div className={styles.nodeLeftAccent} style={{ backgroundColor: "#fbbf24" }} />
+                <div className={styles.nodeLeftAccent} style={{ backgroundColor: "#38bdf8" }} />
                 <div className={styles.nodeBody}>
                   <span className={styles.nodeCategory}>A2 Niveau (Klick)</span>
                   <h4 className={styles.nodeTitle}>A2 Alltag</h4>
@@ -726,7 +802,7 @@ export default function Home() {
                 style={{ top: "140px", left: "82%" }}
                 onClick={() => toggleNodeBranch('grammarB1')}
               >
-                <div className={styles.nodeLeftAccent} style={{ backgroundColor: "#f43f5e" }} />
+                <div className={styles.nodeLeftAccent} style={{ backgroundColor: "#a78bfa" }} />
                 <div className={styles.nodeBody}>
                   <span className={styles.nodeCategory}>B1 Niveau (Klick)</span>
                   <h4 className={styles.nodeTitle}>B1 Fortgeschritten</h4>
@@ -800,217 +876,6 @@ export default function Home() {
               )}
 
             </div>
-          </div>
-        </section>
-
-        {/* SECTION 1: LERNTHEMA AUSWÄHLEN (Gamified Topic Selector with Live Progress) */}
-        <section id="topic-selection-section" className={styles.topicSection}>
-          <h2 className={styles.sectionTitle}>
-            <Compass size={20} className={styles.sectionIcon} /> 1. Lernthema wählen <span>(Live Themen-Rotation)</span>
-          </h2>
-          <div className={styles.topicGrid}>
-            {TOPICS.map((topic) => {
-              const isSelected = selectedTopic === topic.id;
-              const prog = topicProgress[topic.id] || { learned: 0, total: 0, percent: 0 };
-              
-              return (
-                <div
-                  key={topic.id}
-                  className={`${styles.topicCard} ${isSelected ? styles.activeTopicCard : ""}`}
-                  onClick={() => handleTopicSelect(topic.id)}
-                >
-                  {/* Glowing Accent Indicator */}
-                  <span className={styles.topicIcon}>{topic.icon}</span>
-                  <div className={styles.topicInfo}>
-                    <span className={styles.topicName}>{topic.name}</span>
-                    <span className={topic.desc.length > 20 ? styles.topicSubnameTruncated : styles.topicSubname}>
-                      {topic.desc}
-                    </span>
-                  </div>
-                  
-                  {/* Live Topic Progress Badge */}
-                  <div className={styles.topicBadgeCol}>
-                    <span className={`${styles.topicProgPercent} ${getProgressColorClass(prog.percent)}`}>
-                      {prog.percent}%
-                    </span>
-                    <span className={styles.topicProgRatio}>
-                      {prog.learned}/{prog.total}
-                    </span>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </section>
-
-        {/* TWO-COLUMN GRID: MODULES CARDS & LIVE COACH QUIZ WIDGET */}
-        <div className={styles.dashboardSplitGrid}>
-          {/* COLUMN 1: PRIMARY LEARNING MODULES */}
-          <section className={styles.modulesSection}>
-            <h2 className={styles.sectionTitle}>
-              <BookOpen size={20} className={styles.sectionIcon} /> 2. Lernbereich wählen <span>({getTopicDisplayName()})</span>
-            </h2>
-            
-            <div className={styles.modulesStack}>
-              {/* VOCAB CENTER CARD */}
-              <div className={`${styles.moduleCard} glassmorphism`}>
-                <div className={styles.moduleHeaderRow}>
-                  <span className={styles.moduleBadgeVocab}>Vokabel-Trainer</span>
-                  <span className={styles.moduleMeta}>📚 A-Z B1 Wortschatz</span>
-                </div>
-                <h3 className={styles.moduleTitle}>Vokabel-Center</h3>
-                <p className={styles.moduleDesc}>
-                  Lerne B1-Wörter für das Thema <strong>{getTopicDisplayName()}</strong> mit interaktiven Listen, Column-Blurs und dem hocheffizienten Tastatur-gestützten Fokusmodus.
-                </p>
-                <div className={styles.moduleFooter}>
-                  <span className={styles.moduleTime}>⏳ ~10 Min. tägl.</span>
-                  <Link href={`/vocab?topic=${selectedTopic}`} className={styles.linkNoUnderline}>
-                    <button className={styles.moduleBtnVocab}>Öffnen →</button>
-                  </Link>
-                </div>
-              </div>
-
-              {/* GRAMMAR ACADEMY CARD */}
-              <div className={`${styles.moduleCard} glassmorphism`}>
-                <div className={styles.moduleHeaderRow}>
-                  <span className={styles.moduleBadgeGrammar}>Regeln & Quiz</span>
-                  <span className={styles.moduleMeta}>⚙️ A1 - B1 Struktur</span>
-                </div>
-                <h3 className={styles.moduleTitle}>Grammatik-Akademie</h3>
-                <p className={styles.moduleDesc}>
-                  Meistere deutsche Grammatikregeln von A1 bis B1 mit interaktiven Formeltabellen, vollständigen Urdu-Guides und originalgetreuen B1-Sprachbausteine Lückensätzen.
-                </p>
-                <div className={styles.moduleFooter}>
-                  <span className={styles.moduleTime}>⏳ ~15 Min. tägl.</span>
-                  <Link href="/grammatik" className={styles.linkNoUnderline}>
-                    <button className={styles.moduleBtnGrammar}>Öffnen →</button>
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* COLUMN 2: INTERACTIVE COACH SELF-TEST MINI-QUIZ (The Wow Factor) */}
-          <section className={styles.quizWidgetSection}>
-            <h2 className={styles.sectionTitle}>
-              <Sparkles size={20} className={styles.sectionIcon} style={{ color: "var(--accent-gold)" }} /> B1 Express-Test <span>(Aktivität)</span>
-            </h2>
-            
-            <div className={`${styles.quizWidgetCard} glassmorphism`}>
-              <div className={styles.quizWidgetHeader}>
-                <div className={styles.quizWidgetHeaderLeft}>
-                  <span className={styles.quizActiveLabel}>Das aktuelle Thema: {getTopicDisplayName()}</span>
-                </div>
-                <span className={styles.quizSessionCounter}>🎯 Gelöst: {sessionCompletedCount}</span>
-              </div>
-
-              {quizWord ? (
-                <div className={styles.quizWidgetContent}>
-                  {/* German Word Display Area */}
-                  <div className={styles.quizGermanBox}>
-                    <span className={styles.quizWordType}>{quizWord.type}</span>
-                    <h3 className={styles.quizGermanWord}>{quizWord.word}</h3>
-                    
-                    <button 
-                      onClick={() => speakWord(quizWord.word)} 
-                      className={styles.quizSpeakerBtn}
-                      title="Aussprache anhören"
-                    >
-                      <Volume2 size={16} /> <span>Aussprache 🔊</span>
-                    </button>
-                  </div>
-
-                  {/* Hidden / Frosted Blur Translation Details */}
-                  <div className={styles.quizDetailsContainer}>
-                    {!quizRevealed ? (
-                      <div className={styles.frostedCover}>
-                        <HelpCircle size={32} className={styles.helpIconAnim} />
-                        <span className={styles.frostedText}>Übersetzung & Beispielsatz verborgen</span>
-                        <button 
-                          onClick={() => setQuizRevealed(true)} 
-                          className={styles.revealBtn}
-                        >
-                          Lösung aufdecken 👁️
-                        </button>
-                      </div>
-                    ) : (
-                      <div className={styles.revealedDetails} style={{ animation: "fadeIn 0.3s ease-out" }}>
-                        {/* Translations columns */}
-                        <div className={styles.quizTranslationsRow}>
-                          <div className={styles.quizTransCol}>
-                            <span className={styles.transLabel}>English:</span>
-                            <span className={styles.transVal}>{quizWord.english}</span>
-                          </div>
-                          <div className={styles.quizTransCol} style={{ textAlign: "right", direction: "rtl" }}>
-                            <span className={styles.transLabel} style={{ textAlign: "right" }}>🇵🇰 اردو ترجمہ:</span>
-                            <span className={styles.transValUrdu}>{quizWord.urdu}</span>
-                          </div>
-                        </div>
-
-                        {/* Sentence Examples */}
-                        <div className={styles.quizSentenceRow}>
-                          <span className={styles.sentenceLabel}>📝 Beispielsatz (DE):</span>
-                          <span className={styles.sentenceDe}>&quot;{quizWord.sentenceDe}&quot;</span>
-                          
-                          {quizWord.sentenceEn && (
-                            <>
-                              <span className={styles.sentenceLabel}>Translation (EN):</span>
-                              <span className={styles.sentenceEn}>{quizWord.sentenceEn}</span>
-                            </>
-                          )}
-                        </div>
-                      </div>
-                    )}
-                  </div>
-
-                  {/* Widget Actions Footer */}
-                  <div className={styles.quizWidgetFooter}>
-                    {quizRevealed ? (
-                      <div className={styles.quizActionButtonsRow}>
-                        <button 
-                          onClick={handleMarkLearnedInQuiz} 
-                          className={styles.quizActionKnownBtn}
-                        >
-                          <Check size={16} /> Gewusst! (+10 XP)
-                        </button>
-                        <button 
-                          onClick={() => loadRandomWord()} 
-                          className={styles.quizActionRetryBtn}
-                        >
-                          Nein, lernen ❌
-                        </button>
-                      </div>
-                    ) : (
-                      <button 
-                        onClick={() => loadRandomWord()} 
-                        className={styles.quizActionSkipBtn}
-                      >
-                        Nächstes Wort <RefreshCw size={12} className={styles.skipIconSpin} />
-                      </button>
-                    )}
-                  </div>
-                </div>
-              ) : (
-                <div className={styles.quizWidgetEmpty}>
-                  <BookMarked size={40} style={{ color: "var(--text-muted)", marginBottom: 12 }} />
-                  <p>Keine Vokabeln für das gewählte Thema geladen.</p>
-                </div>
-              )}
-            </div>
-          </section>
-        </div>
-
-        {/* TIPS SECTION */}
-        <section className={styles.tipsSection}>
-          <div className={`${styles.coachTipCard} glassmorphism`}>
-            <h4 className={styles.coachTipTitle}>💡 B1 Grammatik-Tipp</h4>
-            <p className={styles.coachTipText}>
-              Nebensätze mit **weil** und **obwohl** schieben das konjugierte Verb immer ans absolute Satzende!
-              <br />
-              <span className={styles.coachTipUrdu}>
-                Urdu Hint: Subordinate clauses push the action verb to the very end.
-              </span>
-            </p>
           </div>
         </section>
       </main>

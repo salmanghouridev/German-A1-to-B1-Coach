@@ -367,8 +367,8 @@
 }
 
 .progressMid {
-  background: #fffbeb;
-  color: #d97706;
+  background: rgba(var(--accent-gold-rgb), 0.08);
+  color: var(--accent-gold);
 }
 
 .progressHigh {
@@ -755,9 +755,9 @@
 }
 
 .transValUrdu {
-  font-size: 1.05rem;
+  font-size: 1.15rem;
   font-weight: 800;
-  color: #0f172a;
+  color: var(--text-primary);
   font-family: var(--font-family);
 }
 
@@ -969,6 +969,13 @@
   /* Premium dark custom scrollbar */
   scrollbar-width: thin;
   scrollbar-color: var(--bg-tertiary) transparent;
+  cursor: grab;
+  user-select: none;
+  position: relative;
+}
+
+.roadmapCanvasWrapper:active {
+  cursor: grabbing;
 }
 
 .roadmapCanvasWrapper::-webkit-scrollbar {
@@ -1031,7 +1038,7 @@
 .n8nNode:hover {
   transform: translate(-50%, -52%) scale(1.02);
   border-color: var(--accent-gold);
-  box-shadow: 0 12px 20px -6px rgba(0, 0, 0, 0.5), 0 0 12px rgba(251, 191, 36, 0.2);
+  box-shadow: 0 12px 20px -6px rgba(0, 0, 0, 0.5), 0 0 12px rgba(56, 189, 248, 0.2);
   background: var(--bg-secondary);
 }
 
@@ -1042,13 +1049,13 @@
 }
 
 .levelNodeA2:hover {
-  border-color: #fbbf24;
-  box-shadow: 0 12px 20px -6px rgba(0, 0, 0, 0.5), 0 0 14px rgba(251, 191, 36, 0.3);
+  border-color: #38bdf8;
+  box-shadow: 0 12px 20px -6px rgba(0, 0, 0, 0.5), 0 0 14px rgba(56, 189, 248, 0.3);
 }
 
 .levelNodeB1:hover {
-  border-color: #f43f5e;
-  box-shadow: 0 12px 20px -6px rgba(0, 0, 0, 0.5), 0 0 14px rgba(244, 63, 94, 0.3);
+  border-color: #a78bfa;
+  box-shadow: 0 12px 20px -6px rgba(0, 0, 0, 0.5), 0 0 14px rgba(167, 139, 250, 0.3);
 }
 
 /* Vertical colored accent indicator */
@@ -1122,19 +1129,19 @@
 }
 
 .levelNodeA2:hover .connectorA2, .connectorA2:hover {
-  background: #fbbf24;
+  background: #38bdf8;
   border-color: var(--bg-secondary);
   color: #0c0f18;
   transform: translateY(-50%) scale(1.12);
-  box-shadow: 0 0 8px #fbbf24;
+  box-shadow: 0 0 8px #38bdf8;
 }
 
 .levelNodeB1:hover .connectorB1, .connectorB1:hover {
-  background: #f43f5e;
+  background: #a78bfa;
   border-color: var(--bg-secondary);
   color: #0c0f18;
   transform: translateY(-50%) scale(1.12);
-  box-shadow: 0 0 8px #f43f5e;
+  box-shadow: 0 0 8px #a78bfa;
 }
 
 /* n8n branch Subnodes styling */
@@ -1200,20 +1207,20 @@
 }
 
 .subNodeA2:hover {
-  border-color: #fbbf24;
-  background: rgba(251, 191, 36, 0.08);
+  border-color: #38bdf8;
+  background: rgba(2, 132, 199, 0.08);
   transform: translate(-50%, -52%) scale(1.02);
-  box-shadow: 0 6px 14px -3px rgba(0, 0, 0, 0.5), 0 0 10px rgba(251, 191, 36, 0.2);
+  box-shadow: 0 6px 14px -3px rgba(0, 0, 0, 0.5), 0 0 10px rgba(56, 189, 248, 0.2);
 }
 .subNodeA2:hover .subNodeTitle {
   color: #f8fafc;
 }
 
 .subNodeB1:hover {
-  border-color: #f43f5e;
-  background: rgba(244, 63, 94, 0.08);
+  border-color: #a78bfa;
+  background: rgba(139, 92, 246, 0.08);
   transform: translate(-50%, -52%) scale(1.02);
-  box-shadow: 0 6px 14px -3px rgba(0, 0, 0, 0.5), 0 0 10px rgba(244, 63, 94, 0.2);
+  box-shadow: 0 6px 14px -3px rgba(0, 0, 0, 0.5), 0 0 10px rgba(167, 139, 250, 0.2);
 }
 .subNodeB1:hover .subNodeTitle {
   color: #f8fafc;
@@ -1239,15 +1246,15 @@
 }
 
 .subNodeBadgeA2 {
-  background: rgba(251, 191, 36, 0.12);
-  color: #fbbf24;
-  border: 1px solid rgba(251, 191, 36, 0.2);
+  background: rgba(2, 132, 199, 0.12);
+  color: #38bdf8;
+  border: 1px solid rgba(2, 132, 199, 0.2);
 }
 
 .subNodeBadgeB1 {
-  background: rgba(244, 63, 94, 0.12);
-  color: #fb7185;
-  border: 1px solid rgba(244, 63, 94, 0.2);
+  background: rgba(139, 92, 246, 0.12);
+  color: #a78bfa;
+  border: 1px solid rgba(139, 92, 246, 0.2);
 }
 
 /* ==========================================================================
@@ -1285,10 +1292,10 @@
 }
 
 .fullscreenToggleBtn:hover {
-  background: rgba(251, 191, 36, 0.1);
+  background: rgba(var(--accent-gold-rgb), 0.1);
   border-color: var(--accent-gold);
   transform: translateY(-1px);
-  box-shadow: 0 0 10px rgba(251, 191, 36, 0.15);
+  box-shadow: 0 0 10px rgba(var(--accent-gold-rgb), 0.15);
 }
 
 .fullscreenExitBtn {
@@ -1441,13 +1448,13 @@
 }
 
 .detailModalA2 {
-  border-color: rgba(251, 191, 36, 0.3);
-  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 30px rgba(251, 191, 36, 0.15);
+  border-color: rgba(56, 189, 248, 0.3);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 30px rgba(56, 189, 248, 0.15);
 }
 
 .detailModalB1 {
-  border-color: rgba(244, 63, 94, 0.3);
-  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 30px rgba(244, 63, 94, 0.15);
+  border-color: rgba(167, 139, 250, 0.3);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 30px rgba(167, 139, 250, 0.15);
 }
 
 .modalCloseBtn {
@@ -1508,15 +1515,15 @@
 }
 
 .badgeA2 {
-  background: rgba(251, 191, 36, 0.12);
-  color: #fbbf24;
-  border: 1px solid rgba(251, 191, 36, 0.2);
+  background: rgba(56, 189, 248, 0.12);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.2);
 }
 
 .badgeB1 {
-  background: rgba(244, 63, 94, 0.12);
-  color: #fb7185;
-  border: 1px solid rgba(244, 63, 94, 0.2);
+  background: rgba(167, 139, 250, 0.12);
+  color: #a78bfa;
+  border: 1px solid rgba(167, 139, 250, 0.2);
 }
 
 .modalContent {
@@ -1684,5 +1691,48 @@
   background: var(--bg-primary);
   border-color: var(--accent-gold);
   color: var(--text-primary);
+}
+
+/* Floating grab-and-drag panning help indicator banner */
+.dragHintBanner {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 6px 16px;
+  border-radius: 20px;
+  z-index: 100;
+  pointer-events: none; /* Let clicks pass through to drag background */
+  box-shadow: var(--shadow-sm);
+  animation: pulseGlow 3s infinite ease-in-out;
+}
+
+.dragHintBanner span {
+  font-size: 0.72rem;
+  font-weight: 750;
+  color: var(--text-secondary);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* Color overrides for inline database spans to guarantee contrast */
+.detailModal span[style*="color:#0d9488"] {
+  color: #2dd4bf !important; /* High contrast cyan/teal in dark mode */
+}
+
+html[data-theme="light"] .detailModal span[style*="color:#0d9488"] {
+  color: #0d9488 !important; /* Deep teal in light mode */
+}
+
+.detailModal span[style*="color:#f43f5e"] {
+  color: #fda4af !important; /* High contrast pink/rose in dark mode */
+}
+
+html[data-theme="light"] .detailModal span[style*="color:#f43f5e"] {
+  color: #dc2626 !important; /* Deep crimson in light mode */
 }
 

@@ -117,13 +117,13 @@
   gap: 8px;
   font-size: 0.88rem;
   font-weight: 750;
-  box-shadow: 0 4px 14px rgba(251, 191, 36, 0.25);
+  box-shadow: 0 4px 14px rgba(var(--accent-gold-rgb), 0.25);
   transition: all var(--transition-fast);
 }
 
 .saveBtn:hover:not(:disabled) {
   transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(251, 191, 36, 0.35);
+  box-shadow: 0 6px 20px rgba(var(--accent-gold-rgb), 0.35);
   filter: brightness(1.1);
 }
 
@@ -162,8 +162,8 @@
 }
 
 .toast.info {
-  background: rgba(251, 191, 36, 0.05);
-  border: 1px solid rgba(251, 191, 36, 0.2);
+  background: rgba(var(--accent-gold-rgb), 0.05);
+  border: 1px solid rgba(var(--accent-gold-rgb), 0.2);
   border-left-color: var(--accent-gold);
   color: var(--accent-gold);
 }
@@ -203,7 +203,7 @@
 .activeTabBtn {
   color: #ffffff !important;
   background: var(--accent-gold) !important;
-  box-shadow: 0 4px 15px rgba(251, 191, 36, 0.15);
+  box-shadow: 0 4px 15px rgba(var(--accent-gold-rgb), 0.15);
 }
 
 /* Loading Box */
@@ -324,8 +324,8 @@
 }
 
 .addRuleBtn:hover {
-  background: rgba(251, 191, 36, 0.05);
-  box-shadow: 0 0 10px rgba(251, 191, 36, 0.1);
+  background: rgba(var(--accent-gold-rgb), 0.05);
+  box-shadow: 0 0 10px rgba(var(--accent-gold-rgb), 0.1);
 }
 
 .rulesList {
@@ -388,21 +388,36 @@
 }
 
 .levelA1 {
-  background: rgba(14, 165, 233, 0.08);
-  color: #0284c7;
-  border: 1px solid rgba(14, 165, 233, 0.2);
+  background: rgba(16, 185, 129, 0.08);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+html[data-theme="light"] .levelA1 {
+  color: #059669;
+  background: rgba(5, 150, 105, 0.08);
+  border-color: rgba(5, 150, 105, 0.2);
 }
 
 .levelA2 {
-  background: rgba(245, 158, 11, 0.08);
-  color: #d97706;
-  border: 1px solid rgba(245, 158, 11, 0.2);
+  background: rgba(56, 189, 248, 0.08);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+}
+html[data-theme="light"] .levelA2 {
+  color: #0284c7;
+  background: rgba(2, 132, 199, 0.08);
+  border-color: rgba(2, 132, 199, 0.2);
 }
 
 .levelB1 {
-  background: rgba(13, 148, 136, 0.08);
-  color: var(--accent-gold);
-  border: 1px solid rgba(13, 148, 136, 0.2);
+  background: rgba(167, 139, 250, 0.08);
+  color: #a78bfa;
+  border: 1px solid rgba(167, 139, 250, 0.2);
+}
+html[data-theme="light"] .levelB1 {
+  color: #8b5cf6;
+  background: rgba(139, 92, 246, 0.08);
+  border-color: rgba(139, 92, 246, 0.2);
 }
 
 .sidebarRuleId {
@@ -545,7 +560,7 @@
 .formField select:focus,
 .formField textarea:focus {
   border-color: var(--accent-gold);
-  box-shadow: 0 0 10px rgba(251, 191, 36, 0.08);
+  box-shadow: 0 0 10px rgba(var(--accent-gold-rgb), 0.08);
 }
 
 .formulaInput {
@@ -676,7 +691,7 @@
 .addExampleBtn {
   background: transparent;
   color: var(--accent-gold);
-  border: 1px solid rgba(251, 191, 36, 0.2);
+  border: 1px solid rgba(var(--accent-gold-rgb), 0.2);
   padding: 6px 12px;
   border-radius: 6px;
   font-size: 0.78rem;
@@ -689,7 +704,7 @@
 }
 
 .addExampleBtn:hover {
-  background: rgba(251, 191, 36, 0.06);
+  background: rgba(var(--accent-gold-rgb), 0.06);
   border-color: var(--accent-gold);
 }
 
@@ -835,7 +850,7 @@
 .formatBtn {
   background: var(--bg-primary);
   color: var(--accent-gold);
-  border: 1px solid rgba(251, 191, 36, 0.25);
+  border: 1px solid rgba(var(--accent-gold-rgb), 0.25);
   padding: 8px 16px;
   border-radius: 8px;
   font-size: 0.85rem;

@@ -16,19 +16,19 @@
   width: 100%;
 }
 
-.flagBlack {
+.flagA1 {
   flex: 1;
-  background: #0f172a;
+  background: #10b981;
 }
 
-.flagRed {
+.flagA2 {
   flex: 1;
-  background: #f43f5e;
+  background: #38bdf8;
 }
 
-.flagGold {
+.flagB1 {
   flex: 1;
-  background: #f59e0b;
+  background: #8b5cf6;
 }
 
 .container {

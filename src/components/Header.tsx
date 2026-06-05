@@ -37,9 +37,9 @@ export default function Header() {
     <header className={styles.header}>
       {/* Decorative Germany Flag Line */}
       <div className={styles.flagBar}>
-        <div className={styles.flagBlack}></div>
-        <div className={styles.flagRed}></div>
-        <div className={styles.flagGold}></div>
+        <div className={styles.flagA1}></div>
+        <div className={styles.flagA2}></div>
+        <div className={styles.flagB1}></div>
       </div>
       
       <div className={styles.container}>

@@ -10,15 +10,15 @@
   --surface-card-hover: #1e293b;
   
   --border-color: rgba(255, 255, 255, 0.08);
-  --border-color-active: rgba(251, 191, 36, 0.4); /* Glow gold border */
+  --border-color-active: rgba(56, 189, 248, 0.4); /* Glow blue border */
   
   --text-primary: #f8fafc;       /* Muted crisp white */
   --text-secondary: #cbd5e1;     /* Slate off-white */
   --text-muted: #64748b;         /* Muted grey */
   
-  /* Modern High-Contrast Gold & Red Accent Colors in Dark Mode */
-  --accent-gold: #fbbf24;        /* Vibrant glowing gold */
-  --accent-gold-rgb: 251, 191, 36;
+  /* Modern High-Contrast Blue & Red Accent Colors in Dark Mode */
+  --accent-gold: #38bdf8;        /* Vibrant glowing sky blue */
+  --accent-gold-rgb: 56, 189, 248;
   --accent-red: #f43f5e;         /* Crimson red */
   --accent-red-rgb: 244, 63, 94;
   --accent-black: #f8fafc;
@@ -29,8 +29,7 @@
   --info: #38bdf8;
   
   /* Attractive Plus Jakarta Sans & JetBrains Mono Fonts */
-  --font-family: var(--font-family);
-  --font-mono: var(--font-mono), monospace;
+  --font-family: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   
   --transition-fast: 0.18s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-medium: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -38,14 +37,14 @@
   /* Soft shadows and glows tuned for dark layouts */
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5);
-  --glow-gold: 0 0 18px rgba(251, 191, 36, 0.15);
+  --glow-gold: 0 0 18px rgba(56, 189, 248, 0.15);
   --glow-red: 0 0 18px rgba(244, 63, 94, 0.15);
   
   --header-bg: rgba(10, 14, 23, 0.85);
   
   /* Table row background helpers in Dark Mode */
   --learned-row-bg: rgba(16, 185, 129, 0.08);
-  --bg-hover-row: rgba(251, 191, 36, 0.08);
+  --bg-hover-row: rgba(56, 189, 248, 0.08);
 }
 
 html[data-theme="light"] {
@@ -57,15 +56,15 @@ html[data-theme="light"] {
   --surface-card-hover: #ffffff;
   
   --border-color: rgba(15, 23, 42, 0.08);
-  --border-color-active: rgba(217, 119, 6, 0.3);
+  --border-color-active: rgba(2, 132, 199, 0.3); /* Glow blue border */
   
   --text-primary: #0f172a;       /* Deep Slate Black */
   --text-secondary: #334155;     /* Slate Dark Grey */
   --text-muted: #64748b;         /* Muted Slate Grey */
   
-  /* Modern High-Contrast Gold & Red Accent Colors */
-  --accent-gold: #d97706;        /* Rich dark amber/gold */
-  --accent-gold-rgb: 217, 119, 6;
+  /* Modern High-Contrast Blue & Red Accent Colors */
+  --accent-gold: #0284c7;        /* Rich ocean blue */
+  --accent-gold-rgb: 2, 132, 199;
   --accent-red: #dc2626;         /* Crimson red */
   --accent-red-rgb: 220, 38, 38;
   --accent-black: #0f172a;
@@ -78,14 +77,14 @@ html[data-theme="light"] {
   /* Soft High-Contrast Shadows & Glows */
   --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.03), 0 1px 2px rgba(15, 23, 42, 0.02);
   --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 8px 10px -6px rgba(15, 23, 42, 0.05);
-  --glow-gold: 0 0 15px rgba(217, 119, 6, 0.12);
+  --glow-gold: 0 0 15px rgba(2, 132, 199, 0.12);
   --glow-red: 0 0 15px rgba(220, 38, 38, 0.12);
   
   --header-bg: rgba(255, 255, 255, 0.8);
   
   /* Table row background helpers in Light Mode */
   --learned-row-bg: #f0fdf4;
-  --bg-hover-row: #fffbeb;
+  --bg-hover-row: rgba(2, 132, 199, 0.06);
 }
 
 * {

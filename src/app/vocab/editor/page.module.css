@@ -117,13 +117,13 @@
   gap: 8px;
   font-size: 0.88rem;
   font-weight: 750;
-  box-shadow: 0 4px 14px rgba(251, 191, 36, 0.25);
+  box-shadow: 0 4px 14px rgba(var(--accent-gold-rgb), 0.25);
   transition: all var(--transition-fast);
 }
 
 .saveBtn:hover:not(:disabled) {
   transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(251, 191, 36, 0.35);
+  box-shadow: 0 6px 20px rgba(var(--accent-gold-rgb), 0.35);
   filter: brightness(1.1);
 }
 
@@ -162,8 +162,8 @@
 }
 
 .toast.info {
-  background: rgba(251, 191, 36, 0.05);
-  border: 1px solid rgba(251, 191, 36, 0.2);
+  background: rgba(var(--accent-gold-rgb), 0.05);
+  border: 1px solid rgba(var(--accent-gold-rgb), 0.2);
   border-left-color: var(--accent-gold);
   color: var(--accent-gold);
 }
@@ -203,7 +203,7 @@
 .activeTabBtn {
   color: #ffffff !important;
   background: var(--accent-gold) !important;
-  box-shadow: 0 4px 15px rgba(251, 191, 36, 0.15);
+  box-shadow: 0 4px 15px rgba(var(--accent-gold-rgb), 0.15);
 }
 
 /* Loading Box */
@@ -312,8 +312,8 @@
 }
 
 .addRuleBtn:hover {
-  background: rgba(251, 191, 36, 0.05);
-  box-shadow: 0 0 10px rgba(251, 191, 36, 0.1);
+  background: rgba(var(--accent-gold-rgb), 0.05);
+  box-shadow: 0 0 10px rgba(var(--accent-gold-rgb), 0.1);
 }
 
 .vocabKeysList {
@@ -496,7 +496,7 @@
 .formField select:focus,
 .formField textarea:focus {
   border-color: var(--accent-gold);
-  box-shadow: 0 0 10px rgba(251, 191, 36, 0.08);
+  box-shadow: 0 0 10px rgba(var(--accent-gold-rgb), 0.08);
 }
 
 .urduInput {
@@ -723,7 +723,7 @@
 .formatBtn {
   background: var(--bg-primary);
   color: var(--accent-gold);
-  border: 1px solid rgba(251, 191, 36, 0.25);
+  border: 1px solid rgba(var(--accent-gold-rgb), 0.25);
   padding: 8px 16px;
   border-radius: 8px;
   font-size: 0.85rem;
