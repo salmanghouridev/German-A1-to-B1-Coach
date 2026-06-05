@@ -922,3 +922,767 @@
   margin-top: 4px;
   color: var(--text-muted);
 }
+
+/* ==========================================================================
+   Gamified Learning Path Roadmap Tree (n8n Workflow Edition)
+   ========================================================================== */
+.roadmapSection {
+  margin: 48px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  width: 100%;
+}
+
+.sectionTitle {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.sectionTitleSpan {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.sectionSubtitle {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+  text-align: center;
+  max-width: 600px;
+}
+
+/* Horizontal scroll container for the canvas workspace */
+.roadmapCanvasWrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 24px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+  box-shadow: var(--shadow-md);
+  /* Premium dark custom scrollbar */
+  scrollbar-width: thin;
+  scrollbar-color: var(--bg-tertiary) transparent;
+}
+
+.roadmapCanvasWrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.roadmapCanvasWrapper::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.roadmapCanvasWrapper::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border-radius: 8px;
+}
+
+/* The n8n canvas board */
+.roadmapContainer {
+  position: relative;
+  width: 100%;
+  min-width: 760px; /* Locks spacing horizontally to prevent overlap */
+  height: 1020px;   /* Expanded vertical height to support spacing */
+  margin: 0 auto;
+  background-color: var(--bg-primary);
+  background-image: radial-gradient(rgba(100, 116, 139, 0.12) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+  background-position: center;
+  overflow: hidden;
+}
+
+.roadmapSvg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* n8n Node card layout */
+.n8nNode {
+  position: absolute;
+  z-index: 10;
+  transform: translate(-50%, -50%);
+  display: flex;
+  width: 180px;
+  height: 56px;
+  background: var(--surface-card);
+  border: 1.5px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 8px 16px -4px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.02);
+  cursor: pointer;
+  user-select: none;
+  transition: all var(--transition-fast) cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: visible;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.n8nNode:hover {
+  transform: translate(-50%, -52%) scale(1.02);
+  border-color: var(--accent-gold);
+  box-shadow: 0 12px 20px -6px rgba(0, 0, 0, 0.5), 0 0 12px rgba(251, 191, 36, 0.2);
+  background: var(--bg-secondary);
+}
+
+/* Level Specific Node Hover Effects */
+.levelNodeA1:hover {
+  border-color: #10b981;
+  box-shadow: 0 12px 20px -6px rgba(0, 0, 0, 0.5), 0 0 14px rgba(16, 185, 129, 0.3);
+}
+
+.levelNodeA2:hover {
+  border-color: #fbbf24;
+  box-shadow: 0 12px 20px -6px rgba(0, 0, 0, 0.5), 0 0 14px rgba(251, 191, 36, 0.3);
+}
+
+.levelNodeB1:hover {
+  border-color: #f43f5e;
+  box-shadow: 0 12px 20px -6px rgba(0, 0, 0, 0.5), 0 0 14px rgba(244, 63, 94, 0.3);
+}
+
+/* Vertical colored accent indicator */
+.nodeLeftAccent {
+  width: 6px;
+  height: 100%;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  flex-shrink: 0;
+}
+
+.nodeBody {
+  flex-grow: 1;
+  padding: 6px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.nodeCategory {
+  font-size: 0.62rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+}
+
+.nodeTitle {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-top: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Expansion socket handle */
+.nodeConnector {
+  position: absolute;
+  right: -8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--bg-tertiary);
+  border: 1.5px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  z-index: 12;
+  box-shadow: var(--shadow-sm);
+  padding: 0;
+  line-height: 1;
+}
+
+.levelNodeA1:hover .connectorA1, .connectorA1:hover {
+  background: #10b981;
+  border-color: var(--bg-secondary);
+  color: #0c0f18;
+  transform: translateY(-50%) scale(1.12);
+  box-shadow: 0 0 8px #10b981;
+}
+
+.levelNodeA2:hover .connectorA2, .connectorA2:hover {
+  background: #fbbf24;
+  border-color: var(--bg-secondary);
+  color: #0c0f18;
+  transform: translateY(-50%) scale(1.12);
+  box-shadow: 0 0 8px #fbbf24;
+}
+
+.levelNodeB1:hover .connectorB1, .connectorB1:hover {
+  background: #f43f5e;
+  border-color: var(--bg-secondary);
+  color: #0c0f18;
+  transform: translateY(-50%) scale(1.12);
+  box-shadow: 0 0 8px #f43f5e;
+}
+
+/* n8n branch Subnodes styling */
+.n8nSubNode {
+  position: absolute;
+  z-index: 8;
+  transform: translate(-50%, -50%);
+  width: 21%;              /* Scaled to match the horizontal canvas percentages */
+  min-width: 150px;
+  height: 42px;
+  padding: 0 12px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 10px -2px rgba(0, 0, 0, 0.4);
+  transition: all var(--transition-fast);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  overflow: hidden;
+}
+
+.subNodeTitle {
+  font-size: 0.78rem;
+  font-weight: 750;
+  color: var(--text-secondary);
+  flex-grow: 1;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.subNodeArrow {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.n8nSubNode:hover .subNodeArrow {
+  transform: translateX(3px);
+  color: var(--text-primary);
+}
+
+/* Specific Levels Style Overrides (Glows + Borders) */
+.subNodeA1:hover {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.08);
+  transform: translate(-50%, -52%) scale(1.02);
+  box-shadow: 0 6px 14px -3px rgba(0, 0, 0, 0.5), 0 0 10px rgba(16, 185, 129, 0.2);
+}
+.subNodeA1:hover .subNodeTitle {
+  color: #f8fafc;
+}
+
+.subNodeA2:hover {
+  border-color: #fbbf24;
+  background: rgba(251, 191, 36, 0.08);
+  transform: translate(-50%, -52%) scale(1.02);
+  box-shadow: 0 6px 14px -3px rgba(0, 0, 0, 0.5), 0 0 10px rgba(251, 191, 36, 0.2);
+}
+.subNodeA2:hover .subNodeTitle {
+  color: #f8fafc;
+}
+
+.subNodeB1:hover {
+  border-color: #f43f5e;
+  background: rgba(244, 63, 94, 0.08);
+  transform: translate(-50%, -52%) scale(1.02);
+  box-shadow: 0 6px 14px -3px rgba(0, 0, 0, 0.5), 0 0 10px rgba(244, 63, 94, 0.2);
+}
+.subNodeB1:hover .subNodeTitle {
+  color: #f8fafc;
+}
+
+/* Level circle badges */
+.subNodeBadgeA1, .subNodeBadgeA2, .subNodeBadgeB1 {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.subNodeBadgeA1 {
+  background: rgba(16, 185, 129, 0.12);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.subNodeBadgeA2 {
+  background: rgba(251, 191, 36, 0.12);
+  color: #fbbf24;
+  border: 1px solid rgba(251, 191, 36, 0.2);
+}
+
+.subNodeBadgeB1 {
+  background: rgba(244, 63, 94, 0.12);
+  color: #fb7185;
+  border: 1px solid rgba(244, 63, 94, 0.2);
+}
+
+/* ==========================================================================
+   Roadmap Full Screen & Details Modal Styles
+   ========================================================================== */
+.roadmapHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.roadmapHeaderLeft {
+  display: flex;
+  flex-direction: column;
+}
+
+.fullscreenToggleBtn {
+  background: rgba(13, 148, 136, 0.08);
+  border: 1.5px solid var(--border-color);
+  color: var(--accent-gold);
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+  align-self: flex-end;
+  margin-bottom: 12px;
+}
+
+.fullscreenToggleBtn:hover {
+  background: rgba(251, 191, 36, 0.1);
+  border-color: var(--accent-gold);
+  transform: translateY(-1px);
+  box-shadow: 0 0 10px rgba(251, 191, 36, 0.15);
+}
+
+.fullscreenExitBtn {
+  background: rgba(244, 63, 94, 0.08);
+  border: 1.5px solid rgba(244, 63, 94, 0.2);
+  color: var(--accent-red);
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+  align-self: flex-end;
+  margin-bottom: 12px;
+}
+
+.fullscreenExitBtn:hover {
+  background: rgba(244, 63, 94, 0.15);
+  border-color: var(--accent-red);
+  transform: translateY(-1px);
+  box-shadow: 0 0 10px rgba(244, 63, 94, 0.2);
+}
+
+/* Full Screen Presentation View Classes */
+.roadmapSectionFullScreen {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.roadmapFullScreen {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 99999 !important;
+  background-color: var(--bg-primary) !important;
+  padding: 24px !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 16px !important;
+  margin: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  animation: fadeIn 0.25s ease-out;
+}
+
+.fullscreenOverlayHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 16px;
+  margin-bottom: 4px;
+  flex-shrink: 0;
+}
+
+.fullscreenOverlayHeaderLeft h3 {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  letter-spacing: -0.02em;
+}
+
+.fullscreenOverlayHeaderLeft p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.fullscreenExitOverlayBtn {
+  background: rgba(244, 63, 94, 0.08);
+  border: 1.5px solid rgba(244, 63, 94, 0.25);
+  color: var(--accent-red);
+  padding: 8px 18px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all var(--transition-fast);
+}
+
+.fullscreenExitOverlayBtn:hover {
+  background: rgba(244, 63, 94, 0.15);
+  border-color: var(--accent-red);
+  transform: scale(1.02);
+  box-shadow: 0 0 10px rgba(244, 63, 94, 0.25);
+}
+
+.roadmapFullScreen .roadmapContainer {
+  height: calc(100vh - 120px) !important;
+  flex-grow: 1 !important;
+  border-radius: 16px !important;
+  border: 1px solid var(--border-color) !important;
+  overflow: auto !important;
+  box-shadow: inset 0 0 30px rgba(0,0,0,0.8) !important;
+}
+
+/* Quick View Details Modal Overlay styling */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 100000;
+  background-color: rgba(10, 14, 23, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.detailModal {
+  width: 100%;
+  max-width: 580px;
+  max-height: calc(100vh - 60px);
+  background: var(--surface-card);
+  border: 1.5px solid var(--border-color);
+  border-radius: 24px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(24px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.detailModalA1 {
+  border-color: rgba(16, 185, 129, 0.3);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 30px rgba(16, 185, 129, 0.15);
+}
+
+.detailModalA2 {
+  border-color: rgba(251, 191, 36, 0.3);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 30px rgba(251, 191, 36, 0.15);
+}
+
+.detailModalB1 {
+  border-color: rgba(244, 63, 94, 0.3);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.6), 0 0 30px rgba(244, 63, 94, 0.15);
+}
+
+.modalCloseBtn {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--bg-secondary);
+  border: 1.5px solid var(--border-color);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  z-index: 10;
+}
+
+.modalCloseBtn:hover {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border-color: var(--accent-gold);
+  transform: rotate(90deg);
+}
+
+.modalHeader {
+  padding: 24px 28px;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modalTitle {
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: var(--text-primary);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.badgeA1, .badgeA2, .badgeB1 {
+  align-self: flex-start;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+.badgeA1 {
+  background: rgba(16, 185, 129, 0.12);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.badgeA2 {
+  background: rgba(251, 191, 36, 0.12);
+  color: #fbbf24;
+  border: 1px solid rgba(251, 191, 36, 0.2);
+}
+
+.badgeB1 {
+  background: rgba(244, 63, 94, 0.12);
+  color: #fb7185;
+  border: 1px solid rgba(244, 63, 94, 0.2);
+}
+
+.modalContent {
+  padding: 28px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.detailSection {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.detailLabel {
+  font-size: 0.72rem;
+  font-weight: 850;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+}
+
+.formulaCode {
+  background: var(--bg-primary);
+  border: 1.5px solid var(--border-color);
+  color: var(--accent-gold);
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  overflow-x: auto;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.detailText, .detailUrduText {
+  line-height: 1.6;
+}
+
+.detailText table, .detailUrduText table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 0.78rem;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+
+.detailText th, .detailUrduText th {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-weight: 800;
+  padding: 8px 12px;
+  text-align: left;
+  border: 1px solid var(--border-color);
+}
+
+.detailText td, .detailUrduText td {
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  text-align: left;
+  background: rgba(15, 23, 42, 0.4);
+}
+
+.detailUrduText {
+  font-size: 1.2rem;
+  font-family: var(--font-family);
+  color: var(--text-primary);
+  font-weight: 600;
+  line-height: 1.95;
+}
+
+/* Examples inside Quick View modal */
+.examplesList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.exampleRow {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-gold);
+  padding: 12px 16px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.exGerman {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--accent-red);
+}
+
+.exEnglish {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.exUrdu {
+  font-size: 0.98rem;
+  color: var(--text-primary);
+  font-weight: 600;
+  text-align: right;
+  direction: rtl;
+}
+
+/* Footer layout */
+.modalFooter {
+  padding: 18px 28px;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.modalLink {
+  text-decoration: none;
+}
+
+.modalStartBtn {
+  background: linear-gradient(135deg, var(--success) 0%, #059669 100%);
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 850;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.modalStartBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.4);
+}
+
+.modalCancelBtn {
+  background: var(--bg-tertiary);
+  border: 1.5px solid var(--border-color);
+  color: var(--text-secondary);
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 850;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.modalCancelBtn:hover {
+  background: var(--bg-primary);
+  border-color: var(--accent-gold);
+  color: var(--text-primary);
+}
+

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, Suspense } from "react";
+import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import Header from "@/components/Header";
 import { GRAMMAR_DATABASE, GrammarRule } from "@/lib/grammarDatabase";
@@ -87,7 +88,7 @@ const GRAMMAR_GAPS: GrammarGap[] = [
     correct: "trotzdem",
     hint: "Adverbial connector of contrast (Nevertheless) + Verb (Pos 2)",
     explanation: "The adverbial connector 'trotzdem' (nevertheless) connects two main clauses. It stands in Position 1, forcing the verb ('hat') to follow immediately.",
-    urduExplanation: "ایڈورب کنیکٹر 'trotzdem' (اس کے باوجود / پھر بھی) جملے کے آغاز میں آتا ہے اور اپنے فوراً بعد دوسرے نمبر پر ورب کو لاتا ہے۔"
+    urduExplanation: "ایڈورب کنیکٹر 'trotzdem' (اس کے باوجود / پھر भी) جملے کے آغاز میں آتا ہے اور اپنے فوراً بعد دوسرے نمبر پر ورب کو لاتا ہے۔"
   },
   {
     id: 9,
@@ -110,10 +111,13 @@ const GRAMMAR_GAPS: GrammarGap[] = [
 ];
 
 function GrammatikContent() {
+  const searchParams = useSearchParams();
   const [activeMode, setActiveMode] = useState<"rules" | "gaps">("rules");
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedLevel, setSelectedLevel] = useState<string>("ALL");
   const [rules, setRules] = useState<GrammarRule[]>([]);
+  const [showUrdu, setShowUrdu] = useState<boolean>(true);
+  const [isLocal, setIsLocal] = useState<boolean>(false);
 
   // Quiz States for Sprachbausteine
   const [userAnswers, setUserAnswers] = useState<Record<number, string>>({});
@@ -122,7 +126,36 @@ function GrammatikContent() {
 
   useEffect(() => {
     setRules(GRAMMAR_DATABASE);
-  }, []);
+    
+    // Load Urdu visibility preference from localStorage safely on client side
+    const saved = localStorage.getItem("grammar_show_urdu");
+    if (saved !== null) {
+      setShowUrdu(saved === "true");
+    }
+
+    if (typeof window !== "undefined") {
+      const hostname = window.location.hostname;
+      if (hostname === "localhost" || hostname === "127.0.0.1") {
+        setIsLocal(true);
+      }
+    }
+
+    // Filter to a specific topic if requested in query parameters
+    const topicId = searchParams.get("topic") || searchParams.get("id");
+    if (topicId) {
+      const matched = GRAMMAR_DATABASE.find(r => r.id === topicId);
+      if (matched) {
+        setSearchTerm(matched.title);
+        setActiveMode("rules");
+      }
+    }
+  }, [searchParams]);
+
+  const handleToggleUrdu = () => {
+    const nextVal = !showUrdu;
+    setShowUrdu(nextVal);
+    localStorage.setItem("grammar_show_urdu", String(nextVal));
+  };
 
   // Filter grammar rules based on level tab and search keyword
   const filteredRules = rules.filter((rule) => {
@@ -212,9 +245,16 @@ function GrammatikContent() {
               Lerne alle wichtigen Grammatikregeln für die TELC B1 Prüfung mit englischen und Urdu Erklärungen.
             </p>
           </div>
-          <Link href="/">
-            <button className={styles.backBtn}> Zurück zum Dashboard</button>
-          </Link>
+          <div style={{ display: "flex", gap: "10px" }}>
+            <Link href="/grammatik/focus">
+              <button className={styles.backBtn} style={{ borderColor: "var(--accent-gold)", color: "var(--accent-gold)" }}>
+                📖 Fokusmodus
+              </button>
+            </Link>
+            <Link href="/">
+              <button className={styles.backBtn}> Zurück zum Dashboard</button>
+            </Link>
+          </div>
         </section>
 
         {/* Mode Selector Tabs (Rules vs Quiz) */}
@@ -238,14 +278,26 @@ function GrammatikContent() {
           <>
             {/* Search & Tabs Controls */}
             <section className={styles.controlsRow}>
-              {/* Live Search Input */}
-              <input
-                type="text"
-                className={styles.searchInput}
-                placeholder="🔍 Grammatik-Regel suchen... (z.B. 'Passiv', 'Nebensatz', 'Genitiv')"
-                value={searchTerm}
-                onChange={(e) => setSearchTerm(e.target.value)}
-              />
+              <div className={styles.searchBarRow}>
+                {/* Live Search Input */}
+                <input
+                  type="text"
+                  className={styles.searchInput}
+                  placeholder="🔍 Grammatik-Regel suchen... (z.B. 'Passiv', 'Nebensatz', 'Genitiv')"
+                  value={searchTerm}
+                  onChange={(e) => setSearchTerm(e.target.value)}
+                />
+
+                {/* Urdu guide filter toggle button */}
+                <button
+                  type="button"
+                  className={`${styles.toggleUrduBtn} ${showUrdu ? styles.toggleUrduBtnActive : ""}`}
+                  onClick={handleToggleUrdu}
+                  title="Klicken, um Urdu-Übersetzungen ein- oder auszublenden"
+                >
+                  {showUrdu ? "🇵🇰 Urdu: Sichtbar 👁️" : "🇵🇰 Urdu: Ausgeblendet ❌"}
+                </button>
+              </div>
 
               {/* Level tabs selector */}
               <div className={styles.tabsRow}>
@@ -311,7 +363,7 @@ function GrammatikContent() {
                       </div>
 
                       {/* Informational columns */}
-                      <div className={styles.infoColumns}>
+                      <div className={`${styles.infoColumns} ${!showUrdu ? styles.singleColumn : ""}`}>
                         {/* English translation left column */}
                         <div className={styles.leftCol}>
                           <span className={styles.sectionSubTitle}>Deutscher Grammatik-Tipp</span>
@@ -319,10 +371,12 @@ function GrammatikContent() {
                         </div>
 
                         {/* Urdu translation right column */}
-                        <div className={styles.urduBox}>
-                          <div className={styles.urduTitle}>🇵🇰 اردو میں رہنمائی (Urdu Guide):</div>
-                          <div className={styles.urduText} dangerouslySetInnerHTML={{ __html: rule.urduExplanation }} />
-                        </div>
+                        {showUrdu && (
+                          <div className={styles.urduBox}>
+                            <div className={styles.urduTitle}>🇵🇰 اردو میں رہنمائی (Urdu Guide):</div>
+                            <div className={styles.urduText} dangerouslySetInnerHTML={{ __html: rule.urduExplanation }} />
+                          </div>
+                        )}
                       </div>
 
                       {/* Interactive example sentences rows */}
@@ -330,10 +384,10 @@ function GrammatikContent() {
                         <span className={styles.sectionSubTitle}>📝 Beispielsätze zum Üben (Examples):</span>
                         <div className={styles.examplesList}>
                           {rule.examples.map((ex, exIdx) => (
-                            <div key={exIdx} className={styles.exampleRow}>
+                            <div key={exIdx} className={`${styles.exampleRow} ${!showUrdu ? styles.exampleRowNoUrdu : ""}`}>
                               <span className={styles.exGerman}>🔹 &quot;{ex.german}&quot;</span>
                               <span className={styles.exEnglish}>{ex.english}</span>
-                              <span className={styles.exUrdu}>{ex.urdu}</span>
+                              {showUrdu && <span className={styles.exUrdu}>{ex.urdu}</span>}
                             </div>
                           ))}
                         </div>
@@ -429,7 +483,7 @@ function GrammatikContent() {
                           {isCorrect ? "✅ Richtig!" : `❌ Falsch! (Richtige Antwort: ${gap.correct})`}
                         </div>
                         
-                        <div className={styles.gapExplainCols}>
+                        <div className={`${styles.gapExplainCols} ${!showUrdu ? styles.gapExplainColsNoUrdu : ""}`}>
                           {/* English explanation */}
                           <div className={styles.gapExplainEn}>
                             <strong>Grammar Rule:</strong>
@@ -437,10 +491,12 @@ function GrammatikContent() {
                           </div>
                           
                           {/* Urdu guide */}
-                          <div className={styles.gapExplainUr}>
-                            <strong>🇵🇰 اردو رہنمائی:</strong>
-                            <p>{gap.urduExplanation}</p>
-                          </div>
+                          {showUrdu && (
+                            <div className={styles.gapExplainUr}>
+                              <strong>🇵🇰 اردو رہنمائی:</strong>
+                              <p>{gap.urduExplanation}</p>
+                            </div>
+                          )}
                         </div>
                       </div>
                     )}

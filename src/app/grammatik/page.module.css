@@ -88,6 +88,50 @@
   background: var(--bg-primary);
 }
 
+.searchBarRow {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .searchBarRow {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+.toggleUrduBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 14px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+  box-sizing: border-box;
+}
+
+.toggleUrduBtn:hover {
+  background: var(--bg-tertiary);
+  border-color: var(--border-color-active);
+  color: var(--text-primary);
+}
+
+.toggleUrduBtnActive {
+  background: rgba(244, 63, 94, 0.08) !important;
+  color: var(--accent-red) !important;
+  border-color: rgba(244, 63, 94, 0.25) !important;
+  box-shadow: 0 4px 15px rgba(244, 63, 94, 0.1);
+}
+
 .tabsRow {
   display: flex;
   background: var(--bg-secondary);
@@ -135,6 +179,13 @@
   flex-direction: column;
   gap: 20px;
   position: relative;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.ruleCard:hover {
+  border-color: var(--border-color-active);
+  box-shadow: var(--shadow-md), var(--glow-gold);
+  transform: translateY(-2px);
 }
 
 .cardHeader {
@@ -223,6 +274,10 @@
   }
 }
 
+.singleColumn {
+  grid-template-columns: 1fr !important;
+}
+
 .leftCol {
   display: flex;
   flex-direction: column;
@@ -244,25 +299,27 @@
 }
 
 .urduBox {
-  background: rgba(255, 42, 95, 0.03);
-  border-left: 3px solid var(--accent-red);
-  padding: 16px 20px;
-  border-radius: 8px;
+  background: rgba(var(--accent-red-rgb), 0.02);
+  border-right: 3px solid var(--accent-red);
+  border-left: none;
+  padding: 18px 22px;
+  border-radius: 10px;
   direction: rtl;
   text-align: right;
 }
 
 .urduTitle {
-  font-weight: 700;
-  font-size: 0.88rem;
+  font-weight: 800;
+  font-size: 0.92rem;
   color: var(--accent-red);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
   text-align: right;
+  letter-spacing: -0.01em;
 }
 
 .urduText {
-  font-size: 0.95rem;
-  line-height: 1.6;
+  font-size: 0.98rem;
+  line-height: 1.65;
   color: var(--text-secondary);
   text-align: right;
 }
@@ -271,111 +328,136 @@
 .examplesContainer {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
 }
 
 .examplesList {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
 }
 
 .exampleRow {
-  background: rgba(255, 255, 255, 0.01);
+  background: rgba(255, 255, 255, 0.015);
   border: 1px solid var(--border-color);
-  border-radius: 8px;
-  padding: 14px 18px;
+  border-radius: 10px;
+  padding: 16px 20px;
   display: grid;
   grid-template-columns: 1.2fr 0.9fr 0.9fr;
-  gap: 16px;
+  gap: 20px;
   align-items: center;
+  transition: background var(--transition-fast), border-color var(--transition-fast);
 }
 
-@media (max-width: 600px) {
+.exampleRow:hover {
+  background: rgba(var(--accent-gold-rgb), 0.02);
+  border-color: rgba(var(--accent-gold-rgb), 0.15);
+}
+
+@media (max-width: 768px) {
   .exampleRow {
     grid-template-columns: 1fr;
-    gap: 6px;
+    gap: 8px;
+    padding: 14px 16px;
+  }
+}
+
+.exampleRowNoUrdu {
+  grid-template-columns: 1.2fr 1.2fr !important;
+}
+
+@media (max-width: 768px) {
+  .exampleRowNoUrdu {
+    grid-template-columns: 1fr !important;
   }
 }
 
 .exGerman {
-  font-weight: 600;
+  font-weight: 700;
   color: var(--accent-gold);
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 
 .exEnglish {
   color: var(--text-secondary);
-  font-size: 0.88rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
 }
 
 .exUrdu {
   color: var(--text-secondary);
-  font-size: 0.92rem;
+  font-size: 0.95rem;
   text-align: right;
   direction: rtl;
+  line-height: 1.5;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   .exUrdu {
     text-align: left;
+    direction: ltr;
   }
 }
 
 /* Prep Strategy Card */
 .strategyCard {
-  padding: 28px;
+  padding: 30px;
   display: flex;
   flex-direction: column;
   gap: 14px;
-  border-left: 4px solid var(--success);
-  background: linear-gradient(135deg, rgba(0, 230, 118, 0.04) 0%, transparent 100%);
+  border-left: 4px solid var(--accent-gold);
+  background: linear-gradient(135deg, rgba(251, 191, 36, 0.03) 0%, transparent 100%);
+  border-radius: 12px;
 }
 
 .strategyTitle {
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: var(--success);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--accent-gold);
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
+  letter-spacing: -0.01em;
 }
 
 .strategyText {
-  font-size: 0.92rem;
-  line-height: 1.5;
+  font-size: 0.95rem;
+  line-height: 1.6;
   color: var(--text-secondary);
 }
 
-/* Style for HTML tables in explanations */
+/* Custom Table styling in explanations for high readability */
 .explanationText table,
 .urduText table {
   width: 100%;
   border-collapse: collapse;
-  margin: 16px 0;
-  font-size: 0.82rem;
+  margin: 20px 0;
+  font-size: 0.88rem;
   background: var(--bg-secondary);
   border: 1px solid var(--border-color);
-  border-radius: 8px;
+  border-radius: 10px;
   overflow: hidden;
   box-shadow: var(--shadow-sm);
 }
 
 .explanationText th,
 .urduText th {
-  background: var(--accent-gold);
-  color: #ffffff;
-  font-weight: 700;
-  padding: 8px 10px;
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-weight: 750;
+  padding: 12px 14px;
   text-align: left;
+  border-bottom: 2.5px solid var(--accent-gold);
+  font-size: 0.9rem;
 }
 
 .explanationText td,
 .urduText td {
-  padding: 8px 10px;
-  border-bottom: 1px solid var(--border-color);
+  padding: 12px 14px;
+  border-bottom: 1.5px solid var(--border-color);
   color: var(--text-secondary);
   font-weight: 500;
+  line-height: 1.45;
 }
 
 .explanationText tr:last-child td,
@@ -383,31 +465,59 @@
   border-bottom: none;
 }
 
+/* Zebra striping for enhanced table readability */
 .explanationText tr:nth-child(even),
 .urduText tr:nth-child(even) {
-  background: var(--bg-primary);
+  background: rgba(255, 255, 255, 0.015);
+}
+
+html[data-theme="light"] .explanationText tr:nth-child(even),
+html[data-theme="light"] .urduText tr:nth-child(even) {
+  background: rgba(15, 23, 42, 0.015);
+}
+
+.explanationText tr:hover td,
+.urduText tr:hover td {
+  background: rgba(var(--accent-gold-rgb), 0.03);
 }
 
 .explanationText ul,
 .urduText ul {
-  padding-left: 18px;
-  margin: 12px 0;
+  padding-left: 20px;
+  margin: 14px 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
 }
 
 .explanationText li,
 .urduText li {
-  font-size: 0.88rem;
-  line-height: 1.45;
+  font-size: 0.92rem;
+  line-height: 1.55;
   color: var(--text-secondary);
 }
 
 .explanationText strong,
 .urduText strong {
   color: var(--accent-gold);
-  font-weight: 700;
+  font-weight: 750;
+}
+
+/* Override inline hardcoded style colors for accessibility and theme adaptation */
+.explanationText span[style*="color:#0d9488"],
+.explanationText span[style*="color: #0d9488"],
+.urduText span[style*="color:#0d9488"],
+.urduText span[style*="color: #0d9488"] {
+  color: var(--accent-gold) !important;
+  font-weight: 800 !important;
+}
+
+.explanationText span[style*="color:#f43f5e"],
+.explanationText span[style*="color: #f43f5e"],
+.urduText span[style*="color:#f43f5e"],
+.urduText span[style*="color: #f43f5e"] {
+  color: var(--accent-red) !important;
+  font-weight: 800 !important;
 }
 
 /* Mode Selection Tabs (Rules vs Gaps Quiz) */
@@ -712,6 +822,10 @@
     grid-template-columns: 1fr;
     gap: 12px;
   }
+}
+
+.gapExplainColsNoUrdu {
+  grid-template-columns: 1fr !important;
 }
 
 .gapExplainEn strong,

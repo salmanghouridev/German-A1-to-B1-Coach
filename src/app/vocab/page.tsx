@@ -46,11 +46,13 @@ interface VocabularyItem {
   topic: string;
   learned: boolean;
   favorite: boolean;
+  image?: string;
 }
 
 export default function VocabularyPage() {
   const [vocabList, setVocabList] = useState<VocabularyItem[]>([]);
   const [favorites, setFavorites] = useState<Record<string, boolean>>({});
+  const [isLocal, setIsLocal] = useState<boolean>(false);
   const [learnedWords, setLearnedWords] = useState<Record<string, boolean>>({});
   const [customDifficulty, setCustomDifficulty] = useState<Record<string, VocabularyItem["difficulty"]>>({});
   const [showSettings, setShowSettings] = useState(false);
@@ -123,6 +125,13 @@ export default function VocabularyPage() {
     const savedPageSize = localStorage.getItem("vocab_page_size");
     if (savedPageSize) setPageSize(Number(savedPageSize));
 
+    if (typeof window !== "undefined") {
+      const hostname = window.location.hostname;
+      if (hostname === "localhost" || hostname === "127.0.0.1") {
+        setIsLocal(true);
+      }
+    }
+
     const rawList = getFullVocabList();
     const parsedList: VocabularyItem[] = rawList.map((item, index) => {
       const word = item.word;
@@ -172,6 +181,7 @@ export default function VocabularyPage() {
         german, english: item.english, urdu: item.urdu, article, pos,
         caseInfo: caseInfo || undefined, plural: plural || undefined, pronunciation,
         sentenceDe, sentenceEn: sentenceEn || undefined, difficulty, topic, learned: false, favorite: false,
+        image: item.image || "",
       };
     });
     setVocabList(parsedList);
@@ -527,7 +537,17 @@ export default function VocabularyPage() {
 
                           {columnVisibility.german && (
                             <td style={{ padding: "10px 16px" }}>
-                              <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
+                              <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                                {item.image && (
+                                  <a href={item.image} target="_blank" rel="noopener noreferrer" style={{ display: "block", flexShrink: 0 }} title="Bild in neuem Tab öffnen">
+                                    <div style={{ width: 26, height: 26, borderRadius: 6, overflow: "hidden", border: "1px solid var(--border-color)", transition: "transform 0.15s", background: "#fff", display: "flex", alignItems: "center", justifyContent: "center" }}
+                                      onMouseEnter={(e) => { e.currentTarget.style.transform = "scale(1.15)"; }}
+                                      onMouseLeave={(e) => { e.currentTarget.style.transform = "scale(1)"; }}
+                                    >
+                                      <img src={item.image} alt={item.german} style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }} />
+                                    </div>
+                                  </a>
+                                )}
                                 <span style={{ fontWeight: 700, color: "var(--text-primary)", fontSize: "0.88rem", letterSpacing: "-0.01em" }}>{item.german}</span>
                                 <button onClick={() => speakWord(item.german)}
                                   style={{ background: "none", border: "none", cursor: "pointer", color: "#94a3b8", padding: 2, borderRadius: 4, transition: "color 0.15s", lineHeight: 0 }}
@@ -733,6 +753,26 @@ export default function VocabularyPage() {
                     {activeFocusItem.topic}
                   </span>
                 </div>
+
+                {/* Card Image */}
+                {activeFocusItem.image && (
+                  <div style={{ display: "flex", justifyContent: "center", marginBottom: 24 }}>
+                    <div style={{ 
+                      width: "100%", 
+                      height: 200, 
+                      borderRadius: 16, 
+                      overflow: "hidden", 
+                      border: `1px solid ${focusTheme === "dark" ? "#334155" : "#e2e8f0"}`,
+                      background: "#ffffff",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      padding: "8px"
+                    }}>
+                      <img src={activeFocusItem.image} alt={activeFocusItem.german} style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }} />
+                    </div>
+                  </div>
+                )}
 
                 {/* Word */}
                 <div style={{ textAlign: "center", marginBottom: 24 }}>

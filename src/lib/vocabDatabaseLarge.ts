@@ -9,20 +9,22 @@ export interface VocabItem {
   urdu: string;
   type: string;
   sentence: string;
+  image?: string;
 }
 
-export const VOCAB_BASE = vocabData as unknown as Record<string, [string, string, string, string]>;
+export const VOCAB_BASE = vocabData as unknown as Record<string, [string, string, string, string, string?]>;
 
 export const getFullVocabList = (): VocabItem[] => {
   const list: VocabItem[] = [];
   
-  Object.entries(VOCAB_BASE).forEach(([word, [english, urdu, type, sentence]]) => {
+  Object.entries(VOCAB_BASE).forEach(([word, val]) => {
     list.push({
       word,
-      english,
-      urdu,
-      type,
-      sentence,
+      english: val[0],
+      urdu: val[1],
+      type: val[2],
+      sentence: val[3],
+      image: val[4] || "",
     });
   });
 

@@ -1,9 +1,15 @@
 {
-  "ab": [
-    "from (e.g. time)",
-    "سے (وقت کے لئے)",
-    "Preposition",
-    "Ab morgen lerne ich jeden Tag Deutsch. (From tomorrow I will learn German every day.)"
+  "neues Wort 1": [
+    "new word",
+    "نیا لفظ",
+    "Noun",
+    "Beispielsatz (English explanation)"
+  ],
+  "neues Wort": [
+    "new word",
+    "نیا لفظ",
+    "Noun",
+    "Beispielsatz (English explanation)"
   ],
   "ab und zu": [
     "now and again",
@@ -4900,5 +4906,18 @@
     "بور ہونا",
     "Verb",
     "In den Ferien langweile ich mich nie. (In the holidays I am never bored.)"
+  ],
+  "salman": [
+    "new word",
+    "نیا لفظ",
+    "Noun",
+    "Beispielsatz (English explanation)"
+  ],
+  "ab": [
+    "from (e.g. time)",
+    "سے (وقت کے لئے)",
+    "Preposition",
+    "Ab morgen lerne ich jeden Tag Deutsch. (From tomorrow I will learn German every day.)",
+    "/uploads/vocab-image-1780617377696.png"
   ]
 }
